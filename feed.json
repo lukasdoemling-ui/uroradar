@@ -1,1 +1,789 @@
-{"version":1,"items":[]}
+{
+ "version": 1,
+ "generated": "2026-12-19T13:04:15.630Z",
+ "lastAwmfCheck": null,
+ "awmfStand": null,
+ "awmfBackfill5": false,
+ "diagnose": {
+  "lauf": "2026-12-19T12:59:37.645Z",
+  "ki": "Claude",
+  "versucht": 40,
+  "kurzOk": 35,
+  "irrelevant": 2,
+  "nachgeholt": 0,
+  "gruende": {
+   "Gegenprüfung: nicht belegt": 141,
+   "Zahl nicht in der Quelle": 4,
+   "zu lang": 16,
+   "nichts eindeutig belegt – nur Titel": 3
+  },
+  "beispiele": [
+   {
+    "pmid": "43168399",
+    "nichtBelegt": [
+     "Die IIEF-5-Gesamtwerte waren in Gruppe A nach 3, 6 und 9 Monaten höher, nach 12 Monaten jedoch nicht signifikant unterschiedlich.",
+     "Die Harnkontinenz unterschied sich zu keinem Nachuntersuchungszeitpunkt zwischen den Gruppen.",
+     "Die ICG-Fluoreszenzbildgebung ist laut den Autoren eine sichere und wirksame Methode zur intraoperativen Darstellung der neurovaskulären Bündel, beschleunigt die frühe Erholung der erektilen Funktion und ist mit einem Trend zu einer niedrigeren PSM-Rate verbunden, ohne die postoperative Harnkontinenz zu beeinflussen."
+    ]
+   },
+   {
+    "pmid": "42918424",
+    "nichtBelegt": [
+     "Bei Patienten mit PTEN-defizientem de novo metastasiertem hormonsensitivem Prostatakarzinom (mHSPC) ist die Prognose schlecht und der Nutzen der aktuellen Standardtherapie gering.",
+     "Es wurde eine Phase-III-RCT (CAPItello-281) mit Capivasertib plus Abirateron versus Placebo plus Abirateron (jeweils mit Prednison/Prednisolon und Androgenentzugstherapie) ausgewertet, wobei die Patienten im Verhältnis 1 : 1 randomisiert wurden; die Fallzahl betrug insgesamt 1012 Patienten (Capivasertib plus Abirateron n = 507; Placebo plus Abirateron n = 505).",
+     "Berichtet werden ad hoc, deskriptive Analysen bei 42 % Reife der Gesamtüberlebensdaten, die im Protokoll nicht vorab festgelegt waren."
+    ]
+   },
+   {
+    "pmid": "42700545",
+    "nichtBelegt": [
+     "Es handelt sich um eine randomisierte kontrollierte Studie mit 99 Patientinnen, die auf drei Gruppen verteilt wurden. (Zahl nicht in der Quelle: 99)",
+     "Untersucht wurden die Effekte von fokussiertem Beckenbodentraining (Kegel-Übungen), generalisiertem Beckenbodentraining und einem hochintensiven kombinierten Training auf Beckenbodenmuskelkraft, funktionelle Erholung und Rezidive der Belastungsinkontinenz bei Frauen mit postpartaler Belastungsinkontinenz.",
+     "Es handelt sich um eine randomisierte kontrollierte Studie mit 99 Patientinnen, die auf drei Gruppen verteilt wurden."
+    ]
+   }
+  ],
+  "zweiterVersuch": 28,
+  "nurFazit": 14
+ },
+ "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
+ "items": [
+  {
+   "id": "pm43212155",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Eur Urol Focus",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Den richtigen Zeitpunkt treffen: Alter, Lebenserwartung und Risiko beim Prostatakrebs-Screening",
+   "quelle": "de Vos et al., Eur Urol Focus 2026 · PMID 43212155",
+   "kurz": "Fazit der Autoren: Der Nutzen des Prostatakrebs-Screenings hängt laut Abstract stärker von der verbleibenden Lebenserwartung als vom Alter ab. Ein Screening-Beginn zwischen 50 und 60 Jahren scheint den größten Nutzen zu bieten. Ob das Screening später fortgesetzt wird, sollte von individueller Gesundheit, Screening-Vorgeschichte und Lebenserwartung abhängen, nicht vom Alter allein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212155/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Getting the Timing Right: Age, Life Expectancy, and Risk in Prostate Cancer Screening.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43181569",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Ergebnisse der roboterassistierten radikalen Prostatektomie in Lateinamerika: eine systematische Übersichtsarbeit und Metaanalyse mit beschreibendem Schwerpunkt auf Mexiko",
+   "quelle": "Zenil Ortega et al., J Robot Surg 2026 · PMID 43181569",
+   "kurz": "Die Studie beschreibt veröffentlichte lateinamerikanische Ergebnisse nach primärer roboterassistierter radikaler Prostatektomie (RARP) bei Prostatakrebs und prüft, welche Ergebnisse mexikanische Kohorten dokumentieren können. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse. Positive Schnittränder wurden bei 451 von 1.859 untersuchten Präparaten in 19 Kohorten berichtet (gepoolter Anteil 25,11 %; 95 %-KI 18,83-32,63 %). Sieben mexikanische Kohorten lieferten Daten zu den Schnitträndern. Die Evidenz zu Kontinenz und Komplikationen war dünn.",
+   "praxis": "Die Schnittränder waren das am besten dokumentierte Ergebnis, schwankten aber stark. Die Kontinenzschätzungen gelten nur für die untersuchten Patienten in ausgewählten Kohorten. Eine Komplikationsrate in festen Zeitfenstern konnte für Mexiko nicht geschätzt werden. Die Sicherheit der regionalen Schätzungen war für alle Ergebnisse sehr gering.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181569/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Outcomes of robot-assisted radical prostatectomy in Latin America: a systematic review and meta-analysis with a descriptive focus on Mexico.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43173302",
+   "typ": "studie",
+   "status": "RCT · JNCI Cancer Spectr",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata",
+    "andro"
+   ],
+   "titel": "Bedingte Überlebensschätzungen bei Patienten mit rezidivierendem Prostatakarzinom: Sekundäranalyse von RTOG 9601",
+   "quelle": "Assif et al., JNCI Cancer Spectr 2026 · PMID 43173302",
+   "kurz": "Fazit der Autoren: Das bedingte BF-Risiko bleibt etwa 3 Jahre lang stabil und sinkt dann allmählich, während das Risiko für DM, PCSM und Gesamtmortalität mit der Zeit zunimmt. Ein höherer Gleason-Score und der Erhalt einer Hormontherapie bleiben auch zu späteren Zeitpunkten relevant. Die Autoren mahnen zur Vorsicht bei Schlussfolgerungen aus Kohorten mit kurzer Nachbeobachtung, da die Zeitverzögerungen zwischen BF, DM und PCSM uneinheitlich sind.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173302/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Conditional survival estimates in recurrent prostate cancer patients: secondary analysis of RTOG 9601.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43168399",
+   "typ": "studie",
+   "status": "RCT · Urologiia",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata",
+    "funktion"
+   ],
+   "titel": "Auswirkungen der intrakavernösen Verabreichung von Indocyaningrün auf die funktionellen Ergebnisse nach nervenschonender roboterassistierter radikaler Prostatektomie",
+   "quelle": "Pavlenko A et al., Urologiia 2026 · PMID 43168399",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43168399/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Impact of intracavernosal indocyanine green administration on functional outcomes after nerve-sparing robot-assisted radical prostatectomy].",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43158918",
+   "typ": "studie",
+   "status": "RCT · Cancer Chemother Pharmacol",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata",
+    "andro"
+   ],
+   "titel": "Pharmakokinetik des Steroidogenese-Hemmers Opevesostat (ODM-208/MK-5684): Interaktionspotenzial mit CYP3A4-Substraten und Einfluss von Nahrung",
+   "quelle": "Cook et al., Cancer Chemother Pharmacol 2026 · PMID 43158918",
+   "kurz": "Untersucht werden pharmakokinetische Analysen von Opevesostat aus einer Arzneimittelinteraktionskohorte bei Männern mit fortgeschrittenem Prostatakarzinom sowie aus einer Studie zum Einfluss einer Mahlzeit bei gesunden Probanden. Insgesamt nahmen 28 Männer an diesen Studien teil. Die Midazolam-Exposition war durch Opevesostat nicht wesentlich verändert (AUClast GMR 0,88; AUCinf GMR 0,85; Cmax GMR 0,92). Bei hochfettem Essen im Vergleich zu nüchtern war die Gesamtexposition von Opevesostat konsistent (AUClast GMR 0,97; AUCinf GMR 0,97), die Cmax war jedoch verringert (GMR 0,59).",
+   "praxis": "Die Pharmakokinetik von Midazolam wurde durch Opevesostat nicht relevant beeinflusst, was darauf hindeutet, dass Opevesostat sicher gemeinsam mit CYP3A4-metabolisierten Arzneimitteln gegeben werden kann. Die Gesamtexposition von Opevesostat war unter nüchternen und hochfettigen Mahlzeitbedingungen im Allgemeinen konsistent, was nahelegt, dass beide Bedingungen in der klinischen Praxis angewendet werden können.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158918/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pharmacokinetics of the steroidogenesis inhibitor opevesostat (ODM-208/MK-5684): interaction potential with CYP3A4 substrates and effect of food.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43199633",
+   "typ": "studie",
+   "status": "RCT · World J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "stein",
+    "niere"
+   ],
+   "titel": "Eine vergleichende Studie zu flexiblen und navigierbaren Saug-Harnleiter-Zugangsschleusen im Vergleich zu traditionellen Harnleiter-Zugangsschleusen bei der retrograden intrarenalen Chirurgie: eine randomisierte kontrollierte Studie.",
+   "quelle": "Ateya et al., World J Urol 2026 · PMID 43199633",
+   "kurz": "Verglichen wurde die flexible und navigierbare Saug-Harnleiter-Zugangsschleuse (FANS) mit der traditionellen Harnleiter-Zugangsschleuse (UAS) bei der retrograden intrarenalen Chirurgie (RIRS), mit Schwerpunkt auf steinfreien Raten und postoperativen Komplikationen. Es handelte sich um eine offene, randomisierte kontrollierte Studie mit 80 Patienten ab 14 Jahren mit einem Einzelstein der Niere oder des Harnleiters von höchstens 2 cm. Eine Dormia-Schlinge war in der traditionellen UAS-Gruppe deutlich häufiger nötig als in der FANS-Gruppe (40 % vs. 0 %, P < 0,001). Die steinfreien Raten waren in der FANS-Gruppe nach 6 Wochen (77,5 % vs. 42,5 %, P = 0,006) und nach 12 Wochen (82,5 % vs. 52,5 %, P = 0,013) höher. Schwere Hämaturie trat in der FANS-Gruppe häufiger auf (20 % vs. 2,5 %, P = 0,029); es gab keinen klinisch bedeutsamen Hämoglobinabfall und keine Transfusion.",
+   "praxis": "FANS war mit höheren steinfreien Raten und weniger Zusatzeingriffen verbunden als die traditionelle UAS. Die häufiger klassifizierte schwere Hämaturie verdient nach Ansicht der Autoren Beachtung, obwohl kein klinisch bedeutsamer Hämoglobinabfall oder Transfusionsbedarf auftrat.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199633/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A comparative study of flexible and navigable suction ureteral access sheath versus traditional ureteral access sheath in retrograde intrarenal surgery: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43196450",
+   "typ": "studie",
+   "status": "RCT · Scand J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "stein",
+    "niere"
+   ],
+   "titel": "Klinische Ergebnisse nach zwei aufeinanderfolgenden ESWL-Behandlungen innerhalb von 1 Woche im Vergleich zu zwei Behandlungen im Abstand von 3 Wochen: eine randomisierte Studie.",
+   "quelle": "Utter et al., Scand J Urol 2026 · PMID 43196450",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass zwei ESWL-Sitzungen innerhalb einer Woche die Zeit bis zum Behandlungsabschluss verkürzen könnten, ohne die steinfreie Rate zu verringern oder Komplikationen zu erhöhen. Es handelt sich um eine explorative Studie mit begrenzter Fallzahl, weshalb alle Ergebnisse mit Vorsicht zu interpretieren sind.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43196450/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical outcomes after two consecutive ESWL treatments in 1 week versus two treatments 3 weeks apart: a randomised trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43165082",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "blase",
+    "funktion"
+   ],
+   "titel": "Elektronische versus papierbasierte Blasentagebücher bei Erwachsenen mit Symptomen der unteren Harnwege: eine systematische Übersichtsarbeit und Metaanalyse zur Übereinstimmung",
+   "quelle": "Bou Kheir et al., World J Urol 2026 · PMID 43165082",
+   "kurz": "Es wird untersucht, wie gut elektronische und papierbasierte Blasentagebücher bei Erwachsenen mit Symptomen der unteren Harnwege (LUTS) übereinstimmen, sowie Zuverlässigkeit, Vollständigkeit der Daten, Adhärenz und Patientenakzeptanz bewertet. Es handelt sich um eine systematische Übersichtsarbeit nach PRISMA-Richtlinien mit Metaanalyse, die sieben vergleichende Studien mit 545 Teilnehmern einschloss. Die gepoolten Intraklassen-Korrelationskoeffizienten lagen bei 0,82 (95%-KI 0,73 bis 0,89) für Miktionen pro Tag, bei 0,90 (95%-KI 0,73 bis 0,97) für Harndrang-Inkontinenz und bei 0,85 (95%-KI 0,59 bis 0,95) für Belastungsinkontinenz. Elektronische Tagebücher zeigten meist eine gute bis exzellente Test-Retest-Zuverlässigkeit, für Nykturie jedoch eine niedrigere (ICC = 0,53). Die Ausfüllquoten lagen zwischen 77 und 90 %, die Patientenakzeptanz war überwiegend günstig.",
+   "praxis": "Elektronische Blasentagebücher scheinen vergleichbare Messwerte wie papierbasierte Formate zu liefern, mit möglichen Vorteilen bei Adhärenz, Datenvollständigkeit und Patientenakzeptanz. Wegen methodischer Heterogenität und begrenzter vergleichender Evidenz lassen sich jedoch keine endgültigen Aussagen zur Austauschbarkeit treffen. Weitere standardisierte Validierungsstudien sind erforderlich, um die Messübereinstimmung zu belegen und die klinische Umsetzung zu leiten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43165082/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Electronic versus paper bladder diaries in adults with lower urinary tract symptoms: a systematic review and meta-analysis of agreement.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43142661",
+   "typ": "studie",
+   "status": "RCT · Urogynecology (Phila)",
+   "datum": "2026-12",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Sakral-abdominale Elektroakupunktur bei weiblicher Belastungsinkontinenz",
+   "quelle": "Jia et al., Urogynecology (Phila) 2027 · PMID 43142661",
+   "kurz": "Untersucht wird, ob Elektroakupunktur an sakralen und abdominalen Akupunkturpunkten zusammen mit Beckenbodentraining die Belastungsinkontinenz bei Frauen besser behandelt als Beckenbodentraining allein oder Beckenbodentraining mit nur sakraler Elektroakupunktur. Es handelt sich um eine randomisierte kontrollierte Studie mit 156 Frauen mit leichter bis mittelschwerer Belastungsinkontinenz, die auf drei Gruppen verteilt wurden. Die Gruppe mit der Kombinationstherapie erreichte die höchste Ansprechrate von 92,31 %. Diese war signifikant höher als in der Gruppe mit Beckenbodentraining plus sakraler Elektroakupunktur (86,54 %) und in der Gruppe mit Beckenbodentraining allein (71,15 %; P < 0,05). In allen drei Gruppen verbesserten sich alle Zielgrößen vom Ausgangswert bis zum Behandlungsende signifikant.",
+   "praxis": "Sakral-abdominale Elektroakupunktur in Kombination mit Beckenbodentraining führt laut den Autoren zu einer deutlich höheren zusammengesetzten Ansprechrate als Beckenbodentraining allein oder Beckenbodentraining mit nur sakraler Elektroakupunktur bei leichter bis mittelschwerer weiblicher Belastungsinkontinenz.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43142661/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Sacral-Abdominal Electroacupuncture for Female Stress Urinary Incontinence.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43056831",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Cancer Radiother",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Prostatakarzinom-Brachytherapie: SFRO-Leitlinien, Aktualisierung 2025.",
+   "quelle": "Nebbache et al., Cancer Radiother 2026 · PMID 43056831",
+   "kurz": "Der Artikel überprüft die Indikationen, Techniken, onkologischen Ergebnisse und die aktuelle Rolle der Brachytherapie beim Prostatakarzinom. Er behandelt sowohl permanente Iod-125-Seed-Implantate als auch die Hochdosis-Brachytherapie (HDR). Das Abstract enthält keine konkreten Studienergebnisse oder Zahlen.",
+   "praxis": "Das Abstract enthält keine ausdrückliche Schlussfolgerung der Autoren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056831/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prostate cancer brachytherapy: SFRO guidelines, update 2025.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43200391",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-11",
+   "bereich": [
+    "funktion",
+    "blase"
+   ],
+   "titel": "Beckenbodenmuskeltraining versus Matten-Pilates mit Anleitung zur Beckenbodenkontraktion bei postmenopausalen Frauen mit Belastungsinkontinenz: Eine randomisierte kontrollierte Studie.",
+   "quelle": "de Oliveira et al., J Bodyw Mov Ther 2026 · PMID 43200391",
+   "kurz": "Verglichen wurde, ob Beckenbodenmuskeltraining (PFMT) oder Matten-Pilates mit Anleitung zur Beckenbodenkontraktion bei postmenopausalen Frauen mit Belastungsinkontinenz wirksamer ist. Es handelte sich um eine randomisierte kontrollierte Studie mit 24 Frauen. Die Inkontinenzschwere (ICIQ-SF) unterschied sich zwischen den Gruppen nicht (angepasste mittlere Differenz 0,20 Punkte; 95%-KI -4,12 bis 4,53; p = 0,921). PFMT verbesserte die Kraft des Beckenbodens (mittlere Differenz 0,98 Grad; 95%-KI 0,34 bis 1,62) und die Ausdauer (mittlere Differenz 2,35 s; 95%-KI 0,32 bis 4,38) sowie die nächtliche Miktionshäufigkeit (mittlere Differenz -0,99 pro Nacht; 95%-KI -1,73 bis -0,25) stärker; nach Holm-Adjustierung blieb nur der Kraftunterschied signifikant. Tagesmiktion, Leckageepisoden und Sexualfunktion unterschieden sich nicht.",
+   "praxis": "PFMT verbesserte die Beckenbodenkraft und, weniger robust, Ausdauer und nächtliche Miktion stärker als Matten-Pilates mit Anleitung zur Beckenbodenkontraktion, war aber bei Inkontinenzschwere, Leckage, Tagesmiktion und Sexualfunktion nicht überlegen. Angesichts der kleinen Stichprobe, fehlender Daten und der Vielzahl an Endpunkten sind diese Befunde vorläufig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200391/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pelvic floor muscle training versus mat pilates with pelvic floor muscle contraction cueing in postmenopausal women with stress urinary incontinence: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43063577",
+   "typ": "studie",
+   "status": "RCT · Eur J Obstet Gynecol Reprod Biol",
+   "datum": "2026-11",
+   "bereich": [
+    "blase",
+    "funktion"
+   ],
+   "titel": "Verbessert topisches Estriol als Zusatztherapie die Ergebnisse von Solifenacin bei postmenopausaler überaktiver Blase? Eine doppelblinde randomisierte klinische Studie",
+   "quelle": "Hakim et al., Eur J Obstet Gynecol Reprod Biol 2027 · PMID 43063577",
+   "kurz": "Untersucht wird, ob topisches Estriol als Zusatz zu Solifenacin 5 mg die Symptome einer überaktiven Blase und die Lebensqualität bei postmenopausalen Frauen verbessert. Es handelt sich um eine doppelblinde randomisierte kontrollierte Studie mit 40 Teilnehmerinnen, die über 12 Wochen beobachtet wurden. Beide Gruppen zeigten eine klinische Verbesserung (p < 0,05). Zwischen der Kontrollgruppe (Solifenacin plus Placebo-Creme) und der Interventionsgruppe (Solifenacin plus Estriol-Creme) gab es jedoch keine statistisch signifikanten Unterschiede bei den OABSS- oder IIQ-7-Werten nach der Intervention (p > 0,05) und bei den Parametern des Miktionstagebuchs.",
+   "praxis": "Die Autoren schlussfolgern, dass die Zusatztherapie mit topischem Estriol die Wirksamkeit von Solifenacin 5 mg bei Symptomen einer überaktiven Blase bei postmenopausalen Frauen nicht wesentlich verbessert.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43063577/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does adjuvant topical estriol improve Solifenacin outcomes in postmenopausal Overactive Bladder?: A Double-Blind randomized clinical trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43019814",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Obstet Gynecol Reprod Biol",
+   "datum": "2026-11",
+   "bereich": [
+    "blase",
+    "funktion"
+   ],
+   "titel": "Der Einfluss der nicht-radikalen Hysterektomie auf die Harnfunktion: urodynamische Untersuchung – eine systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Arseni et al., Eur J Obstet Gynecol Reprod Biol 2027 · PMID 43019814",
+   "kurz": "Die Autoren untersuchen mittels systematischer Übersichtsarbeit und Meta-Analyse, ob eine nicht-radikale Hysterektomie urodynamische Funktionsstörungen verursacht. Im Abstract wird eine Fallzahl von 738 Patientinnen aus sechs Studien genannt. Postoperativ zeigten sich bei den genannten urodynamischen Parametern keine signifikanten Veränderungen. Dies betrifft Q-max, Blasenkapazität, Restharnvolumen, maximalen Harnröhrenverschlussdruck, Miktionsvolumen und Blasenvolumen beim ersten Harndrang.",
+   "praxis": "Die Autoren schließen, dass die nicht-radikale Hysterektomie nach dieser Meta-Analyse nicht mit signifikanten postoperativen Veränderungen bei zentralen urodynamischen Parametern einhergeht.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43019814/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42918424",
+   "typ": "studie",
+   "status": "RCT · Ann Oncol",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Capivasertib plus Abirateron bei PTEN-defizientem de novo metastasiertem hormonsensitivem Prostatakarzinom: aktualisierte Überlebensanalyse von CAPItello-281",
+   "quelle": "Fizazi et al., Ann Oncol 2027 · PMID 42918424",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42918424/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Capivasertib plus abiraterone in PTEN-deficient de novo metastatic hormone-sensitive prostate cancer: updated survival analysis from CAPItello-281.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42900782",
+   "typ": "studie",
+   "status": "RCT · Prostate",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Nachträgliche Erkennung klinisch signifikanten Prostatakarzinoms nach verdächtiger MRT und initial negativer Biopsie für csPCa: Eine longitudinale Subgruppenanalyse der MULTIPROS-Studie",
+   "quelle": "Aloufi et al., Prostate 2027 · PMID 42900782",
+   "kurz": "Fazit der Autoren: Die meisten Erkennungen erfolgten früh, ein Muster, das mit möglichen Einschränkungen der Ausgangsbiopsie vereinbar ist, wobei der biologische Zeitpunkt des Krankheitsbeginns aus diesen Daten nicht bestimmt werden kann. Die selektive Nachbeobachtung schränkt die Interpretation des Nachweisanteils und des Gruppenvergleichs ein. Die identifizierten Assoziationen erfordern eine externe Validierung, und das Modell sollte klinisch nicht verwendet werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42900782/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Subsequent Detection of Clinically Significant Prostate Cancer After Suspicious MRI and an Initial Biopsy Negative for csPCa: A Longitudinal Subgroup Analysis of the MULTIPROS Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42896814",
+   "typ": "studie",
+   "status": "Meta-Analyse · Toxicol Lett",
+   "datum": "2026-10",
+   "bereich": [
+    "funktion"
+   ],
+   "titel": "Assoziation der Exposition gegenüber Bisphenol A mit hormonbedingten benignen und malignen Erkrankungen: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Soleman et al., Toxicol Lett 2026 · PMID 42896814",
+   "kurz": "Die Autoren untersuchten, ob eine Exposition gegenüber Bisphenol A mit dem Risiko hormonbedingter gutartiger und bösartiger Erkrankungen zusammenhängt. Eingeschlossen wurden humane Fall-Kontroll-Studien, die bis Februar 2024 gesucht wurden, wobei 44 Studien in die finale Analyse aufgenommen wurden. Eine Exposition gegenüber BPA war mit PCOS (SMD=1,19; CI95: 0,70-1,67), gutartigen endometrialen Erkrankungen (SMD=0,94; CI95: 0,15-1,73) und Brustkrebs (SMD=0,68; CI95: 0,44-0,92) assoziiert. Diese Zusammenhänge zeigten jedoch erhebliche Heterogenität.",
+   "praxis": "Die Autoren schließen, dass BPA-Exposition mit dem Risiko endokrin-bedingter gutartiger und bösartiger Erkrankungen wie PCOS, Brustkrebs und gutartigen endometrialen Erkrankungen assoziiert ist. Die Interpretation dieser Befunde ist jedoch durch erhebliche Heterogenität eingeschränkt, die großteils auf kleine Fallzahlen in Fall- und Kontrollgruppen zurückzuführen ist.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896814/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of Bisphenol A exposure on hormone-associated benign and malignant disorders: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42934012",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Oncol",
+   "datum": "2026-10",
+   "bereich": [
+    "niere",
+    "blase"
+   ],
+   "titel": "Neoadjuvante Therapie bei Patienten mit Urothelkarzinom des oberen Harntrakts: Ein aktualisiertes systematisches Review und eine Meta-Analyse",
+   "quelle": "Di Bello et al., Eur Urol Oncol 2026 · PMID 42934012",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die NAC mit günstigen onkologischen Ergebnissen im Vergleich zur RNU allein verbunden war. Das Fehlen prospektiver randomisierter Studien schränkt die Aussagekraft der Evidenz jedoch ein, weitere qualitativ hochwertige Studien sind nötig, um diese Befunde zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42934012/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neoadjuvant Therapy in Patients with Upper Tract Urothelial Cancer: An Updated Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42929692",
+   "typ": "studie",
+   "status": "RCT · N Engl J Med",
+   "datum": "2026-10",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Durvalumab, Tremelimumab und Enfortumab-Vedotin bei muskelinvasivem Blasenkarzinom",
+   "quelle": "Powles et al., N Engl J Med 2026 · PMID 42929692",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass eine perioperative Behandlung mit Durvalumab, mit oder ohne Tremelimumab, plus drei Zyklen neoadjuvantem Enfortumab-Vedotin das ereignisfreie Überleben im Vergleich zur alleinigen Operation signifikant verbesserte. Durvalumab plus Enfortumab-Vedotin führte zudem zu einem signifikant besseren Gesamtüberleben als die alleinige Operation. Bei mehr als der Hälfte der Patienten in den Durvalumab-Gruppen traten Nebenwirkungen Grad 3 oder höher auf, unabhängig von der Ursache.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42929692/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42893851",
+   "typ": "studie",
+   "status": "RCT · BJU Int",
+   "datum": "2026-10",
+   "bereich": [
+    "stein",
+    "funktion"
+   ],
+   "titel": "Transiente Apnoe zur Bewegungskontrolle während der flexiblen ureterorenoskopischen Lithotripsie: eine randomisierte Studie.",
+   "quelle": "Yu et al., BJU Int 2027 · PMID 42893851",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass transiente Apnoe die Lithotripsieeffizienz verbesserte und die Operationszeit verkürzte, bei höherer vom Chirurgen bewerteter Zielstabilität. Der Nutzen war überwiegend intraoperativ; es gab keinen Hinweis auf eine bessere postoperative Steinfreiheit. Protokollierte TA kann laut den Autoren eine kurze intraoperative Option zur Bewegungskontrolle mit Präoxygenierung, kontinuierlicher Anästhesieüberwachung und individualisiertem Abbruch darstellen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42893851/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Transient apnoea for motion control during flexible ureteroscopic lithotripsy: a randomised trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42852578",
+   "typ": "studie",
+   "status": "RCT · BJU Int",
+   "datum": "2026-10",
+   "bereich": [
+    "stein",
+    "infekt"
+   ],
+   "titel": "Eine neuartige Harnleiterschienen-Beschichtung verringert Verkrustungen und verbessert die Verträglichkeit in einer randomisierten Studie",
+   "quelle": "Vistunov et al., BJU Int 2027 · PMID 42852578",
+   "kurz": "Die Studie untersuchte, ob eine neuartige, mit Sulfonsäure beschichtete Harnleiterschiene Verkrustungen und Lebensqualität bei Patienten mit Harnsteinleiden verbessert. Es handelte sich um eine prospektive, randomisierte, kontrollierte Studie an zwei urologischen Zentren in Deutschland mit 100 randomisierten Patienten. Die beschichteten Schienen zeigten eine Reduktion des mittleren Verkrustungsgewichts um 49,7 % (mittlere Differenz 22,8 mg; 95%-KI 2,4 bis 43,2; P = 0,006). Der Anstieg der unteren Harnwegsbeschwerden war in der beschichteten Gruppe um 53,8 % geringer, und der Bedarf an antimikrobieller Therapie war signifikant niedriger (7,1 % vs. 31,8 %; P = 0,02). Die Endpunktanalyse umfasste 95 Patienten.",
+   "praxis": "Die Autoren schließen, dass die neuartige Sulfonsäure-Beschichtung gegenüber Standard-Harnleiterschienen signifikante Vorteile bietet, indem sie Verkrustungen reduziert und die Lebensqualität verbessert.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42852578/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A novel ureteric stent coating reduces encrustation and improves tolerability in a randomised trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43155565",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "prostata",
+    "andro"
+   ],
+   "titel": "Bewertung des Frakturrisikos bei Männern mit Prostatakarzinom, die mit Therapien behandelt wurden, die Androgenrezeptor-Signalweg-Inhibitoren enthalten: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Zhu et al., BMC Cancer 2026 · PMID 43155565",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass ARPI-haltige Therapien mit höheren, in den Studien beobachteten kumulativen Risiken für berichtete frakturbezogene unerwünschte Ereignisse aller Grade und Grad ≥ 3 verbunden waren als die jeweiligen randomisierten Kontrollen. Diese Befunde sprechen nach Ansicht der Autoren für eine individualisierte, leitlinienkonforme Beurteilung und Behandlung des Skelettrisikos unter ARPI-basierter Therapie. Unterschiede zwischen einzelnen Wirkstoffen sollten wegen indirekter Vergleiche, heterogener Frakturdefinitionen und begrenzter Daten in einigen Subgruppen nur vorsichtig interpretiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155565/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Evaluation of bone fracture risk among men with prostate cancer treated with androgen receptor pathway inhibitor-containing therapies: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42759951",
+   "typ": "studie",
+   "status": "RCT · BJU Int",
+   "datum": "2026-09",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Die Rolle der PSA-Dichte bei der Nachsorge von Männern mit einem negativen MRT in der Göteborg-2-Studie",
+   "quelle": "Möller et al., BJU Int 2027 · PMID 42759951",
+   "kurz": "Fazit der Autoren: Die PSAD teilt das langfristige Risiko für klinisch signifikanten Prostatakrebs nach einem negativen MRT ein und unterstützt eine risikoadaptierte Nachsorge im Prostatakrebs-Screening. Die Autoren betonen, dass auch Männer mit niedriger PSAD weiterhin regelmäßige PSA-basierte Nachsorge benötigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42759951/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The role of PSA density in the follow up of men with a negative MRI in the Göteborg-2 trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42689553",
+   "typ": "leitlinie",
+   "status": "Leitlinie · J Urol",
+   "datum": "2026-09",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Aktualisierungen 2026 zur Diagnose und Behandlung des nicht muskelinvasiven Blasenkarzinoms: AUA/SUO-Leitlinie",
+   "quelle": "Clark et al., J Urol 2027 · PMID 42689553",
+   "kurz": "Fazit der Autoren: Die Autoren sehen die Leitlinienaktualisierungen als Hilfe, um Ärztinnen und Ärzte bei Beurteilung und Behandlung von NMIBC-Patienten auf Basis der derzeit verfügbaren Evidenz zu unterstützen. Zukünftige Studien seien notwendig, um diese Aussagen weiter zu stützen oder zu verfeinern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42689553/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO Guideline.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42767873",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Eur Urol Oncol",
+   "datum": "2026-09",
+   "bereich": [
+    "andro",
+    "rekon"
+   ],
+   "titel": "Quantität verbessert Qualität: Bessere Behandlungsergebnisse für Patienten mit Hodenkrebs durch zentralisierte Versorgung – Empfehlungen des Leitlinien-Panels der Europäischen Gesellschaft für Urologie zum Hodenkrebs",
+   "quelle": "Oing et al., Eur Urol Oncol 2026 · PMID 42767873",
+   "kurz": "Das Abstract beschreibt die Behandlung von Patienten mit Hodenkrebs, auch in fortgeschrittenen metastasierten Stadien. Es wird erörtert, wie eng der Behandlungserfolg bei fortgeschrittener Erkrankung mit der multidisziplinären onkologischen und chirurgischen Expertise des behandelnden Zentrums zusammenhängt. Angaben zu Studiendesign oder Fallzahl enthält das Abstract nicht. Patienten mit Hodenkrebs erreichen auch in fortgeschrittenen metastasierten Stadien sehr hohe Heilungsraten. Der Behandlungserfolg bei fortgeschrittener Erkrankung ist eng mit der Expertise des behandelnden Zentrums verknüpft.",
+   "praxis": "Die Autoren weisen darauf hin, dass der Behandlungserfolg bei fortgeschrittenem Hodenkrebs eng mit der multidisziplinären onkologischen und chirurgischen Expertise des behandelnden Zentrums zusammenhängt. Ausdrückliche weitergehende Schlussfolgerungen nennt das Abstract nicht.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42767873/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Quantity Improves Quality: Better Outcomes for Patients with Testicular Cancer Through Centralised Care: Recommendations from the European Association of Urology Guidelines Panel on Testicular Cancer.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42758284",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Radiol",
+   "datum": "2026-09",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Quantitative MRT zur Einteilung des Nierenzellkarzinoms nach WHO/ISUP-Grad: systematische Übersichtsarbeit und diagnostische Metaanalyse",
+   "quelle": "Kiani et al., Eur Radiol 2027 · PMID 42758284",
+   "kurz": "Fazit der Autoren: Die quantitative MRT, insbesondere diffusionsbasierte Messgrößen, zeigt nur eine bescheidene Genauigkeit bei der Einteilung des WHO/ISUP-Grades. Radiomics- und Deep-Learning-Modelle mit MRT erreichen eine höhere diagnostische Leistung, die Ergebnisse sind jedoch weniger einheitlich. Vor einer klinischen Anwendung sind standardisierte multiparametrische Protokolle, externe Validierung und Studien zur Auswirkung auf Entscheidungen erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42758284/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Quantitative MRI for World Health Organisation/International Society of Urological Pathology Grading of Renal Cell Carcinoma: a systematic review and diagnostic meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42784564",
+   "typ": "studie",
+   "status": "RCT · J Urol",
+   "datum": "2026-09",
+   "bereich": [
+    "stein",
+    "niere"
+   ],
+   "titel": "Multizentrische randomisierte kontrollierte Studie zum Vergleich von pulsmoduliertem Holmium:YAG-Laser und Thulium-Faserlaser bei der retrograden intrarenalen Chirurgie zur Behandlung von Nierensteinen als Staub (Dusting)",
+   "quelle": "Knoedler et al., J Urol 2027 · PMID 42784564",
+   "kurz": "Die Studie vergleicht die Steinfreiheitsrate und die Effizienz von pulsmoduliertem Holmium:YAG-Laser und Thulium-Faserlaser bei der retrograden intrarenalen Chirurgie, da frühere Einzentren- und retrospektive Studien widersprüchliche Ergebnisse lieferten. Es handelt sich um eine multizentrische randomisierte kontrollierte Studie mit 5 US-Zentren, in die erwachsene Patienten mit intrarenalen Steinen von 5 bis 20 mm aufgenommen wurden; 178 Patienten wurden eingeschlossen. Die Steinfreiheitsrate (ohne Fragmente) betrug 52,9 % (36/68) für den Holmium:YAG-Laser und 52,3 % (34/65) für den Thulium-Faserlaser (P = 0,942). Auch Eingriffsdauer, Laserzeit, Lasereffizienz und Komplikationsraten unterschieden sich zwischen den Gruppen nicht statistisch signifikant.",
+   "praxis": "Die Autoren fanden keinen statistisch signifikanten Unterschied in Steinfreiheitsrate, Komplikationen oder Effizienz zwischen den beiden Lasern. Beide seien wirksam bei intrarenalen Steinen ≤ 2 cm. Die Wahl des Lasers könne durch die Präferenzen des Chirurgen und der Einrichtung bestimmt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42784564/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Multicenter Randomized Controlled Trial Comparing Pulse-Modulated Holmium:YAG Laser and Thulium Fiber Laser in Retrograde Intrarenal Surgery for Dusting Kidney Stones.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42700545",
+   "typ": "studie",
+   "status": "RCT · Clinics (Sao Paulo)",
+   "datum": "2026-09",
+   "bereich": [
+    "blase",
+    "funktion",
+    "rekon"
+   ],
+   "titel": "Auswirkungen verschiedener Beckenbodentrainingsformen und kombinierter Behandlungsschemata auf Muskelkraft, Funktion und Rezidivrate bei Patientinnen mit Belastungsinkontinenz nach vaginaler Entbindung",
+   "quelle": "Li et al., Clinics (Sao Paulo) 2026 · PMID 42700545",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42700545/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of various pelvic floor muscle training forms and combined regimens on muscle strength, function, and recurrence rate in post-vaginal delivery stress urinary incontinence patients.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42579906",
+   "typ": "studie",
+   "status": "RCT · Clinics (Sao Paulo)",
+   "datum": "2026-08",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Pharmakokinetische und bioäquivalente Bewertung von zwei Abirateronacetat-Tabletten unter nüchternen Bedingungen bei gesunden chinesischen Freiwilligen.",
+   "quelle": "Shi et al., Clinics (Sao Paulo) 2026 · PMID 42579906",
+   "kurz": "Die Studie prüfte, ob ein Generikum und ein Originalpräparat von Abirateronacetat 250 mg unter nüchternen Bedingungen bioäquivalent sind, bei gesunden chinesischen Teilnehmenden. Es handelte sich um ein randomisiertes Crossover-Design mit 45 Teilnehmenden. Die Ergebnisse zeigten keine nennenswerten Unterschiede zwischen den beiden Präparaten hinsichtlich der maximalen Plasmakonzentration (C_max) und der Flächen unter der Kurve (AUC0-t und AUC0-∞).",
+   "praxis": "Die statistische Auswertung bestätigte, dass das Generikum und das Originalpräparat unter nüchternen Bedingungen bioäquivalent sind.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42579906/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pharmacokinetic and bioequivalence evaluation of two abiraterone acetate tablets under fasting conditions in healthy Chinese volunteers.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42492319",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clinics (Sao Paulo)",
+   "datum": "2026-07",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "En-bloc- versus konventionelle Resektion des primären Blasentumors: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Rezende et al., Clinics (Sao Paulo) 2026 · PMID 42492319",
+   "kurz": "Die Studie vergleicht die perioperativen, funktionellen und onkologischen Ergebnisse der konventionellen TURBT (cTURBT) und der En-bloc-Resektion (ERBT) bei nicht muskelinvasivem Blasenkarzinom (NMIBC). Eingeschlossen wurden nur randomisierte kontrollierte Studien (RCTs), insgesamt 16 Studien mit 2.654 Patienten. Die Operationsdauer war in der ERBT-Gruppe länger (MD = 3,09; 95 % KI 0,15 bis 6,03). Die Katheterisierungsdauer (MD = -0,54; 95 % KI -0,97 bis -0,11) und die Krankenhausverweildauer (MD = -0,83; 95 % KI -1,41 bis -0,25) waren in der ERBT-Gruppe kürzer. Die Gesamtzahl perioperativer Komplikationen war in der ERBT-Gruppe niedriger, ohne statistisch signifikanten Unterschied. Die ERBT war mit einer geringeren Wahrscheinlichkeit für einen Obturatorreflex verbunden (OR = 5,44; 95 % KI 1,61 bis 18,34). Onkologische Ergebnisse unterschieden sich nicht signifikant zwischen den Gruppen.",
+   "praxis": "ERBT und cTURBT zeigten keinen Unterschied in den kurzfristigen onkologischen Ergebnissen. Obwohl die ERBT die Gesamtkomplikationsrate nicht senkte, zeigte sie einen Nutzen bei der Verringerung des Auftretens eines Obturatorreflexes und einer kürzeren Krankenhausverweildauer. Weitere randomisierte kontrollierte Studien mit Langzeitnachbeobachtung und einem breiteren Spektrum an Tumorgrößen sind notwendig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42492319/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "En bloc versus conventional resection of primary bladder tumor: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42468376",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clinics (Sao Paulo)",
+   "datum": "2026-07",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Prognostische Rolle des Glasgow Prognostic Score und des modifizierten Glasgow Prognostic Score bei Patienten mit Nierenzellkarzinom unter Immuntherapie: eine Meta-Analyse.",
+   "quelle": "Zhang et al., Clinics (Sao Paulo) 2026 · PMID 42468376",
+   "kurz": "Untersucht wird, wie gut der GPS und der mGPS die Prognose von Patienten mit Nierenzellkarzinom unter Immuntherapie vorhersagen. Es handelt sich um eine Meta-Analyse mit neun geeigneten Studien. Patienten mit hohem GPS/mGPS hatten ein deutlich höheres Sterberisiko als Patienten mit niedrigem GPS/mGPS (Gesamtüberleben: HR = 2,48; 95 %-KI 2,05-2,99; p < 0,001) sowie ein höheres Progressionsrisiko (progressionsfreies Überleben: HR = 1,84; 95 %-KI 1,61-2,11; p < 0,001). Der Effekt war bei metastasierten Patienten stärker ausgeprägt (HR = 3,18) als bei Patienten ohne Metastasen (HR = 1,94).",
+   "praxis": "Die Autoren schlussfolgern, dass GPS/mGPS als wirksame Biomarker zur Vorhersage des Überlebens bei Nierenzellkarzinom-Patienten unter ICI-Therapie dienen können und ein hoher GPS bzw. mGPS mit einem erhöhten Sterberisiko verbunden ist. Weitere randomisierte kontrollierte Studien seien notwendig, um das prognostische Potenzial von GPS/mGPS zu untersuchen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42468376/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prognostic role of the Glasgow prognostic score and modified Glasgow prognostic score in patients with renal cell carcinoma undergoing immunotherapy: a meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42176865",
+   "typ": "studie",
+   "status": "Meta-Analyse · Int J Radiat Oncol Biol Phys",
+   "datum": "2026-05",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Elektive nodale Strahlentherapie beim lokalisierten Prostatakarzinom: eine Metaanalyse",
+   "quelle": "Roy et al., Int J Radiat Oncol Biol Phys 2027 · PMID 42176865",
+   "kurz": "Es wurde untersucht, ob eine Bestrahlung des gesamten Beckens (WPRT) bei lokalisiertem Prostatakarzinom einen Nutzen gegenüber einer alleinigen Prostatabestrahlung hat. Dazu wurden alle randomisierten Studien der Phase III zu diesem Thema zusammengefasst, die zwischen 1980 und 2025 durchgeführt wurden; insgesamt wurden 4 randomisierte Studien mit 4465 Patienten eingeschlossen. Die Ganzbeckenbestrahlung verbesserte das Gesamtüberleben nicht (HR 1,05; 95%-KI 0,95-1,16; I² = 0%). Auch für das biochemische Rezidiv (HR 0,82; 95%-KI 0,63-1,07; I² = 76%) und für Fernmetastasen (HR 0,88; 95%-KI 0,58-1,34; I² = 68%) zeigte sich kein signifikanter Vorteil. Die hohe Heterogenität ging vor allem auf die POP-RT-Studie zurück; ohne sie verschwand sie, wobei das HR für das biochemische Rezidiv 0,91 (95%-KI 0,81-1,02; I² = 0%) und für Fernmetastasen 1,06 (95%-KI 0,87-1,29; I² = 0%) betrug.",
+   "praxis": "Die Autoren konnten bei unselektierten Patienten mit lokalisiertem Prostatakarzinom keinen relevanten Nutzen der Ganzbeckenbestrahlung gegenüber der reinen Prostatabestrahlung nachweisen. Sie halten eine Metaanalyse auf Basis individueller Patientendaten für notwendig, um zu klären, ob bestimmte Untergruppen konsistent von der Ganzbeckenbestrahlung profitieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42176865/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Elective Nodal Radiation Therapy in Localized Prostate Cancer: A Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42120270",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Oncol",
+   "datum": "2026-05",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Neoadjuvante intravesikale Therapie bei Patienten mit nicht-muskelinvasivem Blasenkarzinom: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Zaurito et al., Eur Urol Oncol 2026 · PMID 42120270",
+   "kurz": "Die Autoren untersuchten, ob eine intravesikale Therapie vor der transurethralen Resektion des Blasentumors (TURBT) bessere Ergebnisse liefert als die TURBT allein, bei Patienten mit nicht-muskelinvasivem Blasenkarzinom (NMIBC). Dazu werteten sie prospektive Studien aus, die das rezidivfreie Überleben (RFS) erfassten; acht Studien wurden in die systematische Übersicht und sechs in die Metaanalyse eingeschlossen. Eine Fallzahl wird im Abstract nicht genannt. Das 1-, 2- und 3-Jahres-RFS betrug nach neoadjuvanter Therapie und anschließender TURBT 96 % (95%-KI: 92-100 %), 82 % (95%-KI: 60-100 %) bzw. 77 % (95%-KI: 56-97 %). Bei alleiniger TURBT lagen die Werte bei 76 % (95%-KI: 61-91 %), 55 % (95%-KI: 32-77 %) bzw. 54 % (95%-KI: 31-78 %). Die Hazard Ratio betrug 0,42 (95%-KI: 0,29-0,61; p < 0,001), und es traten keine Nebenwirkungen Grad 3-5 auf.",
+   "praxis": "Die neoadjuvante intravesikale Therapie vor der TURBT führt laut den Autoren zu einem höheren kurzfristigen RFS als die alleinige TURBT, ohne Nebenwirkungen Grad 3-5 zu verursachen. Die Autoren betonen, dass für eine routinemäßige klinische Anwendung zunächst ausreichend große randomisierte Studien nötig sind, um Patientenauswahl, optimale Behandlungsschemata und die Dauerhaftigkeit des beobachteten Nutzens zu klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42120270/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neoadjuvant Intravesical Therapy for Patients with Non-muscle-invasive Bladder Cancer: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm41633311",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clinics (Sao Paulo)",
+   "datum": "2026-02",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Sechs IL-8-Genpolymorphismen und die gesamte Krebsanfälligkeit – eine umfassende Analyse, insbesondere beim Prostatakarzinom",
+   "quelle": "Zhang et al., Clinics (Sao Paulo) 2026 · PMID 41633311",
+   "kurz": "Die Studie untersucht, ob bestimmte IL-8-Genpolymorphismen mit der Krebsanfälligkeit zusammenhängen. Dazu wurde eine Meta-Analyse von 104 Fall-Kontroll-Studien mit 26.029 Fällen und 31.577 Kontrollen durchgeführt, ergänzt durch eine ELISA-basierte Untersuchung der Serum-IL-8-Spiegel bei Prostatakarzinom-Patienten nach Genotyp. Der Polymorphismus +2767 war mit einer signifikanten Senkung des Krebsrisikos insgesamt assoziiert. Der Polymorphismus +781 erhöhte das Krebsrisiko speziell bei kaukasischen Populationen. Der Polymorphismus -251 zeigte eine starke Assoziation mit dem Krebsrisiko, insbesondere bei gemischten/asiatischen Populationen, Magenkrebs, Lungenkrebs und klinikbasierten Studien. Patienten mit den Genotypen -251 AA/AC hatten erhöhte IL-8-Serumspiegel.",
+   "praxis": "Die Autoren bezeichnen den IL-8-Polymorphismus -251 als Hochrisiko-Biomarker und +2767 als schützende Variante. Sie schlussfolgern, dass die IL-8-Genotypisierung ein potenzielles Instrument zur ethnisch spezifischen Risikostratifizierung und Prognosevorhersage sein könnte.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41633311/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Six IL-8 gene polymorphisms and the entire cancer susceptibility according to a comprehensive analysis especially in prostate cancer.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm41507018",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Oncol",
+   "datum": "2026-01",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Auswirkungen kausaler und nicht-kausaler Komponenten des Screenings auf die Prostatakrebs-Mortalität: Eine Mediationsanalyse aus den niederländischen, finnischen und schwedischen Zentren der Europäischen randomisierten Studie zum Prostatakrebs-Screening",
+   "quelle": "Remmers et al., Eur Urol Oncol 2026 · PMID 41507018",
+   "kurz": "Fazit der Autoren: Die durch PSA-basiertes Screening erreichte Reduktion der prostatakrebsspezifischen Mortalität wird laut den Autoren durch günstigere prognostische Merkmale und daraus folgend verbesserte Behandlungsergebnisse verursacht. Die Autoren sehen ihre Befunde als Bestätigung, dass die beobachteten Ergebnisse ein kausaler Effekt des Screenings sind.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41507018/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Causal and Noncausal Components of Screening on Prostate Cancer Mortality: A Mediation Analysis from the Dutch, Finnish, and Swedish Centers of the European Randomized Study of Screening for Prostate Cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41525797",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Ultraschall Med",
+   "datum": "2026-01",
+   "bereich": [
+    "andro",
+    "infekt"
+   ],
+   "titel": "EFSUMB-Leitlinien zum multiparametrischen Ultraschall des Skrotums",
+   "quelle": "Bertolotto et al., Ultraschall Med 2026 · PMID 41525797",
+   "kurz": "Die Leitlinien beschreiben den diagnostischen Wert des multiparametrischen Ultraschalls (MPUS) bei skrotalen Erkrankungen, unter anderem bei akuten Skrotalschmerzen, Traumata, Infertilität, Kryptorchismus und testikulären Inzidentalomen. Sie wurden unter der Schirmherrschaft der EFSUMB entwickelt und basieren auf dem Rahmenwerk des Oxford Centre for Evidence-Based Medicine. MPUS kombiniert B-Bild, Doppler-Sonografie, mikrovaskuläre Bildgebung, kontrastverstärkten Ultraschall (CEUS) und Elastografie und verbessert so die diagnostische Genauigkeit. In den Empfehlungen gilt CEUS als Referenzmethode für die Gefäßuntersuchung, die Elastografie als ergänzendes Verfahren zur Gewebe-Charakterisierung.",
+   "praxis": "Die Leitlinien sollen die MPUS-Praxis standardisieren und die Integration des MPUS in die routinemäßige Bildgebung des Skrotums fördern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41525797/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "EFSUMB Guidelines on Multiparametric Ultrasound of the Scrotum.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm41412841",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Oncol",
+   "datum": "2025-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Docetaxel mit Androgendeprivation und Strahlentherapie bei lokalisiertem Prostatakarzinom mit hohem Risiko: Eine ICECaP-Metaanalyse auf Basis individueller Patientendaten",
+   "quelle": "Ravi et al., Eur Urol Oncol 2026 · PMID 41412841",
+   "kurz": "Fazit der Autoren: Die Zugabe von Docetaxel zu Strahlentherapie und Androgendeprivation führte nicht zu einem signifikanten Vorteil bei der metastasenfreien Überlebenszeit oder beim Gesamtüberleben. Die Autoren halten es für notwendig, klinische Stratifizierung zusammen mit Biomarkern zu untersuchen, um Patienten zu identifizieren, die von einer Intensivierung mit Docetaxel eher profitieren könnten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41412841/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Docetaxel with Androgen Deprivation and Radiotherapy in High-risk Localized Prostate Cancer: An ICECaP Individual Patient Data Meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41207813",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Oncol",
+   "datum": "2025-11",
+   "bereich": [
+    "prostata",
+    "andro"
+   ],
+   "titel": "Neoadjuvante antiandrogene Therapie mit oder ohne MEK- oder SRC-Hemmung bei Prostatakrebs mit ungünstigem Risiko: Eine randomisierte klinische Phase-2-Studie",
+   "quelle": "Agrawal et al., Eur Urol Oncol 2026 · PMID 41207813",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass eine neoadjuvante SRC- oder MEK-Hemmung die EMT-Reaktion auf die Androgenentzugstherapie offenbar nicht abschwächt und klinische oder pathologische Ergebnisse nicht beeinflusst.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41207813/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neoadjuvant Antiandrogen Therapy With or Without MEK or SRC Inhibition for Unfavorable-risk Prostate Cancer: A Phase 2 Randomized Clinical Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41193272",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Oncol",
+   "datum": "2025-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Analysen von prostataspezifischem Antigen und objektiver Ansprechrate in PROpel: Olaparib plus Abirateron versus Placebo plus Abirateron als Erstlinientherapie beim metastasierten kastrationsresistenten Prostatakarzinom",
+   "quelle": "Saad et al., Eur Urol Oncol 2026 · PMID 41193272",
+   "kurz": "Untersucht wurden explorative Auswertungen der PROpel-Studie zur Erstlinientherapie des metastasierten kastrationsresistenten Prostatakarzinoms (mCRPC). Die Analysen betreffen die Intention-to-treat-Population und Subgruppen nach Mutationsstatus (HRRm und BRCAm); die Fallzahl laut Abstract: Olaparib plus Abirateron n = 399, Placebo plus Abirateron n = 397. In der Intention-to-treat-Population lag die objektive Ansprechrate bei 58,4 % mit Olaparib plus Abirateron gegenüber 48,1 % mit Placebo plus Abirateron. Die bestätigte PSA50-Responserate betrug 79,3 % bzw. 69,2 %. Die mediane Zeit bis zur PSA-Progression war 24,2 Monate bzw. 12,0 Monate (HR 0,59; 95 %-KI 0,49-0,71).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41193272/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prostate-specific Antigen and Objective Response Analyses in PROpel: Olaparib Plus Abiraterone Versus Placebo Plus Abiraterone as First-line Therapy for Metastatic Castration-resistant Prostate Cancer.",
+   "pruefung": 2
+  }
+ ]
+}
