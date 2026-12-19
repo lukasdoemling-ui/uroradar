@@ -1,53 +1,140 @@
 {
  "version": 1,
- "generated": "2026-12-19T13:04:15.630Z",
+ "generated": "2026-12-19T13:29:38.656Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-19T12:59:37.645Z",
+  "lauf": "2026-12-19T13:27:02.983Z",
   "ki": "Claude",
-  "versucht": 40,
-  "kurzOk": 35,
+  "versucht": 21,
+  "kurzOk": 17,
   "irrelevant": 2,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 141,
-   "Zahl nicht in der Quelle": 4,
-   "zu lang": 16,
-   "nichts eindeutig belegt – nur Titel": 3
+   "Gegenprüfung: nicht belegt": 65,
+   "zu lang": 7,
+   "nichts eindeutig belegt – nur Titel": 2,
+   "Zahl nicht in der Quelle": 4
   },
   "beispiele": [
    {
-    "pmid": "43168399",
+    "pmid": "42994177",
     "nichtBelegt": [
-     "Die IIEF-5-Gesamtwerte waren in Gruppe A nach 3, 6 und 9 Monaten höher, nach 12 Monaten jedoch nicht signifikant unterschiedlich.",
-     "Die Harnkontinenz unterschied sich zu keinem Nachuntersuchungszeitpunkt zwischen den Gruppen.",
-     "Die ICG-Fluoreszenzbildgebung ist laut den Autoren eine sichere und wirksame Methode zur intraoperativen Darstellung der neurovaskulären Bündel, beschleunigt die frühe Erholung der erektilen Funktion und ist mit einem Trend zu einer niedrigeren PSM-Rate verbunden, ohne die postoperative Harnkontinenz zu beeinflussen."
+     "Die Studie untersucht, ob die niedrigintensive extrakorporale Stoßwellentherapie (Li-ESWT) die erektile Funktion bei Männern mit erektiler Dysfunktion verbessert.",
+     "Eingeschlossen wurden randomisierte, placebo- bzw. scheinbehandlungskontrollierte Studien, die zwischen Januar 2022 und Februar 2026 veröffentlicht wurden.",
+     "Von fünf eingeschlossenen randomisierten Studien flossen vier mit insgesamt 226 Teilnehmern in die Metaanalyse ein."
     ]
    },
    {
-    "pmid": "42918424",
+    "pmid": "43194296",
     "nichtBelegt": [
-     "Bei Patienten mit PTEN-defizientem de novo metastasiertem hormonsensitivem Prostatakarzinom (mHSPC) ist die Prognose schlecht und der Nutzen der aktuellen Standardtherapie gering.",
-     "Es wurde eine Phase-III-RCT (CAPItello-281) mit Capivasertib plus Abirateron versus Placebo plus Abirateron (jeweils mit Prednison/Prednisolon und Androgenentzugstherapie) ausgewertet, wobei die Patienten im Verhältnis 1 : 1 randomisiert wurden; die Fallzahl betrug insgesamt 1012 Patienten (Capivasertib plus Abirateron n = 507; Placebo plus Abirateron n = 505).",
-     "Berichtet werden ad hoc, deskriptive Analysen bei 42 % Reife der Gesamtüberlebensdaten, die im Protokoll nicht vorab festgelegt waren."
-    ]
-   },
-   {
-    "pmid": "42700545",
-    "nichtBelegt": [
-     "Es handelt sich um eine randomisierte kontrollierte Studie mit 99 Patientinnen, die auf drei Gruppen verteilt wurden. (Zahl nicht in der Quelle: 99)",
-     "Untersucht wurden die Effekte von fokussiertem Beckenbodentraining (Kegel-Übungen), generalisiertem Beckenbodentraining und einem hochintensiven kombinierten Training auf Beckenbodenmuskelkraft, funktionelle Erholung und Rezidive der Belastungsinkontinenz bei Frauen mit postpartaler Belastungsinkontinenz.",
-     "Es handelt sich um eine randomisierte kontrollierte Studie mit 99 Patientinnen, die auf drei Gruppen verteilt wurden."
+     "Auch das frühe Absetzen war mit einer höheren BPAR-Rate als die Dauertherapie verbunden (RR 1,52; 1,06-2,15), wobei das Prädiktionsintervall die Nulllinie überschritt.",
+     "Ein perioperativer Verzicht trägt das höchste Abstoßungsrisiko, während ein Absetzen nach einem 4-14-tägigen Verlauf mit einer niedrigeren BPAR-Rate und einer ähnlich geschätzten Reduktion der PTDM verbunden war."
     ]
    }
   ],
-  "zweiterVersuch": 28,
-  "nurFazit": 14
+  "zweiterVersuch": 14,
+  "nurFazit": 8
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43171002",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "funktion",
+    "infekt"
+   ],
+   "titel": "Komplikationsraten verschiedener Blasenmanagement-Strategien bei Patienten mit Rückenmarksverletzung: eine Netzwerk-Metaanalyse.",
+   "quelle": "Luo et al., World J Urol 2026 · PMID 43171002",
+   "kurz": "Bei Rückenmarksverletzungen entsteht häufig eine neurogene Blase, für die verschiedene Blasenmanagement-Strategien eingesetzt werden. Untersucht wurde, welche katheter- und gerätebasierte Strategie die geringste Komplikationsrate aufweist; dazu wurden 23 Beobachtungsstudien mit 8512 Patienten ausgewertet. Unter den katheterbasierten Strategien war CIC mit der günstigsten Schätzung für obere Harnwegssteine (OR 0,37 vs. RV, 95%-KI 0,17-0,81) und Epididymo-Orchitis (OR 0,50 vs. IUC) verbunden sowie mit geringeren Chancen als IUC für vesikoureteralen Reflux und Blasensteine. Bei Harnwegsinfektionen hatten UC (OR 0,34) und SPC (OR 0,38) geringere Chancen als CIC (OR 0,52). Spontanes Wasserlassen war mit einer niedrigen Infektionsrate assoziiert (OR 0,10 vs. IUC), was laut den Autoren eher auf Confounding durch Indikation als auf einen Schutzeffekt zurückzuführen ist.",
+   "praxis": "Unter katheterbasierten Strategien bei neurogener Blase mit Rückenmarksverletzung, die nicht spontan urinieren können, war CIC mit den günstigsten Schätzungen für obere Harnwegssteine und Epididymo-Orchitis sowie mit geringeren Chancen als IUC für vesikoureteralen Reflux und Blasensteine verbunden, nicht jedoch für Harnwegsinfektionen. CIC kann daher als vernünftige initiale katheterbasierte Option betrachtet werden, nicht als etablierte überlegene Strategie. Angesichts des Beobachtungscharakters der eingeschlossenen Studien sind weitere Bestätigungen durch randomisierte kontrollierte Studien erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43171002/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Complication rates of different bladder management strategies in patients with spinal cord injury: a network meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43168276",
+   "typ": "studie",
+   "status": "RCT · Andrology",
+   "datum": "2026-12",
+   "bereich": [
+    "andro"
+   ],
+   "titel": "Gestörter Stoffwechsel freier Fettsäuren bei Männern mit Klinefelter-Syndrom",
+   "quelle": "Valsted et al., Andrology 2027 · PMID 43168276",
+   "kurz": "Untersucht wurde der Stoffwechsel freier Fettsäuren bei Männern mit Klinefelter-Syndrom, im Basalzustand und unter Insulin, sowie der Effekt von 6 Monaten oralem Testosteron im Vergleich zu Placebo. Die Studie war randomisiert, doppelblind und placebokontrolliert im Crossover-Design, mit 13 Männern mit Klinefelter-Syndrom und 13 gesunden, alters- und BMI-passenden Kontrollen. Männer mit Klinefelter-Syndrom zeigten einen höheren Palmitat-Fluss als Kontrollen, sowohl im Basalzustand als auch unter hyperinsulinämischen Bedingungen. Die Palmitat-Konzentration unter dem Clamp war bei den mit Placebo behandelten Männern mit Klinefelter-Syndrom höher als bei den Kontrollen. Sechs Monate orales Testosteron veränderten Palmitat-Konzentration und -Fluss bei Männern mit Klinefelter-Syndrom nicht messbar.",
+   "praxis": "Die Autoren schließen, dass Männer mit Klinefelter-Syndrom einen höheren Palmitat-Fluss zeigen, was zu einer gestörten insulinvermittelten Hemmung der Lipolyse passt. Im Rahmen der Grenzen dieser Studie führte sechsmonatige Gabe von oralem Testosteron zu keinen nachweisbaren Veränderungen der Palmitat-Kinetik. Die Autoren folgern, dass ein gestörter Stoffwechsel freier Fettsäuren ein wichtiger Bestandteil des metabolischen Phänotyps beim Klinefelter-Syndrom ist und weitere Untersuchungen der zugrunde liegenden Mechanismen rechtfertigt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43168276/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dysregulated Free Fatty Acid Metabolism in Men With Klinefelter Syndrome.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43194296",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ren Fail",
+   "datum": "2026-12",
+   "bereich": [
+    "niere",
+    "rekon"
+   ],
+   "titel": "Timing ist entscheidend bei der Kortikosteroid-Minimierung nach Nierentransplantation: ein systematischer Review und eine Netzwerk-Metaanalyse randomisierter Studien.",
+   "quelle": "Zhang et al., Ren Fail 2026 · PMID 43194296",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194296/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Timing matters in corticosteroid minimization after kidney transplantation: a systematic review and network meta-analysis of randomized trials.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43159135",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Transplant",
+   "datum": "2026-12",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Spielt der Zeitpunkt einer Nierentransplantation eine Rolle? Ergebnisse während und außerhalb der regulären Arbeitszeit bei 169 429 Empfängern: Systematische Übersichtsarbeit, Metaanalyse und Metaregression",
+   "quelle": "Hussein et al., Clin Transplant 2026 · PMID 43159135",
+   "kurz": "Es wird untersucht, ob eine Nierentransplantation tagsüber oder nachts sowie an Werktagen oder am Wochenende mit schlechteren Ergebnissen für Empfänger oder Transplantat verbunden ist. Eingeschlossen wurden Vergleichsstudien zur Nierentransplantation bei Erwachsenen, insgesamt 169 429 Empfänger. Tagsüber versus nachts zeigte sich kein signifikanter Zusammenhang mit 1-Jahres-Sterblichkeit, Transplantatversagen nach 1 und 5 Jahren, akuter Abstoßung oder verzögerter Transplantatfunktion. Der Vergleich Werktag versus Wochenende ergab ebenfalls keinen Zusammenhang mit 1-Jahres-Transplantatversagen, akuter Abstoßung oder verzögerter Transplantatfunktion. Nur bei Wundkomplikationen fanden sich nach Operationen tagsüber weniger Fälle, doch dieser Zusammenhang war fragil und reagierte empfindlich auf den Ausschluss einzelner Studien.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43159135/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does It Matter When a Kidney Is Transplanted? In-Hours Versus out-of-Hours Outcomes in 169 429 Recipients: A Systematic Review, Meta-Analysis, and Meta-Regression.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43156110",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ren Fail",
+   "datum": "2026-12",
+   "bereich": [
+    "niere",
+    "rekon"
+   ],
+   "titel": "Umstellung auf Belatacept nach Nierentransplantation: eine systematische Übersichtsarbeit und Metaanalyse zu Nierenfunktion, Transplantatversagen und Zeitpunkt der Umstellung",
+   "quelle": "Wang et al., Ren Fail 2026 · PMID 43156110",
+   "kurz": "Fazit der Autoren: Die Umstellung auf Belatacept war mit besserer eGFR und geringerem Transplantatversagen-Risiko assoziiert als die Fortsetzung der Calcineurin-Inhibitoren. Die Zeitpunkt-Vergleiche waren spärlich und anfällig für Confounding und Selektionsbias; die Befunde belegen nicht, dass ein späterer Umstellungszeitpunkt die Ergebnisse verbessert. Prospektive Vergleiche klinisch vergleichbarer Umstellungsstrategien sind nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43156110/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Belatacept conversion after kidney transplantation: a systematic review and meta-analysis of kidney function, graft failure, and conversion timing.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43212155",
    "typ": "leitlinie",
@@ -225,6 +312,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43072048",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Obstet Gynecol Reprod Biol",
+   "datum": "2026-11",
+   "bereich": [
+    "rekon",
+    "infekt"
+   ],
+   "titel": "Frühe versus verzögerte Entfernung des Harnblasenkatheters nach vaginaler Beckenboden- und urogynäkologischer Operation: eine aktualisierte systematische Übersichtsarbeit und Metaanalyse mit GRADE-Bewertung und Trial Sequential Analysis",
+   "quelle": "Hussain et al., Eur J Obstet Gynecol Reprod Biol 2027 · PMID 43072048",
+   "kurz": "Es wird untersucht, ob eine frühe Entfernung (≤24 Stunden) oder eine verzögerte Entfernung (≥72 Stunden) des Harnblasenkatheters nach vaginalen Beckenboden- oder urogynäkologischen Operationen besser ist. Die Analyse basiert auf randomisierten kontrollierten Studien, eingeschlossen wurden 10 RCTs mit 970 randomisierten Frauen. Eine frühe Katheterentfernung senkte das Risiko für Harnwegsinfekte/asymptomatische Bakteriurie deutlich (RR 0,32; 95%-KI 0,20 bis 0,52; hohe Sicherheit der Evidenz). Gleichzeitig stieg die Rate der Rekatheterisierung wegen postoperativer Harnverhaltung (RR 1,96; 95%-KI 1,21 bis 3,16; moderate Sicherheit). Die Krankenhausaufenthaltsdauer war kürzer (MD −1,51 Tage; 95%-KI −1,94 bis −1,08; niedrige Sicherheit), die Patientenzufriedenheit war in beiden Gruppen vergleichbar.",
+   "praxis": "Die frühe Entfernung des Harnblasenkatheters nach vaginaler Beckenbodenoperation reduziert das Risiko für Harnwegsinfekte und verkürzt den Krankenhausaufenthalt, erhöht aber die Rate der Rekatheterisierung; dies zeigte sich konsistent über die untersuchten Arten vaginaler Operationen hinweg. Künftige Studien sollten Frauen mit dem höchsten Risiko für eine postoperative Harnverhaltung identifizieren und Langzeitergebnisse untersuchen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43072048/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Early versus delayed urinary catheter removal after vaginal pelvic-floor and urogynecologic surgery: an updated systematic review and meta-analysis with GRADE guidance and trial sequential analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43056831",
    "typ": "leitlinie",
    "status": "Leitlinie · Cancer Radiother",
@@ -302,6 +409,101 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42994177",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Obstet Gynecol Reprod Biol",
+   "datum": "2026-10",
+   "bereich": [
+    "andro"
+   ],
+   "titel": "Wirksamkeit der niedrigintensiven extrakorporalen Stoßwellentherapie bei erektiler Dysfunktion: eine aktualisierte systematische Übersichtsarbeit und Metaanalyse randomisierter Scheinbehandlungs-kontrollierter Studien.",
+   "quelle": "Sánchez-Sierra et al., Eur J Obstet Gynecol Reprod Biol 2027 · PMID 42994177",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42994177/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of low-intensity extracorporeal shockwave therapy for erectile dysfunction: an updated systematic review and meta-analysis of randomized sham-controlled trials.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42911185",
+   "typ": "studie",
+   "status": "RCT · N Engl J Med",
+   "datum": "2026-10",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Sibeprenlimab bei IgA-Nephropathie – Analyse der finalen Phase-3-Studie",
+   "quelle": "Rizk et al., N Engl J Med 2026 · PMID 42911185",
+   "kurz": "Es wurde untersucht, ob Sibeprenlimab, ein humanisierter monoklonaler Antikörper, bei Erwachsenen mit IgA-Nephropathie die Nierenfunktion (eGFR) über 24 Monate stabilisiert. Die Studie war randomisiert, und die Fallzahl betrug insgesamt 510 Patienten. Unter Sibeprenlimab blieb die jährliche eGFR-Veränderung über 24 Monate praktisch stabil (0,3 ml/min/1,73 m² pro Jahr), unter Placebo fiel sie deutlich ab (-4,2 ml/min/1,73 m² pro Jahr; Differenz 4,5 ml/min/1,73 m² pro Jahr; P<0,001). Ein kombinierter Nierenendpunkt trat bei 1 Patienten (0,4 %) unter Sibeprenlimab und bei 28 Patienten (11,2 %) unter Placebo auf. Unerwünschte Ereignisse traten in beiden Gruppen ähnlich häufig auf (90,7 % bzw. 90,0 %), und es wurden keine Todesfälle berichtet.",
+   "praxis": "Die Autoren schließen, dass Sibeprenlimab bei Patienten mit IgA-Nephropathie den eGFR-Verlauf über 24 Monate stabilisiert hat, was mit einem geringeren Risiko für einen Rückgang der Nierenfunktion vereinbar ist.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42911181",
+   "typ": "studie",
+   "status": "RCT · N Engl J Med",
+   "datum": "2026-10",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Atacicept bei IgA-Nephropathie – Endgültige Wirksamkeitsanalyse einer Phase-3-Studie",
+   "quelle": "Barratt et al., N Engl J Med 2026 · PMID 42911181",
+   "kurz": "Fazit der Autoren: Atacicept verlangsamte und stabilisierte den Rückgang der eGFR im Vergleich zu Placebo.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42911181/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42829121",
+   "typ": "studie",
+   "status": "RCT · Int J Antimicrob Agents",
+   "datum": "2026-10",
+   "bereich": [
+    "infekt"
+   ],
+   "titel": "Ceftazidim-Avibactam zur Behandlung von Infektionen durch carbapenemresistente gramnegative Erreger bei chinesischen Patienten: Eine multizentrische, offene Phase-IV-Studie.",
+   "quelle": "Yuan et al., Int J Antimicrob Agents 2026 · PMID 42829121",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Ergebnisse die Wirksamkeit und Sicherheit von Ceftazidim-Avibactam bei chinesischen Patienten mit carbapenemresistenten Infektionen und eingeschränkten Behandlungsoptionen stützen. Die Endpunktvergleiche waren deskriptiv, die P-Werte nominal.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42829121/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ceftazidime-avibactam for the treatment of infections caused by carbapenem-resistant Gram-negative pathogens in Chinese patients: A phase IV, multi-centre, open-label study.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42874781",
+   "typ": "studie",
+   "status": "RCT · Diabetes Res Clin Pract",
+   "datum": "2026-10",
+   "bereich": [
+    "niere",
+    "rekon"
+   ],
+   "titel": "Dapagliflozin und Nierenfunktion nach 54 Wochen bei Nierentransplantierten mit posttransplantärem Diabetes mellitus: eine randomisiert kontrollierte Studie",
+   "quelle": "Li et al., Diabetes Res Clin Pract 2026 · PMID 42874781",
+   "kurz": "Fazit der Autoren: Dapagliflozin zeigte ein exploratorisches eGFR-Signal nach 54 Wochen, das Ergebnis reagierte jedoch empfindlich auf die Adjustierung für Kovariaten und auf Annahmen zu fehlenden Daten. Diese kleine Studie belegt keinen eindeutigen, klinisch bedeutsamen Nutzen für die Niere.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42874781/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dapagliflozin and 54-week kidney function in kidney transplant recipients with post-transplant diabetes mellitus: a randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42918424",
@@ -437,6 +639,62 @@
    "originaltitel": "A novel ureteric stent coating reduces encrustation and improves tolerability in a randomised trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43155634",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Pediatr",
+   "datum": "2026-09",
+   "bereich": [
+    "kinder"
+   ],
+   "titel": "Assoziation von Hyperchloramie mit Mortalität und akuter Nierenschädigung bei kritisch kranken Kindern: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Shi et al., BMC Pediatr 2026 · PMID 43155634",
+   "kurz": "Die Studie untersucht, ob eine erhöhte Chloridkonzentration im Blut (Hyperchloramie) bei kritisch kranken Kindern auf der Intensivstation mit kurzfristiger Sterblichkeit und akuter Nierenschädigung zusammenhängt. Es handelt sich um eine systematische Übersichtsarbeit und Metaanalyse; sieben Berichte aus sechs unabhängigen Beobachtungskohorten mit 22.996 Teilnehmenden wurden eingeschlossen. Die berichtete Häufigkeit der Hyperchloramie lag zwischen 6,8 % und 51,4 %. Für die mittlere Chloridkonzentration in den ersten sieben Intensivtagen zeigte sich in einer explorativen Auswertung eine höhere Chance für kurzfristige Sterblichkeit (gepoolte aOR 2,34; 95 %-KI 1,57–3,48), bei geringer Evidenzsicherheit. Für Chloridwerte während des Intensivaufenthalts zeigte sich eine höhere Chance für akute Nierenschädigung (gepoolte aOR 2,10; 95 %-KI 1,58–2,79), bei sehr geringer Evidenzsicherheit.",
+   "praxis": "Begrenzte Beobachtungsevidenz aus explorativen Auswertungen deutet darauf hin, dass Hyperchloramie, definiert über die mittlere Chloridkonzentration in den ersten sieben Intensivtagen, mit höherer kurzfristiger Sterblichkeit assoziiert sein könnte, und dass Chloridmessungen während des Intensivaufenthalts mit akuter Nierenschädigung assoziiert sein könnten. Diese Befunde belegen keine Kausalität und sind vorsichtig zu interpretieren, da nur wenige Kohorten beitrugen, Definitionen von Chloridexposition und Outcome sich unterschieden und residuelles Confounding sowie das zeitliche Verhältnis von Exposition und Outcome Bedenken bleiben. Die sehr geringe Evidenz zu Nierenersatztherapie und Beatmungsdauer bleibt nicht schlüssig. Prospektive Studien mit standardisierten seriellen Chloridmessungen sind nötig, und gut konzipierte randomisierte Studien sind erforderlich, um die klinischen Effekte von Flüssigkeitsstrategien zu bewerten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43155634/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of hyperchloremia with mortality and acute kidney injury in critically ill children: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43193918",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Infect Dis",
+   "datum": "2026-09",
+   "bereich": [
+    "infekt"
+   ],
+   "titel": "Risikostratifizierte Epidemiologie und globale Krankheitslast von Harnwegsinfektionen in Versorgungssettings und Hochrisikopopulationen: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Wang et al., BMC Infect Dis 2026 · PMID 43193918",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die beobachteten Unterschiede zwischen Bevölkerungsgruppen und Regionen die Grenzen eines einheitlichen Präventionsansatzes zeigen. Sie sehen darin eine Grundlage für risikostratifizierte Infektionskontrollprotokolle für bestimmte gefährdete Gruppen und Versorgungssettings.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193918/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Risk-stratified epidemiology and global burden of urinary tract infections across healthcare and high-risk populations: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43181703",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Infect Dis",
+   "datum": "2026-09",
+   "bereich": [
+    "infekt"
+   ],
+   "titel": "Häufigkeit und Spektrum von Infektionen bei Frauen mit Gestationsdiabetes mellitus: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Li et al., BMC Infect Dis 2026 · PMID 43181703",
+   "kurz": "Infektionen können eine vermeidbare Ursache für mütterliche Erkrankungen sein, ihre Häufigkeit bei Frauen mit Gestationsdiabetes mellitus ist jedoch unklar. Untersucht wurden Beobachtungsstudien zu Infektionen bei diesen Frauen. Die gepoolte Prävalenz betrug 16,8 % für Harnwegsinfektionen (95%-Konfidenzintervall 7,4 %-33,7 %) und 22,8 % für Infektionen des Genitaltrakts (95%-Konfidenzintervall 12,6 %-37,5 %). Die Heterogenität war erheblich (I² = 95,0 %-96,7 %), und die Sicherheit der Evidenz war für beide Ergebnisse gering.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181703/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prevalence and spectrum of infections among women with gestational diabetes mellitus: a systematic review and meta-analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm43155565",
@@ -595,6 +853,65 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42531564",
+   "typ": "studie",
+   "status": "RCT · Urogynecology (Phila)",
+   "datum": "2026-07",
+   "bereich": [
+    "funktion",
+    "blase"
+   ],
+   "titel": "Dosisreduziertes OnabotulinumtoxinA bei Dranginkontinenz älterer Frauen: Methoden",
+   "quelle": "Cooper et al., Urogynecology (Phila) 2027 · PMID 42531564",
+   "kurz": "Fazit der Autoren: Die Studie soll wichtige Daten liefern zu symptomspezifischer und gesundheitsbezogener Lebensqualität, patientenberichteten und klinischen Endpunkten sowie unerwünschten Ereignissen bei älteren Frauen mit Dranginkontinenz, die mit der Standarddosis bzw. der reduzierten Dosis von OnabotA behandelt werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42531564/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Reduced-Dose OnabotulinumtoxinA for Urgency Incontinence in Older Women: Methods.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42425711",
+   "typ": "studie",
+   "status": "RCT · Urogynecology (Phila)",
+   "datum": "2026-07",
+   "bereich": [
+    "funktion"
+   ],
+   "titel": "Chatbot-Nutzung durch Patientinnen, die eine urogynäkologische Beratung suchen: Eine randomisierte Studie",
+   "quelle": "Wood et al., Urogynecology (Phila) 2027 · PMID 42425711",
+   "kurz": "Die Studie untersucht, ob die Nutzung eines KI-Chatbots (ChatGPT-4o) vor oder nach dem ersten urogynäkologischen Termin den Entscheidungskonflikt der Patientinnen beeinflusst. Es handelt sich um eine einzentrische randomisierte Studie mit drei Gruppen (Nutzung vor dem Termin, nach dem Termin, übliche Versorgung ohne Chatbot), an der 125 randomisierte Patientinnen teilnahmen. Der Entscheidungskonflikt war insgesamt gering und unterschied sich weder unmittelbar (P = 0,691) noch nach 3 Monaten (P = 0,875) zwischen den Gruppen. Das Verständnis der Diagnose, die Zufriedenheit mit dem Termin und mit dem Chatbot waren zwischen den Gruppen ähnlich. Nach 3 Monaten wurde der Chatbot zu Hause in den Interventionsgruppen häufiger genutzt (P = 0,011). Die Antworten des Chatbots entsprachen im Durchschnitt einem Leseniveau der 11. bis 12. Klasse.",
+   "praxis": "Die Nutzung eines Chatbots im Umfeld des Termins hatte keinen Einfluss auf den Entscheidungskonflikt der Patientinnen. Die Autoren schreiben, dass Chatbots zwar zunehmend akzeptiert werden, eine optimale Unterstützung der patientenzentrierten Entscheidungsfindung in der Urogynäkologie jedoch noch nicht gewährleisten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42425711/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Chatbot Use by Patients Seeking Urogynecologic Consultation: A Randomized Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42412195",
+   "typ": "studie",
+   "status": "Meta-Analyse · Pediatr Nephrol",
+   "datum": "2026-07",
+   "bereich": [
+    "kinder",
+    "niere"
+   ],
+   "titel": "Alter bei Beginn und kumulative initiale Prednisolon-Dosis sagen häufige Rückfälle bei steroidsensitivem nephrotischem Syndrom voraus: Individual-Participant-Data-Systematic-Review und Meta-Analyse placebokontrollierter RCTs",
+   "quelle": "Sinha et al., Pediatr Nephrol 2027 · PMID 42412195",
+   "kurz": "Fazit der Autoren: Alter bei Beginn und kumulative initiale Prednisolon-Dosis, nicht die Dauer der verlängerten Therapie, bestimmen den Krankheitsverlauf beim steroidsensitiven nephrotischen Syndrom im Kindesalter. Ein möglicher Nutzen einer verlängerten Initialtherapie zur Verringerung von ersten und häufigen Rückfällen bei jungen Patienten muss in kontrollierten Studien mit körperoberflächenbasierter Dosierung (BSA-basiert) untersucht werden. Die Autoren nennen als Einschränkungen die geringe Zahl an Studien, die Heterogenität bei Therapiedauer und Studieneinschluss sowie die fehlende Möglichkeit, den unabhängigen Effekt von Dosis und Dauer zu untersuchen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42412195/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Age at onset and cumulative initial prednisolone dose predict frequent relapses in steroid-sensitive nephrotic syndrome: an individual participant data systematic review and meta-analysis of placebo-controlled RCTs.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42492319",
    "typ": "studie",
    "status": "Meta-Analyse · Clinics (Sao Paulo)",
@@ -629,6 +946,44 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Prognostic role of the Glasgow prognostic score and modified Glasgow prognostic score in patients with renal cell carcinoma undergoing immunotherapy: a meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42319982",
+   "typ": "studie",
+   "status": "RCT · Urogynecology (Phila)",
+   "datum": "2026-06",
+   "bereich": [
+    "funktion"
+   ],
+   "titel": "Erreichung persönlicher Behandlungsziele bei Frauen mit Harninkontinenz nach midurethralem Schlinge-Eingriff",
+   "quelle": "Shinnick et al., Urogynecology (Phila) 2027 · PMID 42319982",
+   "kurz": "Fazit der Autoren: Bei Frauen mit gemischter Harninkontinenz, die sich einer midurethralen Schlingen-Operation mit oder ohne verhaltens- und physiotherapeutische Behandlung unterziehen, berichtete die Mehrheit über eine hohe Wichtigkeit sowohl stress- als auch dranginkontinenzbezogener Ziele. Die meisten dieser Ziele wurden nach 12 Monaten erreicht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42319982/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Goal Achievement in Women With Urinary Incontinence After Midurethral Sling.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42150481",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clinics (Sao Paulo)",
+   "datum": "2026-05",
+   "bereich": [
+    "rekon"
+   ],
+   "titel": "Diagnostische Genauigkeit von MRT und Ultraschall zur Erkennung einer akuten Abstoßungsreaktion nach allogener Nierentransplantation: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Qian et al., Clinics (Sao Paulo) 2026 · PMID 42150481",
+   "kurz": "Die Studie untersucht, wie gut multiparametrische Magnetresonanztomographie (MRT) und Ultraschall eine akute Immunabstoßung nach Nierentransplantation erkennen. Dazu wurden eine systematische Übersichtsarbeit und eine Metaanalyse durchgeführt, wobei Studien bis Mai 2025 aus fünf Datenbanken berücksichtigt wurden. Achtzehn Studien mit 1140 Fällen (494 mit akuter Abstoßung, 646 ohne) wurden eingeschlossen. Für das MRT lagen Sensitivität, Spezifität und AUC bei 0,89, 0,91 und 0,96; für den Ultraschall bei 0,79, 0,89 und 0,90. Es zeigte sich eine erhebliche Heterogenität zwischen den Studien, die laut Meta-Regression mit dem Referenzstandard und dem Zeitpunkt der Bildgebung zusammenhing.",
+   "praxis": "MRT und Ultraschall zeigen eine vielversprechende Genauigkeit bei der Erkennung einer akuten Abstoßung nach Nierentransplantation. Die verfügbare Evidenz ist jedoch noch begrenzt im Umfang und die Heterogenität zwischen den Studien ist erheblich. Daher sollten MRT und Ultraschall als ergänzende Verfahren betrachtet werden und nicht als Ersatz für die histopathologische Biopsie. Weitere große, prospektive Studien sind nötig, um ihren klinischen Nutzen zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42150481/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic accuracy of MRI and US for identifying acute rejection after allogeneic kidney transplantation: a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
