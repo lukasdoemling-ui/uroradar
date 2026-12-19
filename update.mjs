@@ -297,7 +297,8 @@ Antworte nur mit JSON:
  "ergebnis": "Hauptergebnisse laut Abstract",
  "fazit": "Schlussfolgerung der Autoren laut Abstract",
  "relevant": true oder false (false nur, wenn das Thema nichts mit Urologie zu tun hat),
- "bereich": Liste aus "prostata","blase","niere","stein","bph","funktion","andro","kinder","infekt","rekon"}${hinweis}`;
+ "bereich": Liste aus "prostata","blase","niere","stein","bph","funktion","andro","kinder","infekt","rekon"}
+Bedeutung der Bereiche: prostata = Prostatakarzinom; blase = Blasen- und Urothelkarzinom; niere = Nieren-, Hoden- und Peniskarzinom; stein = Harnsteine und Endourologie; bph = BPH und LUTS; funktion = Inkontinenz, Neurourologie, Blasenfunktion; andro = Andrologie, Sexualmedizin, Infertilität (keine Tumoren); kinder = Kinderurologie; infekt = Harnwegsinfekte; rekon = Harnröhre, Rekonstruktion, Trauma, Transplantation.${hinweis}`;
   const s = await llm(prompt);
   return { titel: s.titel, worum: s.worum || "", ergebnis: s.ergebnis || "", fazit: s.fazit || "", kurz: [s.worum, s.ergebnis].filter(Boolean).join(" "), teile: [s.worum, s.ergebnis], praxis: s.fazit || "", relevant: s.relevant, bereich: s.bereich, praxisLabel: "Fazit der Autoren (laut Abstract)" };
 }
