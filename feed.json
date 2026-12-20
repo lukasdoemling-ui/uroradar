@@ -1,44 +1,193 @@
 {
  "version": 1,
- "generated": "2026-12-19T13:29:38.656Z",
+ "generated": "2026-12-20T09:32:41.555Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-19T13:27:02.983Z",
+  "lauf": "2026-12-20T09:27:47.700Z",
   "ki": "Claude",
-  "versucht": 21,
-  "kurzOk": 17,
+  "versucht": 40,
+  "kurzOk": 32,
   "irrelevant": 2,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 65,
-   "zu lang": 7,
-   "nichts eindeutig belegt – nur Titel": 2,
-   "Zahl nicht in der Quelle": 4
+   "Gegenprüfung: nicht belegt": 188,
+   "Zahl nicht in der Quelle": 9,
+   "zu lang": 23,
+   "nichts eindeutig belegt – nur Titel": 6,
+   "Empfehlung, die nicht in der Quelle steht": 1
   },
   "beispiele": [
    {
-    "pmid": "42994177",
+    "pmid": "43076362",
     "nichtBelegt": [
-     "Die Studie untersucht, ob die niedrigintensive extrakorporale Stoßwellentherapie (Li-ESWT) die erektile Funktion bei Männern mit erektiler Dysfunktion verbessert.",
-     "Eingeschlossen wurden randomisierte, placebo- bzw. scheinbehandlungskontrollierte Studien, die zwischen Januar 2022 und Februar 2026 veröffentlicht wurden.",
-     "Von fünf eingeschlossenen randomisierten Studien flossen vier mit insgesamt 226 Teilnehmern in die Metaanalyse ein."
+     "Die Metaanalyse wollte Risikofaktoren für Knochenmetastasen bei Patienten mit Prostatakarzinom identifizieren, um die Behandlungsergebnisse zu verbessern.",
+     "Hypertonie, PSA-Dichte, Rauchen und D-Dimer zeigten keine statistisch signifikanten Zusammenhänge.",
+     "Diese Befunde könnten helfen, Screening-Verfahren zur frühen Erkennung von Knochenmetastasen bei Prostatakarzinom-Patienten zu verfeinern."
     ]
    },
    {
-    "pmid": "43194296",
+    "pmid": "43035452",
     "nichtBelegt": [
-     "Auch das frühe Absetzen war mit einer höheren BPAR-Rate als die Dauertherapie verbunden (RR 1,52; 1,06-2,15), wobei das Prädiktionsintervall die Nulllinie überschritt.",
-     "Ein perioperativer Verzicht trägt das höchste Abstoßungsrisiko, während ein Absetzen nach einem 4-14-tägigen Verlauf mit einer niedrigeren BPAR-Rate und einer ähnlich geschätzten Reduktion der PTDM verbunden war."
+     "Es handelt sich um eine systematische Übersichtsarbeit mit Meta-Analyse, in die 61 Studien eingeschlossen wurden. (Zahl nicht in der Quelle: 61)",
+     "Die Autoren untersuchten, ob zirkulierende Tumor-DNA (ctDNA) als prognostischer Marker bei Prostatakrebs geeignet ist, wobei die bisherige Evidenz durch Heterogenität in Studienpopulationen, Assays und Endpunkten unsicher ist.",
+     "Erhöhte ctDNA war signifikant mit einem schlechteren Gesamtüberleben (HR 2,63; 95%-KI 2,23-3,11) und progressionsfreiem Überleben (HR 2,25; 95%-KI 1,76-2,88) assoziiert, ebenso mit PSA-PFS, rPFS und BCRFS."
+    ]
+   },
+   {
+    "pmid": "43007457",
+    "nichtBelegt": [
+     "Die Studien mit bioptisch nicht vorbehandelten Patienten zeigten eine höhere diagnostische Ausbeute als Kohorten mit vorherigem negativem Biopsat (95 % vs.",
+     "80 %; p = 0,005).",
+     "Frühe funktionelle Ergebnisse deuteten auf eine günstige Erholung der Kontinenz und Erektionsfähigkeit hin, waren jedoch nur deskriptiv und nicht quantitativ auswertbar."
+    ]
+   },
+   {
+    "pmid": "42950862",
+    "nichtBelegt": [
+     "NR Monate; HR 2,46) als auch unter Placebo plus Enzalutamid (11,0 vs. (Zahl nicht in der Quelle: 2.46)",
+     "33,2 Monate; HR 4,03). (Zahl nicht in der Quelle: 33.2, 4.03)",
+     "Untersucht wurde, wie gut sich der Status von Gen-Veränderungen in der homologen Rekombinationsreparatur (HRR) zwischen Gewebeproben des Tumors und zirkulierender Tumor-DNA (ctDNA) deckt, und welche prognostische Aussagekraft die ctDNA-Menge und zirkulierende Tumorzellen (CTC) haben."
+    ]
+   },
+   {
+    "pmid": "42864228",
+    "nichtBelegt": [
+     "Es wird untersucht, ob die neoadjuvante Gabe von 177Lu-PNT2002 vor stereotaktischer Körperstrahlentherapie (SBRT) bei Patienten mit oligorezidivierendem, hormonsensitivem Prostatakarzinom die Zeit bis zur Progression verlängert.",
+     "Bei einer medianen Nachbeobachtungszeit von 31,9 Monaten verbesserte 177Lu-PNT2002 die progressionsfreie Überlebenszeit (medianer Wert 17,6 vs.",
+     "7,4 Monate; HR 0,38; 95%-KI 0,23-0,61; p < 0,001) und die hormontherapiefreie Überlebenszeit (HR 0,57; 95%-KI 0,34-0,95; p = 0,03)."
+    ]
+   },
+   {
+    "pmid": "43073444",
+    "nichtBelegt": [
+     "Eingeschlossen wurden vier retrospektive Kohortenstudien mit insgesamt 3.127 Patienten (723 RARC, 2.404 ORC).",
+     "In der breiten Gesamtanalyse der vier Studien unterschied sich die schwere Morbidität nicht signifikant (12,9 % vs.",
+     "17,6 %; OR 0,67, 95 %-KI 0,38-1,18, p = 0,164)."
     ]
    }
   ],
-  "zweiterVersuch": 14,
-  "nurFazit": 8
+  "zweiterVersuch": 32,
+  "nurFazit": 19
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43147686",
+   "typ": "studie",
+   "status": "RCT · Ann Behav Med",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Kulturell angepasste kognitive Verhaltenstherapie zur Stressbewältigung und Selbstmanagement-Intervention bei lokalisiertem Prostatakarzinom: Ergebnisse einer randomisierten kontrollierten Studie.",
+   "quelle": "Penedo et al., Ann Behav Med 2026 · PMID 43147686",
+   "kurz": "Die Studie prüfte, ob ein kulturell angepasstes Stressbewältigungsprogramm (C-CBSM) bei hispanischen Prostatakrebs-Überlebenden mehr bewirkt als das Standardprogramm (CBSM). Eingeschlossen wurden 188 hispanische Männer mit früh diagnostiziertem Prostatakarzinom in einer randomisierten kontrollierten Studie. Nach Korrektur für multiple Vergleiche zeigten sich keine statistisch signifikanten Unterschiede zwischen den Gruppen. Die Retention betrug 84,0 % nach der Intervention und 74,5 % bei der Nachuntersuchung.",
+   "praxis": "Die kulturell angepasste CBSM erbrachte keine größeren Verbesserungen als die sprachlich gleichwertige Standard-CBSM auf Spanisch. Ein zusätzlicher Nutzen der systematischen kulturellen Anpassung über die sprachlich passende Durchführung hinaus scheint in dieser Stichprobe gering zu sein, die nicht nach erhöhter Belastung ausgewählt wurde.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147686/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Culturally adapted cognitive behavioral stress and self-management intervention for localized prostate cancer: results from a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43138575",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Med Internet Res",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Präoperative Vorhersage von Lymphknotenmetastasen im Becken bei Prostatakarzinom mittels bildgebungsbasierter KI: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Zhang et al., J Med Internet Res 2026 · PMID 43138575",
+   "kurz": "Fazit der Autoren: Bildgebungsbasierte KI-Modelle können als ergänzende Hilfsmittel zur präoperativen Risikostratifizierung von PLNM einen Nutzen haben, ihre Generalisierbarkeit ist jedoch weiterhin unsicher. Vor einem routinemäßigen klinischen Einsatz sind weitere prospektive multizentrische Validierungen notwendig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43138575/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Preoperative Prediction of Pelvic Lymph Node Metastasis in Prostate Cancer Using Imaging-Based AI: Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43137945",
+   "typ": "studie",
+   "status": "RCT · JAMA Netw Open",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Strahlentherapie und nachfolgende toxische Effekte bei nodal oligorezidivem Prostatakarzinom: Die randomisierte klinische Studie RHAPSODY",
+   "quelle": "Salazar Vilches et al., JAMA Netw Open 2026 · PMID 43137945",
+   "kurz": "Die Studie untersucht die Sicherheit einer moderat hypofraktionierten (MHF) im Vergleich zu einer konventionell fraktionierten (CF) elektiven nodalen Strahlentherapie bei PET-nachgewiesenem nodal oligorezidivem Prostatakarzinom. Eingeschlossen wurden 84 randomisierte Männer, von denen 81 die Bestrahlung begannen und in die Hauptanalyse eingingen. Späte Toxizitäten Grad 3 oder höher traten bei 3 von 53 Männern (5,7 %) unter MHF und bei 0 von 28 unter CF auf; der Unterschied war nicht signifikant (P = ,55). Späte Toxizitäten Grad 2 oder höher traten bei 18,9 % vs. 10,7 % auf (P = ,53). Die Vier-Jahres-DFS betrug 29,8 % unter MHF und 35,3 % unter CF (P = ,76). Akute Toxizitäten Grad 3 oder höher traten nicht auf.",
+   "praxis": "Beide Bestrahlungsschemata waren mit niedrigen Raten schwerer Toxizität assoziiert. Dies unterstützt die weitere Untersuchung der hypofraktionierten elektiven nodalen Strahlentherapie zur Salvage-Behandlung.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43137945/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Radiotherapy and Subsequent Toxic Effects in Nodal Oligorecurrent Prostate Cancer: The RHAPSODY Randomized Clinical Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43127092",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata",
+    "funktion"
+   ],
+   "titel": "Thermische Vermeidung versus Energieeinsatz am Prostatastiel und am neurovaskulären Bündel bei nervenschonender roboterassistierter radikaler Prostatektomie: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Guo et al., J Robot Surg 2026 · PMID 43127092",
+   "kurz": "Fazit der Autoren: Die randomisierte Evidenz deutet auf ein frühes Signal für eine pad-freie Erholung bei einer bestimmten Technik aus kalter Präparation und Hem-o-lok hin, belegt aber weder einen Vorteil einer Geräteklasse noch einen dauerhaften Potenzvorteil. Energieexposition, funktionelle Definitionen und Nachbeobachtungsintervalle sollten standardisiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127092/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Thermal avoidance versus energy use at the prostatic pedicle and neurovascular bundle during nerve-sparing robot-assisted radical prostatectomy: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43114531",
+   "typ": "studie",
+   "status": "Meta-Analyse · Radiat Oncol",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Bestimmung der Stellung der stereotaktischen Körperstrahlentherapie in der Behandlung des oligometastasierten Prostatakarzinoms: eine Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Belabaci et al., Radiat Oncol 2026 · PMID 43114531",
+   "kurz": "Untersucht wird, ob die stereotaktische Körperstrahlentherapie (SBRT) als metastasengerichtete Therapie beim oligometastasierten Prostatakarzinom wirkt und sicher ist, mit Fokus auf Überleben, Krankheitsprogression und Toxizität. Die Autoren werteten acht randomisierte Studien der Phase II mit 731 Patienten aus. SBRT war mit einem statistisch signifikant verbesserten Gesamtüberleben verbunden (HR = 0,62; 95%-KI: 0,39-0,97; p = ,03; fünf Studien). Auch PFS, rPFS und bPFS verbesserten sich signifikant. Schwere unerwünschte Ereignisse (Grad ≥ 3) traten in beiden Gruppen vergleichbar häufig auf, ohne signifikanten Unterschied (RR = 1,20; 95%-KI: 0,29-4,90; p = ,80).",
+   "praxis": "Die Autoren schließen, dass SBRT als metastasengerichtete Therapie beim oligometastasierten Prostatakarzinom mit verbessertem Gesamtüberleben und verzögerter Krankheitsprogression über mehrere Endpunkte ohne erhöhte Toxizität verbunden war. Diese Befunde unterstützen den Einsatz von SBRT bei diesen Patienten, wobei längere Nachbeobachtung aus laufenden Studien nötig ist, um die Dauerhaftigkeit des Überlebensvorteils zu bestätigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114531/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Defining the position of stereotactic body radiotherapy in the management of oligometastatic prostate cancer: a meta‑analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43127844",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Transl Med",
+   "datum": "2026-12",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Vergleich der Wirksamkeit verschiedener medikamentöser Therapien bei fortgeschrittenem Urachuskarzinom: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Bacsó et al., Clin Transl Med 2026 · PMID 43127844",
+   "kurz": "Die Arbeit untersucht, wie gut verschiedene medikamentöse Therapien bei fortgeschrittenem Urachuskarzinom wirken, einem seltenen und aggressiven Tumor, für den es keine etablierten Behandlungsleitlinien gibt. Es handelt sich um eine systematische Literaturrecherche mit Metaanalyse, in die 74 Studien eingeschlossen wurden. Bei den Chemotherapien lagen die gepoolten Ansprechraten zwischen 17 und 35 %, ohne signifikante Unterschiede. Regime mit 5-Fluorouracil zeigten signifikant höhere Krankheitskontrollraten (72 bis 86 %) als platinbasierte Regime ohne Fluoropyrimidin (44 %). Für zielgerichtete Therapien wurden Ansprechraten von 8 bis 25 % berichtet, wobei die Konfidenzintervalle sehr breit waren. Bei HIPEC-behandelten Patienten mit verfügbaren Überlebensdaten lag die geschätzte 5-Jahres-Gesamtüberlebensrate bei 44 %.",
+   "praxis": "Fluoropyrimidin-haltige Regime zeigten numerisch höhere gepoolte Ansprechraten und signifikant höhere Krankheitskontrollraten als platinbasierte Regime ohne Fluoropyrimidine. Zielgerichtete Therapien könnten bei ausgewählten Patienten eine klinische Wirksamkeit zeigen, weitere Evidenz ist jedoch nötig. Zytoreduktive Chirurgie plus HIPEC kann bei sorgfältig ausgewählten Patienten mit nur peritonealen Metastasen günstige Überlebensergebnisse liefern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127844/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparing the efficacy of different pharmacological therapies for advanced urachal cancer: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43171002",
    "typ": "studie",
@@ -312,6 +461,306 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43076362",
+   "typ": "studie",
+   "status": "Meta-Analyse · Immun Inflamm Dis",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Risikofaktoren für die Entwicklung von Knochenmetastasen bei Patienten mit Prostatakarzinom: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Zhang et al., Immun Inflamm Dis 2026 · PMID 43076362",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43076362/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Risk Factors for the Development of Bone Metastasis in Patients With Prostate Cancer: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43056348",
+   "typ": "studie",
+   "status": "Meta-Analyse · PLoS One",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Klinisch-pathologische Faktoren, die mit einem biochemischen Rezidiv nach roboterassistierter radikaler Prostatektomie assoziiert sind: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Li et al., PLoS One 2026 · PMID 43056348",
+   "kurz": "Fazit der Autoren: Die Autoren fassen zusammen, dass die Ergebnisse eine Synthese der Evidenz zu Prognosefaktoren darstellen, jedoch kein Modell zur klinischen Vorhersage entwickeln oder validieren. Individuelle Rezidivwahrscheinlichkeiten, die Modellleistung und der zusätzliche prädiktive Wert gegenüber bestehenden Instrumenten wurden nicht bewertet.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43056348/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinicopathological factors associated with biochemical recurrence after robot-assisted radical prostatectomy: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43053607",
+   "typ": "studie",
+   "status": "RCT · Cancer Med",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Sekundäranalyse einer randomisierten kontrollierten Studie zur adjuvanten Chemotherapie nach PSA-Ansprechen auf Strahlentherapie",
+   "quelle": "Mihalcik et al., Cancer Med 2026 · PMID 43053607",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Männer mit einem PSA-Wert > 0,2 ng/ml nach Strahlentherapie von einer Therapieintensivierung mit adjuvanter Chemotherapie profitieren könnten. Dies sei eine Analyse, und prospektive Studien mit einer PSA-abhängigen Behandlungsanpassung seien angezeigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43053607/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Secondary Analysis of a Randomized Controlled Trial of Adjuvant Chemotherapy by PSA Response Following Radiotherapy.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43051708",
+   "typ": "leitlinie",
+   "status": "Syst. Review · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Französische Leitlinien des AFU-Krebskomitees – Aktualisierung 2026–2028: Prostatakarzinom – Diagnostik und Management des lokalisierten Erkrankungsstadiums",
+   "quelle": "Ploussard et al., Fr J Urol 2026 · PMID 43051708",
+   "kurz": "Fazit der Autoren: Die Aktualisierung der französischen Empfehlungen soll dazu beitragen, das Management des lokalisierten Prostatakarzinoms zu verbessern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051708/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Prostate cancer - Diagnosis and management of localized disease.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43051704",
+   "typ": "leitlinie",
+   "status": "Syst. Review · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Leitlinien des französischen AFU-Krebskomitees – Aktualisierung 2026–2028: Prostatakarzinom – Behandlung von Rezidiv und metastasierter Erkrankung",
+   "quelle": "Ploussard et al., Fr J Urol 2026 · PMID 43051704",
+   "kurz": "Fazit der Autoren: Die Aktualisierung der französischen Empfehlungen soll zur Verbesserung der Versorgung von Patienten mit rezidivierendem oder metastasiertem Prostatakarzinom beitragen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051704/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Prostate Cancer - Treatment of relapse and metastatic disease.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43043486",
+   "typ": "studie",
+   "status": "RCT · World J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Opioidfreie Anästhesie versus opioidbasierte Anästhesie bei laparoskopischer radikaler Prostatektomie: eine vorab spezifizierte Analyse einer randomisierten kontrollierten Studie an einem Zentrum",
+   "quelle": "Maciejewski et al., World J Urol 2026 · PMID 43043486",
+   "kurz": "Fazit der Autoren: Bei der laparoskopischen radikalen Prostatektomie wurde kein statistisch signifikanter Unterschied im 24-Stunden-Oxycodonverbrauch oder in den Schmerzscores zwischen OFA und remifentanilbasierter Anästhesie festgestellt. Die Studie war nicht für einen Äquivalenz- oder Nicht-Unterlegenheitsnachweis ausgelegt, daher belegen die Befunde keine vergleichbare Wirksamkeit. Die Unterschiede bei zwei vorab spezifizierten Sekundärergebnissen (niedrigeres PCA-Verhältnis und geringerer früher Kreatininanstieg) sind hypothesengenerierend. Da die Rekrutierung vorzeitig beendet wurde, bedürfen die Befunde der Bestätigung in ausreichend großen Studien.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43043486/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Opioid-free anaesthesia versus opioid-based anaesthesia for laparoscopic radical prostatectomy: a prespecified analysis of a single-centre randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43018083",
+   "typ": "leitlinie",
+   "status": "Leitlinie · CA Cancer J Clin",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Leitlinie der American Cancer Society zur Früherkennung des Prostatakarzinoms, 2026",
+   "quelle": "Hoffman et al., CA Cancer J Clin 2026 · PMID 43018083",
+   "kurz": "Fazit der Autoren: Vor Beginn des Screenings sollen Patienten über Nutzen, Grenzen und Schäden des Screenings, mögliche Folgeuntersuchungen bei erhöhtem PSA-Wert und die Erwartung aufgeklärt werden, dass Niedrigrisikotumoren zunächst unter aktiver Überwachung behandelt werden. Das Screening wird bei Männern mit einer Lebenserwartung unter 10 Jahren nicht empfohlen und sollte mit 75 Jahren beendet werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43018083/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "American Cancer Society guideline for the early detection of prostate cancer, 2026.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43009426",
+   "typ": "studie",
+   "status": "Meta-Analyse · Urol Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "PARP-Inhibitor-basierte Kombinationen in der Erstlinientherapie des metastasierten kastrationsresistenten Prostatakarzinoms: eine Meta-Analyse",
+   "quelle": "Ben Kridis et al., Urol Oncol 2026 · PMID 43009426",
+   "kurz": "Die Autoren untersuchten in einer systematischen Übersichtsarbeit und Meta-Analyse, ob die Kombination von PARP-Inhibitoren mit Androgenrezeptor-Pathway-Inhibitoren (ARPI) bei der Erstlinientherapie des metastasierten kastrationsresistenten Prostatakarzinoms wirkt. Eingeschlossen wurden randomisierte Phase-III-Studien; das Abstract nennt drei Studien (PROpel, MAGNITUDE, TALAPRO-2) mit 2.024 Patienten. Die Kombination verbesserte das progressionsfreie Überleben im Vergleich zur ARPI-Therapie allein (HR 0,66; 95%-KI 0,58-0,76; P < 0,001). Auch das Gesamtüberleben war signifikant verbessert (HR 0,79; 95%-KI 0,70-0,89; P < 0,001). Bei Patienten mit BRCA1/2-Veränderungen fielen die Effekte stärker aus; die Kombination war jedoch mit mehr hämatologischen Nebenwirkungen, besonders Anämie, verbunden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009426/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "PARP inhibitor-based combinations in first-line metastatic castration-resistant prostate cancer: A meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43007457",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Diagnostische Ausbeute und frühe Ergebnisse der radikalen Prostatektomie ohne vorherige histopathologische Diagnose: eine systematische Übersichtsarbeit und Metaanalyse mit einem Studienarm",
+   "quelle": "Anceno et al., World J Urol 2026 · PMID 43007457",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43007457/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic yield and early outcomes of radical prostatectomy without prior histopathologic diagnosis: a single-arm systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43073444",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-11",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Perioperative Morbidität und chirurgische Ergebnisse von roboterassistierter versus offener radikaler Zystektomie bei adipösen Patienten (BMI ≥ 30 kg/m²): eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Luo et al., J Robot Surg 2026 · PMID 43073444",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43073444/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative morbidity and surgical outcomes of robot-assisted versus open radical cystectomy in obese patients (BMI ≥ 30 kg/m²): a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43051710",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "niere",
+    "blase"
+   ],
+   "titel": "Französische AFU-Krebskommission-Leitlinien – Aktualisierung 2026–2028: Urotheltumoren der oberen Harnwege (UTUC)",
+   "quelle": "Roumiguié et al., Fr J Urol 2026 · PMID 43051710",
+   "kurz": "Fazit der Autoren: Die aktualisierten Leitlinien sollen zur Verbesserung der Versorgung von Patienten mit UTUC beitragen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051710/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Upper urinary tract urothelial tumors (UTUC).",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43051709",
+   "typ": "leitlinie",
+   "status": "Syst. Review · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Leitlinien des französischen AFU-Krebskomitees (CCAFU) – Aktualisierung 2026–2028: Muskelinvasive Harnblasentumoren (MIBC)",
+   "quelle": "Roumiguié et al., Fr J Urol 2026 · PMID 43051709",
+   "kurz": "Fazit der Autoren: Die Aktualisierung soll das Management von Patienten mit muskelinvasivem Harnblasenkarzinom vereinheitlichen und optimieren. Sie berücksichtigt neue Entwicklungen in Diagnostik, perioperativen Behandlungen, blasenerhaltenden Strategien und der Therapie metastasierter Erkrankungen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051709/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Muscle-invasive bladder tumors (MIBC).",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43051707",
+   "typ": "leitlinie",
+   "status": "Syst. Review · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Französische CCAFU-Leitlinien zum Krebs – Aktualisierung 2026–2028: nicht-muskelinvasive Blasentumoren (NMIBC)",
+   "quelle": "Roumiguié et al., Fr J Urol 2026 · PMID 43051707",
+   "kurz": "Fazit der Autoren: Die aktualisierten CCAFU-Leitlinien sollen die Behandlung der Patienten sowie Diagnostik und therapeutische Entscheidungen beim NMIBC verbessern helfen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051707/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Non-muscle-invasive bladder tumors (NMIBC).",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43037986",
+   "typ": "studie",
+   "status": "RCT · JAMA Netw Open",
+   "datum": "2026-11",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Studienrationale, Charakteristika der Rekrutierung und zentrale Überprüfung des klinischen Stadiums: Die randomisierte Studie INTACT",
+   "quelle": "Singh et al., JAMA Netw Open 2026 · PMID 43037986",
+   "kurz": "Die Studie beschreibt Design, Rekrutierung und Ausgangscharakteristika der randomisierten Phase-III-Studie INTACT zur gleichzeitigen Chemoradiotherapie mit oder ohne Atezolizumab bei lokalisiertem muskelinvasivem Blasenkarzinom. Außerdem wird untersucht, wie gut das von den Studienzentren angegebene klinische Stadium mit einer unabhängigen zentralen Überprüfung übereinstimmt; dafür wurden 243 Patienten ausgewählt. An der Studie nahmen 485 randomisierte Patienten teil. Die Übereinstimmung zwischen dem Stadium laut Studienzentrum und der unabhängigen zentralen Überprüfung war moderat (κ = 0,48; 95%-KI 0,34-0,62). Bei 113 der 201 als cT2 klassifizierten Patienten (56,2 %) lag mindestens ein Hochrisikomerkmal vor.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43037986/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Study Rationale, Enrollment Characteristics, and Central Review of Clinical Stage: The INTACT Randomized Clinical Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43034244",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Urin-Biomarker-gesteuerte Nachsorge im Vergleich zur standardmäßigen zystoskopischen Nachsorge bei nicht-muskelinvasivem Blasenkrebs: systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Abushamma et al., World J Urol 2026 · PMID 43034244",
+   "kurz": "Verglichen wird eine Nachsorge mit Urin-Biomarkern mit der standardmäßigen zystoskopischen Nachsorge bei nicht-muskelinvasivem Blasenkrebs, hinsichtlich Zystoskopiehäufigkeit und onkologischer Ergebnisse. Eingeschlossen wurden zwei randomisierte kontrollierte Studien mit 606 randomisierten Teilnehmenden, davon 590 in den Hauptanalysen. Die Biomarker-gesteuerte Nachsorge senkte die Zystoskopiehäufigkeit in DaBlaCa-15 um 55,8 % und in UroFollow um 74,9 %. Bei Rezidiven insgesamt (RR 1,04; 95 %-KI 0,77–1,41), hochgradigen Rezidiven oder Progression (RR 1,03; 95 %-KI 0,61–1,74) und Progression zu muskelinvasiver oder metastasierter Erkrankung (RR 0,57; 95 %-KI 0,12–2,67) zeigte sich kein signifikanter Unterschied.",
+   "praxis": "Die Biomarker-gesteuerte Nachsorge senkte die Zystoskopiehäufigkeit deutlich und zeigte keine Hinweise auf schlechtere Rezidiv- oder Progressionsergebnisse, Nicht-Unterlegenheit konnte jedoch nicht belegt werden. Die Evidenzbasis ist klein, die Nachsorgestrategien und Risikogruppen unterscheiden sich, und Progressionsereignisse waren selten. Größere Studien mit längerer Nachbeobachtung sind nötig, bevor sie die leitliniengerechte Zystoskopie ersetzen können.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43034244/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Urinary biomarker-guided surveillance versus standard cystoscopic surveillance for non-muscle-invasive bladder cancer: a systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43033227",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Wirksamkeit HER2-gerichteter Therapien beim lokalisierten Urothelkarzinom: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Suleja et al., World J Urol 2026 · PMID 43033227",
+   "kurz": "Fazit der Autoren: DV-haltige Therapieschemata zeigen vielversprechende Wirksamkeit als neoadjuvante Therapie bei Blasenkrebs. Die aktuelle Evidenz reicht nicht aus, um einen Zusammenhang zwischen HER2-Expression und Ansprechen zu belegen. Erste Daten deuten auf eine mögliche Rolle im blasenerhaltenden Setting mit niedrigen Toxizitätsraten und ohne G5-Sicherheitssignale hin, wobei die heterogenen cCR-Definitionen die Interpretation einschränken.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43033227/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of HER2-targeted therapies in localized urothelial carcinoma: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43072048",
    "typ": "studie",
    "status": "Meta-Analyse · Eur J Obstet Gynecol Reprod Biol",
@@ -409,6 +858,176 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43020765",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Genitourin Cancer",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Langlebigkeitsergebnisse von Patienten mit konservativen Strategien im Vergleich zur radikalen Prostatektomie bei lokalisiertem Prostatakarzinom: Eine Meta-Analyse mit Sequenzieller Studienanalyse",
+   "quelle": "El Rassi et al., Clin Genitourin Cancer 2026 · PMID 43020765",
+   "kurz": "Die Studie untersucht, ob konservative Strategien (aktive Überwachung und Watchful Waiting) bei lokalisiertem Prostatakarzinom mit niedrigem bis mittlerem Risiko im Vergleich zur radikalen Prostatektomie die krebsspezifische und die Gesamtmortalität beeinflussen. Es handelt sich um eine systematische Übersichtsarbeit und Meta-Analyse mit zwölf Studien und 36.993 Patienten. Zwischen aktiver Überwachung und radikaler Prostatektomie zeigten sich bei der krebsspezifischen und der Gesamtmortalität keine statistisch signifikanten Unterschiede. Die Trial Sequential Analysis ergab eine unzureichende Informationsmenge, sodass die Evidenz als unterpowert gilt. Watchful Waiting war im Vergleich zur Prostatektomie mit einer signifikant höheren krebsspezifischen Mortalität (RR 2,23; 95%-KI 1,19-4,19) und Gesamtmortalität (RR 2,20; 95%-KI 1,59-3,05) assoziiert.",
+   "praxis": "Die aktive Überwachung zeigt laut den Autoren vergleichbare Mortalitätsergebnisse wie die Prostatektomie, allerdings ist die aktuelle Evidenz statistisch unterpowert. Watchful Waiting ist mit schlechteren Überlebensergebnissen als die Prostatektomie verbunden. Therapieentscheidungen sollten Patientenmerkmale, Lebenserwartung und gemeinsame Entscheidungsfindung einbeziehen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43020765/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Patient Longevity Outcomes of Conservative Strategies Versus Radical Prostatectomy for Localized Prostate Cancer: A Meta-analysis With Trial Sequential Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42950862",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Talazoparib plus Enzalutamid versus Placebo plus Enzalutamid bei metastasiertem, Androgenweg-Modulator-resistentem (kastrationsresistentem) Prostatakarzinom (TALAPRO-2): eine Biomarkeranalyse der zirkulierenden Tumor-DNA und Tumorzellen zur Prognose und molekularen Profilierung",
+   "quelle": "Yip et al., Lancet Oncol 2026 · PMID 42950862",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42950862/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in metastatic androgen pathway modulator-resistant (castration-resistant) prostate cancer (TALAPRO-2): a biomarker analysis of circulating tumour DNA and cells for prognosis and molecular profiling.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42913061",
+   "typ": "studie",
+   "status": "RCT · Cancer Epidemiol",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Monatliche hochdosierte Cholecalciferol-Supplementierung bei Patienten mit Prostatakarzinom (ProsD-Studie): Eine verschachtelte Analyse von Vitamin-D-Metaboliten, Stoffwechselverhältnissen und biochemischer Sicherheit",
+   "quelle": "Tan et al., Cancer Epidemiol 2026 · PMID 42913061",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die monatliche orale Gabe von 50.000 IE Cholecalciferol bei Männern mit Prostatakarzinom über 24 Monate zu anhaltenden Anstiegen mehrerer Vitamin-D-Metaboliten führte, begleitet von adaptiven Verschiebungen der Metabolitenverhältnisse, die mit einer regulierten katabolen Aktivierung vereinbar sind, ohne klinisch bedeutsame Auffälligkeiten bei den biochemischen Markern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42913061/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Monthly high-dose cholecalciferol supplementation in prostate cancer patients (ProsD trial): A nested analysis of vitamin D metabolites, metabolic ratios, and biochemical safety.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42896279",
+   "typ": "studie",
+   "status": "Meta-Analyse · Semin Oncol Nurs",
+   "datum": "2026-10",
+   "bereich": [
+    "funktion",
+    "prostata"
+   ],
+   "titel": "Postoperatives Beckenbodenmuskeltraining bei Harninkontinenz nach radikaler Prostatektomie: eine Meta-Analyse mit explorativer Subgruppenanalyse nach chirurgischem Zugang",
+   "quelle": "Wang et al., Semin Oncol Nurs 2026 · PMID 42896279",
+   "kurz": "Die Meta-Analyse untersuchte, ob postoperatives Beckenbodenmuskeltraining (PFMT) bei Harninkontinenz nach radikaler Prostatektomie wirkt, und ob sich die Effekte je nach chirurgischem Zugang unterscheiden. Eingeschlossen wurden randomisierte kontrollierte Studien aus dem Zeitraum 2005 bis 2025. Sieben randomisierte kontrollierte Studien mit 666 Teilnehmenden wurden eingeschlossen. Nach 3 Monaten zeigten 3 Studien (n = 151) einen Vorteil für PFMT (SMD = -1,22; 95%-KI [-2,40; -0,04]; P = ,04; I² = 90%). Nach 12 Monaten zeigten 4 Studien (n = 515) einen Vorteil für PFMT (OR = 7,21; 95%-KI [3,99; 13,02]; P < ,00001; I² = 0%). Unterschiede nach chirurgischem Zugang zeigten sich weder nach 3 Monaten (P = ,68) noch nach 12 Monaten (P = ,53).",
+   "praxis": "Postoperatives PFMT kann die kurz- und langfristige Kontinenzerholung nach radikaler Prostatektomie verbessern. Die Sicherheit der Evidenz war für die heterogenen Kurzzeitdaten sehr gering und für die Langzeitdaten gering. Unterschiede nach chirurgischem Zugang bleiben unklar.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896279/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Postoperative Pelvic Floor Muscle Training for Urinary Incontinence Following Radical Prostatectomy: A Meta-Analysis With Exploratory Subgroup Analysis by Surgical Approach.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42878269",
+   "typ": "studie",
+   "status": "RCT · Med Decis Making",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Zusammenhang zwischen Vertrauen und patientenberichteten Ergebnissen sowie Erfahrungen bei Patienten mit Prostatakarzinom",
+   "quelle": "Chhatre et al., Med Decis Making 2027 · PMID 42878269",
+   "kurz": "Untersucht wurde, wie das Vertrauen zwischen Patient und Arzt mit der Therapiewahl, patientenberichteten Ergebnissen und patientenberichteten Erfahrungen bei Patienten mit lokalisiertem Prostatakarzinom zusammenhängt. Es handelt sich um eine Sekundäranalyse einer multizentrischen randomisierten kontrollierten Studie. Patienten mit hohem Vertrauen hatten höhere Chancen, aktive Behandlung (Operation oder Strahlentherapie) statt aktiver Überwachung zu erhalten (adjustierte Odds Ratio = 1,80; 95%-KI = 1,14-2,87; P = 0,013). Höheres Ausgangsvertrauen war außerdem über 24 Monate hinweg konsistent mit besserer körperlicher und psychischer gesundheitsbezogener Lebensqualität sowie höherer Zufriedenheit mit Versorgung und Entscheidungsfindung verbunden. Sensitivitätsanalysen mit Vertrauen als kontinuierlicher Variable ergaben ähnliche Befunde.",
+   "praxis": "Ein höheres Vertrauen zwischen Patient und Arzt war unabhängig mit Therapiewahl, patientenberichteten Ergebnissen und patientenberichteten Erfahrungen verbunden. Die Autoren betonen die Bedeutung des Arzt-Patienten-Vertrauens für patientenzentrierte Krebsversorgung und gemeinsame Entscheidungsfindung. Künftige Studien sollten Interventionen evaluieren, die Vertrauen stärken sollen, und dies in unterschiedlichen klinischen Settings prüfen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42878269/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between Trust and Patient-Reported Outcomes and Experience in Prostate Cancer Patients.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42875559",
+   "typ": "studie",
+   "status": "RCT · Nat Med",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Talazoparib plus Enzalutamid bei metastasiertem, hormonnaivem Prostatakarzinom mit hohem Tumorvolumen: eine randomisierte Phase-2-Studie",
+   "quelle": "Zacchi et al., Nat Med 2026 · PMID 42875559",
+   "kurz": "Fazit der Autoren: Talazoparib plus Enzalutamid zeigte klinische Aktivität bei Patienten mit hochvolumigem mHNPC, belegte aber in dieser nicht biomarker-selektierten Population keinen klaren zusätzlichen klinischen Nutzen gegenüber Enzalutamid allein, bei gleichzeitig erhöhter Toxizität.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42875559/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Talazoparib plus enzalutamide in high-volume metastatic hormone-naive prostate cancer: a randomized phase 2 trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42864228",
+   "typ": "studie",
+   "status": "RCT · Eur Urol",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "177Lu-PSMA vor stereotaktischer ablativer Strahlentherapie bei oligorezidivierendem Prostatakarzinom: Sekundäre und explorative Endpunktergebnisse der randomisierten Phase-2-Studie LUNAR",
+   "quelle": "Kishan et al., Eur Urol 2026 · PMID 42864228",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42864228/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "177Lu-Prostate-specific Membrane Antigen Prior to Stereotactic Ablative Radiotherapy in Oligorecurrent Prostate Cancer: Secondary and Exploratory End Point Results from the Randomized Phase 2 LUNAR Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42837091",
+   "typ": "studie",
+   "status": "RCT · Prostate",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Bewertung der Zeit bis zur Metastasierung nach Prostatektomie als prognostischer Faktor bei Patienten mit metachronem mHSPC: Eine Sekundäranalyse der Phase-3-Studie SWOG-1216",
+   "quelle": "Sayegh et al., Prostate 2027 · PMID 42837091",
+   "kurz": "Es wurde untersucht, ob die Zeit bis zur Metastasierung nach radikaler Prostatektomie bei Patienten mit metachronem metastasiertem hormonsensitivem Prostatakarzinom (mHSPC) mit Progressionsfreiem Überleben (PFS) oder Gesamtüberleben (OS) zusammenhängt. Es handelt sich um eine Sekundäranalyse einer randomisierten Phase-3-Studie (SWOG 1216) mit 301 eingeschlossenen Patienten. Die Zeit bis zur Metastasierung war weder bei kontinuierlicher Betrachtung noch bei kategorialen Schwellenwerten von 1 bis 10 Jahren mit dem PFS assoziiert (HR 1,0; p = 0,30). Auch mit dem OS bestand kein Zusammenhang (kontinuierliche HR 1,0; p = 0,14), und die Befunde waren über beide Behandlungsarme hinweg konsistent.",
+   "praxis": "In der multivariablen Analyse war die Zeit bis zur Metastasierung nicht unabhängig mit den Überlebensergebnissen assoziiert. Die Autoren schließen daraus, dass die Zeit bis zur Metastasierung allein möglicherweise keine ausreichende prognostische Information liefert, um die Patientenberatung und Therapieentscheidungen nach einem metastasierten Rezidiv zu steuern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42837091/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Evaluation of Time to Metastasis After Prostatectomy as a Prognostic Factor in Patients With Metachronous mHSPC: A Secondary Analysis of the SWOG-1216 Phase 3 Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43039758",
+   "typ": "studie",
+   "status": "RCT · Clin Genitourin Cancer",
+   "datum": "2026-10",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Trilaciclib mit platinbasierter Chemotherapie gefolgt von Avelumab-Erhaltungstherapie als Erstlinienbehandlung bei lokal fortgeschrittenem oder metastasiertem Urothelkarzinom: PRESERVE-3-Phase-II-Studie",
+   "quelle": "Font et al., Clin Genitourin Cancer 2026 · PMID 43039758",
+   "kurz": "Fazit der Autoren: Der Zusatz von Trilaciclib zur platinbasierten Chemotherapie mit anschließender Avelumab-Erhaltungstherapie hatte nach Angaben der Autoren nur moderate myeloprotektive Effekte und verbesserte die Tumorwirkung bei fortgeschrittenem Urothelkarzinom nicht. Die höhere CR-Rate in Kombination mit Cisplatin-Gemcitabin verdient laut Autoren weitere Untersuchung. Der vorzeitige Studienabbruch schränkt die Interpretation ein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43039758/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Trilaciclib With Platinum-based Chemotherapy Followed by Avelumab Maintenance as First-line Treatment in Patients With Locally Advanced or Metastatic Urothelial Carcinoma: PRESERVE 3 Phase II Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42994177",
@@ -641,6 +1260,44 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43086749",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Thymidin-Kinase 1 ist bei Prostatakrebs erhöht und korreliert mit der Aggressivität des Tumors: eine systematische Übersichtsarbeit und Meta-Analyse.",
+   "quelle": "Bhattarai et al., BMC Cancer 2026 · PMID 43086749",
+   "kurz": "Untersucht wurde, ob Thymidin-Kinase 1 (TK1) im Serum Prostatakrebs von nicht-malignen Zuständen und gesunden Kontrollen unterscheidet und die Tumoraggressivität widerspiegelt. Eingeschlossen wurden acht Studien mit 868 Patienten mit Prostatakrebs, 320 mit NOMA und 900 gesunden Kontrollen. TK1 war bei Prostatakrebs im Vergleich zu gesunden Kontrollen und zu NOMA signifikant erhöht. Patienten mit höherem Gleason-Score zeigten höhere TK1-Werte als Patienten mit niedrigerem Gleason-Score. Die Diagnosegrenzwerte variierten stark zwischen den Studien, die AUC lag zwischen 0,67 und 0,97.",
+   "praxis": "TK1 war bei Prostatakrebs signifikant höher als bei gesunden Kontrollen und NOMA, und Patienten mit höherem Gleason-Score zeigten höhere TK1-Werte. In ressourcenarmen Settings könnte TK1 als ergänzender Biomarker für die Risikostratifizierung und Prognose dienen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43086749/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Thymidine kinase 1 is elevated in prostate cancer and correlates with tumor aggressiveness: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42875365",
+   "typ": "studie",
+   "status": "RCT · Clin Genitourin Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Dosierung, Sicherheit und Pharmakokinetik der Kombinationstherapie mit Darolutamid, Androgenentzugstherapie und Docetaxel bei metastasiertem hormonsensitivem Prostatakarzinom in der ARASENS-Studie",
+   "quelle": "Kalebasty et al., Clin Genitourin Cancer 2026 · PMID 42875365",
+   "kurz": "Die Autoren stellen Analysen zu Dosierung, Sicherheit und möglichen Arzneimittelwechselwirkungen von Darolutamid bei Patienten der ARASENS-Studie dar. Die Studie war randomisiert, doppelblind und Phase 3; die Patienten erhielten Darolutamid 600 mg oder Placebo, jeweils zusammen mit Androgenentzugstherapie und Docetaxel. Von 1302 behandelten Patienten schlossen 87,6 % (Darolutamid) bzw. 85,5 % (Placebo) sechs Docetaxel-Zyklen ab. Unerwünschte Ereignisse führten zu einer Docetaxel-Dosisreduktion bei 19,9 % bzw. 19,5 % und zum Abbruch bei 8,0 % bzw. 10,3 % der Patienten. Die Docetaxel-Plasmakonzentrationsprofile mit und ohne Darolutamid überlappten sich größtenteils, sodass kein klinisch relevanter Einfluss von Darolutamid auf die Pharmakokinetik von Docetaxel festgestellt wurde.",
+   "praxis": "Darolutamid kann zusammen mit Docetaxel und Androgenentzugstherapie gegeben werden, ohne klinisch relevante Arzneimittelwechselwirkungen zwischen Darolutamid und Docetaxel. Die bekannten Docetaxel-Nebenwirkungen waren der häufigste Grund für eine Dosismodifikation von Docetaxel.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42875365/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dosing, Safety, and Pharmacokinetics of Combination Therapy With Darolutamide, Androgen Deprivation Therapy, and Docetaxel for Metastatic Hormone-Sensitive Prostate Cancer in the ARASENS Study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43155634",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Pediatr",
@@ -832,6 +1489,102 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Effects of various pelvic floor muscle training forms and combined regimens on muscle strength, function, and recurrence rate in post-vaginal delivery stress urinary incontinence patients.",
    "pruefung": 2
+  },
+  {
+   "id": "pm43073834",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-08",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Epidemiologie des Prostatakarzinoms in malariaendemischen Regionen Subsahara-Afrikas: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Akinyosoye et al., BMC Cancer 2026 · PMID 43073834",
+   "kurz": "Fazit der Autoren: Die Autoren betonen eine erhebliche Krankheitslast und Aggressivität des Prostatakarzinoms in der Region. Ein konsistenter Inzidenzgradient je nach Malaria-Endemie zeigte sich jedoch nicht. Die Autoren sehen die Notwendigkeit, die Krebsregister in der Region zu stärken, um Überwachung und Berichterstattung zu verbessern und die Zusammenhänge zwischen Malaria und Krebs zu klären.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43073834/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prostate cancer epidemiology across malaria-endemic settings in SSA: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43058591",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-08",
+   "bereich": [
+    "prostata",
+    "blase",
+    "niere"
+   ],
+   "titel": "Einnahme nichtsteroidaler Antiphlogistika und standortspezifisches Risiko urologischer Krebserkrankungen: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Cao et al., BMC Cancer 2026 · PMID 43058591",
+   "kurz": "Fazit der Autoren: Die Zusammenhänge zwischen NSAR-Einnahme und urologischen Krebserkrankungen schienen je nach Krebsart und Wirkstoffklasse unterschiedlich zu sein. Der Befund zu Blasenkrebs ist nach Einschätzung der Autoren explorativ und nicht schlüssig. Aufgrund der erheblichen Heterogenität und des observationalen Charakters der Evidenz sind kausale Schlussfolgerungen nicht möglich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43058591/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Nonsteroidal anti-inflammatory drug use and site-specific risk of urological cancers: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43035452",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-08",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Prognostischer Wert von ctDNA bei Patienten mit Prostatakarzinom: eine Meta-Analyse und Trial Sequential Analysis",
+   "quelle": "Hao et al., BMC Cancer 2026 · PMID 43035452",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43035452/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prognostic value of ctDNA in patients with prostate cancer: a meta-analysis and trial sequential analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42983457",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg Oncol",
+   "datum": "2026-08",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Assoziation des Triglyceride-Glucose-Index mit dem Risiko und der Prognose des Prostatakarzinoms: eine systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Cao et al., World J Surg Oncol 2026 · PMID 42983457",
+   "kurz": "Fazit der Autoren: Die Autoren berichten eine statistisch signifikante Assoziation zwischen einem erhöhten TyG-Index und sowohl einem erhöhten Prostatakarzinom-Risiko als auch einer schlechteren Mortalität. Sie betonen jedoch die erhebliche Heterogenität und die begrenzte Evidenz; die Assoziation sei mit erheblicher Zurückhaltung zu betrachten. Angesichts der geringen Zahl eingeschlossener Studien seien dringend mehr prospektive Studien, standardisierte Protokolle und harmonisierte Cut-off-Werte nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42983457/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of the triglyceride-glucose index with prostate cancer risk and prognosis: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43026531",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg Oncol",
+   "datum": "2026-08",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Verändern neoadjuvante oder induktive systemische Therapien den Zusammenhang zwischen Kennzahlen der pelvinen Lymphadenektomie und dem Überleben nach radikaler Zystektomie bei Blasenkrebs? Eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Wang et al., World J Surg Oncol 2026 · PMID 43026531",
+   "kurz": "Fazit der Autoren: Die sehr wenig gesicherte, begrenzte und heterogene Gesamtevidenz stützt die Hypothese, dass der prognostische Zusammenhang zwischen einer höheren Lymphknotenzahl und dem Gesamtüberleben nach neoadjuvanter systemischer Therapie schwächer sein könnte, bestätigt sie aber nicht. Eine Effektmodifikation wurde nicht nachgewiesen. Die aktuelle Evidenz zur anatomischen Ausdehnung zeigt keinen klaren Überlebensvorteil für eine routinemäßige Erweiterung über die Standard-Lymphadenektomie hinaus, die jedoch für Staging und lokale Kontrolle wichtig bleibt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43026531/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Does neoadjuvant or induction systemic therapy modify the association between pelvic lymph node dissection metrics and survival after radical cystectomy for bladder cancer? A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42579906",
