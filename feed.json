@@ -1,75 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-20T09:32:41.555Z",
+ "generated": "2026-12-21T10:41:49.438Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-20T09:27:47.700Z",
+  "lauf": "2026-12-21T10:41:27.769Z",
   "ki": "Claude",
-  "versucht": 40,
-  "kurzOk": 32,
-  "irrelevant": 2,
+  "versucht": 2,
+  "kurzOk": 1,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 188,
-   "Zahl nicht in der Quelle": 9,
-   "zu lang": 23,
-   "nichts eindeutig belegt – nur Titel": 6,
-   "Empfehlung, die nicht in der Quelle steht": 1
+   "Zahl nicht in der Quelle": 1,
+   "zu lang": 3,
+   "Gegenprüfung: nicht belegt": 2,
+   "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "43076362",
+    "pmid": "42185688",
     "nichtBelegt": [
-     "Die Metaanalyse wollte Risikofaktoren für Knochenmetastasen bei Patienten mit Prostatakarzinom identifizieren, um die Behandlungsergebnisse zu verbessern.",
-     "Hypertonie, PSA-Dichte, Rauchen und D-Dimer zeigten keine statistisch signifikanten Zusammenhänge.",
-     "Diese Befunde könnten helfen, Screening-Verfahren zur frühen Erkennung von Knochenmetastasen bei Prostatakarzinom-Patienten zu verfeinern."
-    ]
-   },
-   {
-    "pmid": "43035452",
-    "nichtBelegt": [
-     "Es handelt sich um eine systematische Übersichtsarbeit mit Meta-Analyse, in die 61 Studien eingeschlossen wurden. (Zahl nicht in der Quelle: 61)",
-     "Die Autoren untersuchten, ob zirkulierende Tumor-DNA (ctDNA) als prognostischer Marker bei Prostatakrebs geeignet ist, wobei die bisherige Evidenz durch Heterogenität in Studienpopulationen, Assays und Endpunkten unsicher ist.",
-     "Erhöhte ctDNA war signifikant mit einem schlechteren Gesamtüberleben (HR 2,63; 95%-KI 2,23-3,11) und progressionsfreiem Überleben (HR 2,25; 95%-KI 1,76-2,88) assoziiert, ebenso mit PSA-PFS, rPFS und BCRFS."
-    ]
-   },
-   {
-    "pmid": "43007457",
-    "nichtBelegt": [
-     "Die Studien mit bioptisch nicht vorbehandelten Patienten zeigten eine höhere diagnostische Ausbeute als Kohorten mit vorherigem negativem Biopsat (95 % vs.",
-     "80 %; p = 0,005).",
-     "Frühe funktionelle Ergebnisse deuteten auf eine günstige Erholung der Kontinenz und Erektionsfähigkeit hin, waren jedoch nur deskriptiv und nicht quantitativ auswertbar."
-    ]
-   },
-   {
-    "pmid": "42950862",
-    "nichtBelegt": [
-     "NR Monate; HR 2,46) als auch unter Placebo plus Enzalutamid (11,0 vs. (Zahl nicht in der Quelle: 2.46)",
-     "33,2 Monate; HR 4,03). (Zahl nicht in der Quelle: 33.2, 4.03)",
-     "Untersucht wurde, wie gut sich der Status von Gen-Veränderungen in der homologen Rekombinationsreparatur (HRR) zwischen Gewebeproben des Tumors und zirkulierender Tumor-DNA (ctDNA) deckt, und welche prognostische Aussagekraft die ctDNA-Menge und zirkulierende Tumorzellen (CTC) haben."
-    ]
-   },
-   {
-    "pmid": "42864228",
-    "nichtBelegt": [
-     "Es wird untersucht, ob die neoadjuvante Gabe von 177Lu-PNT2002 vor stereotaktischer Körperstrahlentherapie (SBRT) bei Patienten mit oligorezidivierendem, hormonsensitivem Prostatakarzinom die Zeit bis zur Progression verlängert.",
-     "Bei einer medianen Nachbeobachtungszeit von 31,9 Monaten verbesserte 177Lu-PNT2002 die progressionsfreie Überlebenszeit (medianer Wert 17,6 vs.",
-     "7,4 Monate; HR 0,38; 95%-KI 0,23-0,61; p < 0,001) und die hormontherapiefreie Überlebenszeit (HR 0,57; 95%-KI 0,34-0,95; p = 0,03)."
-    ]
-   },
-   {
-    "pmid": "43073444",
-    "nichtBelegt": [
-     "Eingeschlossen wurden vier retrospektive Kohortenstudien mit insgesamt 3.127 Patienten (723 RARC, 2.404 ORC).",
-     "In der breiten Gesamtanalyse der vier Studien unterschied sich die schwere Morbidität nicht signifikant (12,9 % vs.",
-     "17,6 %; OR 0,67, 95 %-KI 0,38-1,18, p = 0,164)."
+     "Die Autoren schlussfolgern, dass das kombinierte inspiratorische und expiratorische Muskeltraining in Verbindung mit Thoraxphysiotherapie Lungenfunktion, Atemmuskelkraft und Belastbarkeit bei pädiatrischen Nierentransplantierten signifikant verbessert und daher als wertvolle Ergänzung in der Rehabilitation nach der Transplantation angesehen werden kann."
     ]
    }
   ],
-  "zweiterVersuch": 32,
-  "nurFazit": 19
+  "zweiterVersuch": 2,
+  "nurFazit": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -858,6 +815,25 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42963292",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ultrasound Med Biol",
+   "datum": "2026-10",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Malignitätsanteile, diagnostische Güte und Interobserver-Reliabilität von nach CEUS vergebenen Bosniak-Kategorien bei zystischen Nierenraumforderungen: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Ge et al., Ultrasound Med Biol 2027 · PMID 42963292",
+   "kurz": "Fazit der Autoren: Die Autoren betonen, dass die Ergebnisse die untersuchten Populationen und Verifikationswege beschreiben, aber keine populationsbezogenen Risiken belegen. Die Kategorie IIF sollte nicht als Krebsrisiko einer unselektierten Überwachungspopulation interpretiert werden. Die Schätzungen sind durch eine nahezu grenzwertige Korrelation sowie Verifikations- und Spektrumeffekte eingeschränkt. Die Kategorie IV hatte unter verifizierten Läsionen einen hohen Malignitätsanteil, die Kategorie III war heterogen und die Kalibrierung der IIF blieb unsicher. Die EFSUMB-2020-Kriterien wurden in den meisten Berichten nicht explizit verwendet, und die Arbeit validiert EFSUMB 2020 nicht als einheitliches standardisiertes System.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42963292/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Malignancy Proportions, Diagnostic Performance, and Inter-Observer Reliability of CEUS-Assigned Bosniak Categories for Cystic Renal Masses: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43020765",
@@ -1720,6 +1696,25 @@
    "originaltitel": "Goal Achievement in Women With Urinary Incontinence After Midurethral Sling.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42185688",
+   "typ": "studie",
+   "status": "RCT · Pediatr Nephrol",
+   "datum": "2026-05",
+   "bereich": [
+    "kinder",
+    "rekon"
+   ],
+   "titel": "Effekte eines kombinierten inspiratorischen und expiratorischen Muskeltrainings bei pädiatrischen Nierentransplantierten: eine randomisierte kontrollierte Studie.",
+   "quelle": "Ucgun et al., Pediatr Nephrol 2027 · PMID 42185688",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42185688/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of combined inspiratory and expiratory muscle training in pediatric kidney transplant recipients: a randomized controlled study.",
+   "pruefung": 2
   },
   {
    "id": "pm42150481",
