@@ -1,35 +1,77 @@
 {
  "version": 1,
- "generated": "2026-12-21T10:41:49.438Z",
+ "generated": "2026-12-22T10:21:14.667Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-21T10:41:27.769Z",
+  "lauf": "2026-12-22T10:20:10.075Z",
   "ki": "Claude",
-  "versucht": 2,
-  "kurzOk": 1,
-  "irrelevant": 0,
+  "versucht": 7,
+  "kurzOk": 4,
+  "irrelevant": 1,
   "nachgeholt": 0,
   "gruende": {
+   "Gegenprüfung: nicht belegt": 26,
+   "Gegenprüfung nicht möglich": 2,
    "Zahl nicht in der Quelle": 1,
-   "zu lang": 3,
-   "Gegenprüfung: nicht belegt": 2,
    "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "42185688",
+    "pmid": "43217784",
     "nichtBelegt": [
-     "Die Autoren schlussfolgern, dass das kombinierte inspiratorische und expiratorische Muskeltraining in Verbindung mit Thoraxphysiotherapie Lungenfunktion, Atemmuskelkraft und Belastbarkeit bei pädiatrischen Nierentransplantierten signifikant verbessert und daher als wertvolle Ergänzung in der Rehabilitation nach der Transplantation angesehen werden kann."
+     "Die Arbeit fasst Faktoren zusammen, die mit erektiler Dysfunktion (ED) bei Männern im Alter von 18 bis 40 Jahren assoziiert sind, und schätzt die Prävalenz in vergleichbaren nichtklinischen Kohorten.",
+     "Eingeschlossen wurden beobachtende Studien; die Fallzahl umfasst 12 725 Männer in 12 ausgewählten nichtklinischen Stichproben.",
+     "Die Prävalenz einer fragebogenbasierten ED (einschließlich leichter Fälle) lag in den 12 nichtklinischen Stichproben zwischen 14,2 % und 57,1 %."
     ]
    }
   ],
-  "zweiterVersuch": 2,
-  "nurFazit": 1
+  "zweiterVersuch": 4,
+  "nurFazit": 2,
+  "aenderungOk": 4
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43212326",
+   "typ": "studie",
+   "status": "RCT · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata",
+    "niere"
+   ],
+   "titel": "Auswirkung eines niedrigen versus standardmäßigen Pneumoperitoneum-Drucks bei der robotergestützten radikalen Prostatektomie auf die postoperative Nierenfunktion: eine randomisierte klinische Studie",
+   "quelle": "Zhao et al., J Robot Surg 2026 · PMID 43212326",
+   "kurz": "Fazit der Autoren: Der frühe Vorteil war gering, vorübergehend und basierte auf dem Kreatininwert; seine klinische Relevanz ist unsicher. Ein niedriger Druck ist eine akzeptable Option, aber keine Voraussetzung; ein langfristiger Nutzen ist nicht belegt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212326/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of low-pressure vs. standard-pressure pneumoperitoneum in robotic radical prostatectomy on postoperative renal function: a randomised clinical trial.",
+   "pruefung": 2,
+   "aenderung": "Ein niedriger Pneumoperitoneum-Druck kann als akzeptable Option bei der robotergestützten radikalen Prostatektomie gelten, wobei ein langfristiger Nutzen nicht belegt ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43217784",
+   "typ": "studie",
+   "status": "Meta-Analyse · Sex Med Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "andro"
+   ],
+   "titel": "Erektile Dysfunktion bei jüngeren Männern im Alter von 18 bis 40 Jahren: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Jee Ngee Ling et al., Sex Med Rev 2026 · PMID 43217784",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217784/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Erectile dysfunction in younger men aged 18-40 years: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
   {
    "id": "pm43147686",
    "typ": "studie",
@@ -416,6 +458,26 @@
    "originaltitel": "Sacral-Abdominal Electroacupuncture for Female Stress Urinary Incontinence.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43014569",
+   "typ": "studie",
+   "status": "RCT · Radiother Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Toxizität und patientenberichtete Lebensqualität über 12 Monate nach beckeneinschließender, einmal wöchentlicher stereotaktischer Körperbestrahlung (SBRT) im Vergleich zur konventionellen IMRT bei Hochrisiko-Prostatakarzinom: aktualisierte Ergebnisse der randomisierten Phase-II-Studie SRAM",
+   "quelle": "Poon et al., Radiother Oncol 2027 · PMID 43014569",
+   "kurz": "Verglichen wurden Toxizität über 12 Monate und patientenberichtete Lebensqualität nach beckeneinschließender SBRT versus konventioneller IMRT bei Männern mit Hochrisiko-Prostatakarzinom in der SRAM-Studie. Die Patienten wurden randomisiert 1:1 einer der beiden Behandlungen zugeteilt; ausgewertet wurden 121 Patienten (60 SBRT, 61 IMRT). Zwischen 6 und 12 Monaten nach Bestrahlung traten Grad-≥2-GI- und GU-Toxizitäten nicht signifikant unterschiedlich häufig auf (GI: 16,7 % vs. 13,1 %, p = 0,583; GU: 11,7 % vs. 16,4 %, p = 0,455); in der SBRT-Gruppe trat eine Rektumblutung Grad 3 auf. Der EPIC-Darmwert war in der SBRT-Gruppe nach 9 Monaten (83,2 vs. 92,4; p = 0,0022) und 12 Monaten (82,5 vs. 90,1; p = 0,0181) niedriger. Andere EPIC-Bereiche und IPSS-Ergebnisse waren zwischen den Gruppen weitgehend ähnlich.",
+   "praxis": "Einmal wöchentliche beckeneinschließende SBRT zeigte im Zeitraum von 6 bis 12 Monaten keinen signifikanten Unterschied bei Grad-≥2-GI- und GU-Toxizität gegenüber konventioneller IMRT, war aber mit einer schlechteren patientenberichteten Darm-Lebensqualität zwischen 9 und 12 Monaten verbunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014569/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Toxicity and patient-reported quality of life through 12 months following pelvis-inclusive once-weekly stereotactic body radiotherapy versus conventional IMRT for high-risk prostate cancer: updated results of the SRAM randomized phase II trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, dass die einmal wöchentliche beckeneinschließende SBRT hinsichtlich später Toxizität vergleichbar zur IMRT sein kann, jedoch mit einer schlechteren Darm-Lebensqualität einhergeht, was bei der Therapieentscheidung zu berücksichtigen ist."
   },
   {
    "id": "pm43076362",
@@ -815,6 +877,42 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42864969",
+   "typ": "studie",
+   "status": "Meta-Analyse · BJU Int",
+   "datum": "2026-10",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Transurethrale Ultraschallablation (TULSA) beim Prostatakarzinom: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Wang et al., BJU Int 2026 · PMID 42864969",
+   "kurz": "Zusammenfassung der Evidenz zu onkologischen, funktionellen und Sicherheitsergebnissen der MRT-gesteuerten transurethralen Ultraschallablation bei primärem und rezidiviertem Prostatakarzinom. Eingeschlossen wurden 12 Studien mit 630 Patienten. Das 12-Monats-Überleben ohne klinisch signifikantes Prostatakarzinom-Rezidiv (csPCa-RFS) lag bei primärer TULSA bei 70 % (95 %-KI 50-84) und bei Salvage-TULSA bei 80 % (95 %-KI 66-89). Die Kontinenz ohne Vorlage lag bei 90 % (95 %-KI 71-97), der Erhalt der erektilen Funktion bei 81 % (95 %-KI 56-94). Schwere Nebenwirkungen Grad 3 traten bei 6 % auf (95 %-KI 4-11).",
+   "praxis": "Die primäre TULSA ist eine sichere Behandlungsmethode mit einem geringen Risiko funktioneller Morbidität. Es fehlt jedoch an Evidenz zur langfristigen onkologischen Kontrolle, und Änderungen der Behandlungstechnik und der Ablationsparameter sind noch experimentell. Für die Salvage-TULSA liegen weniger Daten vor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42864969/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Transurethral ultrasound ablation (TULSA) for prostate cancer: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt die primäre TULSA als sichere Option mit geringem Risiko funktioneller Folgen, während die langfristige onkologische Wirksamkeit weiterhin nicht ausreichend belegt ist."
+  },
+  {
+   "id": "pm43222134",
+   "typ": "studie",
+   "status": "RCT · Langenbecks Arch Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "The efficacy of regular lidocaine gel delivery via drug-injectable catheter set for postoperative catheter-related urethral pain in male patients undergoing transurethral resection of the bladder tumor.",
+   "quelle": "Park et al., Langenbecks Arch Surg 2026 · PMID 43222134",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222134/",
+   "ki": false,
+   "quelleTyp": "pubmed"
   },
   {
    "id": "pm42963292",
@@ -1234,6 +1332,27 @@
    "originaltitel": "A novel ureteric stent coating reduces encrustation and improves tolerability in a randomised trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43199934",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Urol",
+   "datum": "2026-09",
+   "bereich": [
+    "funktion",
+    "rekon"
+   ],
+   "titel": "Behandle (den ganzen) mich: Eine systematische Übersichtsarbeit und qualitative metaethnographische Synthese der Erfahrungen von Frauen mit POP, SUI oder Mesh-Komplikationen im Kontext chirurgischer Behandlung",
+   "quelle": "Budds et al., BMC Urol 2026 · PMID 43199934",
+   "kurz": "Fazit der Autoren: Chirurgische Ergebnisse lassen sich laut den Autoren nicht allein über die Erfassung klinischer Symptome verstehen; die Wahrnehmung der Erkrankung ist eng mit den Erfahrungen der Versorgung und den sozialen Rollen der Frauen verbunden. Die Autoren betonen, wichtig sei zu bestimmen, was Frauen als gutes Operationsergebnis wichtig ist, und Bedingungen zu schaffen, in denen sie ihre Bedürfnisse mitteilen können. Ein validiertes PROM und PREM könne helfen, funktionelle und lebensqualitätsbezogene Ergebnisse vor und nach der Operation zu erfassen und Gespräche mit Behandelnden zu unterstützen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199934/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Treat (the whole of) me: a systematic review and qualitative meta-ethnographic synthesis of the experiences of women with POP, SUI or mesh complications in the context of surgical treatment.",
+   "pruefung": 2,
+   "aenderung": "Laut den Autoren unterstützt die Arbeit den Nutzen eines validierten PROM und PREM, um Ergebnisse aus Sicht der betroffenen Frauen zu erfassen und Gespräche über ihre Bedürfnisse zu fördern.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43086749",
