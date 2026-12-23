@@ -1,38 +1,68 @@
 {
  "version": 1,
- "generated": "2026-12-22T10:21:14.667Z",
+ "generated": "2026-12-23T10:11:16.803Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-22T10:20:10.075Z",
+  "lauf": "2026-12-23T10:10:25.365Z",
   "ki": "Claude",
-  "versucht": 7,
-  "kurzOk": 4,
-  "irrelevant": 1,
+  "versucht": 6,
+  "kurzOk": 5,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 26,
-   "Gegenprüfung nicht möglich": 2,
-   "Zahl nicht in der Quelle": 1,
-   "nichts eindeutig belegt – nur Titel": 1
+   "zu lang": 2,
+   "Gegenprüfung: nicht belegt": 18,
+   "Einordnung verworfen": 1,
+   "Gegenprüfung nicht möglich": 1
   },
-  "beispiele": [
-   {
-    "pmid": "43217784",
-    "nichtBelegt": [
-     "Die Arbeit fasst Faktoren zusammen, die mit erektiler Dysfunktion (ED) bei Männern im Alter von 18 bis 40 Jahren assoziiert sind, und schätzt die Prävalenz in vergleichbaren nichtklinischen Kohorten.",
-     "Eingeschlossen wurden beobachtende Studien; die Fallzahl umfasst 12 725 Männer in 12 ausgewählten nichtklinischen Stichproben.",
-     "Die Prävalenz einer fragebogenbasierten ED (einschließlich leichter Fälle) lag in den 12 nichtklinischen Stichproben zwischen 14,2 % und 57,1 %."
-    ]
-   }
-  ],
-  "zweiterVersuch": 4,
-  "nurFazit": 2,
-  "aenderungOk": 4
+  "beispiele": [],
+  "zweiterVersuch": 5,
+  "nurFazit": 3,
+  "aenderungOk": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43227243",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Int Med Res",
+   "datum": "2026-12",
+   "bereich": [
+    "infekt"
+   ],
+   "titel": "Antimikrobielle Resistenz und Virulenzfaktoren uropathogener Escherichia coli in der Region China: Eine systematische Übersicht und Metaanalyse.",
+   "quelle": "Yu et al., J Int Med Res 2026 · PMID 43227243",
+   "kurz": "Die Studie untersuchte Resistenzprofile, Verteilung von Virulenzgenen und phylogenetische Gruppen klinischer Isolate uropathogener Escherichia coli aus der Region China, um Hinweise für Therapie und Antibiotic Stewardship zu liefern. Eingeschlossen wurden 72 Studien mit insgesamt 49.371 Isolaten, veröffentlicht zwischen 2002 und 2024. In Festlandchina lagen die Resistenzraten gegen Penicilline, Fluorchinolone sowie Cephalosporine der ersten und zweiten Generation meist über 50 %, in Taiwan waren sie niedriger. Carbapeneme, Nitrofurantoin und Fosfomycin zeigten in Festlandchina Resistenzraten von höchstens 5 %. Am häufigsten kamen die Virulenzgene feoB und fimH vor; die phylogenetische Gruppe B2 war in beiden Regionen am häufigsten.",
+   "praxis": "Die Isolate uropathogener E. coli aus der Region China zeigen hohe Antibiotikaresistenzen und tragen mehrere Virulenzgene. Antibiotic Stewardship und Resistenzüberwachung sollten in der Region verstärkt werden, und methodisch standardisierte prospektive Studien sind nötig. Die Unterschiede zwischen den Regionen könnten teilweise auf unterschiedliche Typisierungsmethoden zurückzuführen sein.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227243/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Antimicrobial resistance and virulence factors of uropathogenic Escherichia coli in the China region: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43226616",
+   "typ": "studie",
+   "status": "RCT · NEJM Evid",
+   "datum": "2026-12",
+   "bereich": [
+    "niere",
+    "rekon"
+   ],
+   "titel": "Machbarkeit einer Studie mit Tacrolimus bei verstorbenen Nierenspendern",
+   "quelle": "D'Aragon et al., NEJM Evid 2027 · PMID 43226616",
+   "kurz": "Fazit der Autoren: Eine vollumfängliche RCT zur Gabe von Tacrolimus an Spender, um das Transplantationsergebnis der Empfänger zu verbessern, war mit dem in der CINERGY-Pilotstudie geprüften Design nicht machbar. Unzureichende Zeit, die Einwilligung der vorgesehenen Empfänger einzuholen, war ein wesentlicher limitierender Faktor.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226616/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Feasibility of a Trial of Tacrolimus in Deceased Kidney Donors.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43212326",
    "typ": "studie",
@@ -912,7 +942,8 @@
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43222134/",
    "ki": false,
-   "quelleTyp": "pubmed"
+   "quelleTyp": "pubmed",
+   "nachholVersuche": 1
   },
   {
    "id": "pm42963292",
@@ -1332,6 +1363,25 @@
    "originaltitel": "A novel ureteric stent coating reduces encrustation and improves tolerability in a randomised trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42815945",
+   "typ": "studie",
+   "status": "Meta-Analyse · Phytother Res",
+   "datum": "2026-09",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Effekte der Grüntee-Supplementierung auf die Chemoprävention in verschiedenen Stadien der Karzinogenese: Ein systematischer Review",
+   "quelle": "Machado et al., Phytother Res 2026 · PMID 42815945",
+   "kurz": "Fazit der Autoren: Obwohl keine Assoziation zwischen Grüntee-Supplementierung und den untersuchten Outcomes beobachtet wurde, sollten die Befunde aufgrund methodischer Heterogenität, Verzerrungsrisiko und der niedrigen oder sehr niedrigen Sicherheit der Evidenz mit Vorsicht interpretiert werden. Klinische Studien mit größeren Stichproben und hinsichtlich Art und Stadium der Karzinogenese vergleichbareren Populationen sind nötig, um das chemopräventive Potenzial zu klären.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42815945/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Green Tea Supplementation on Chemoprevention at Different Stages of Carcinogenesis: A Systematic Review.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43199934",
@@ -1817,6 +1867,25 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm42120219",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Eur Urol",
+   "datum": "2026-05",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Management des lymphknotenpositiven Nierenzellkarzinoms: Aktualisierte Empfehlungen des Leitlinienpanels zum Nierenzellkarzinom der Europäischen Gesellschaft für Urologie",
+   "quelle": "Capitanio et al., Eur Urol 2027 · PMID 42120219",
+   "kurz": "Das lymphknotenpositive Nierenzellkarzinom ist ein heterogenes Krankheitsbild. Patienten mit voluminösen oder multiplen Lymphknotenmetastasen verhalten sich oft ähnlich wie Patienten mit metastasiertem Nierenzellkarzinom.",
+   "praxis": "Die Autoren schreiben, dass solche Patienten von einer primären systemischen Therapie möglicherweise mehr profitieren als von einer alleinigen Operation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42120219/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Management of Lymph Node-Positive Renal Cell Carcinoma: Updated Recommendations from the European Association of Urology Renal Cell Carcinoma Guidelines Panel.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42185688",
    "typ": "studie",
    "status": "RCT · Pediatr Nephrol",
@@ -1967,6 +2036,26 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Docetaxel with Androgen Deprivation and Radiotherapy in High-risk Localized Prostate Cancer: An ICECaP Individual Patient Data Meta-analysis.",
    "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41219113",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Oncol",
+   "datum": "2025-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Nutzen zusätzlicher systematischer Stanzen bei MRT-gezielter Biopsie im Prostatakarzinom-Screening für junge Männer: Ergebnisse der PROBASE-Studie",
+   "quelle": "Al-Monajjed et al., Eur Urol Oncol 2026 · PMID 41219113",
+   "kurz": "Fazit der Autoren: Ein relevanter Anteil klinisch signifikanter Prostatakarzinome wurde durch die zwei gezielten Stanzen pro Läsion übersehen, obwohl sie im MRT erkannt worden waren, was auf Grenzen der Zielgenauigkeit und/oder der Fusionstechnik hindeuten könnte. Systematische Stanzen oder gezielte Probenentnahmen im Umfeld der Läsion könnten insbesondere bei jüngeren Männern mit kleinerem Prostatavolumen eine sinnvolle Ergänzung zur gezielten Biopsie sein, um eine zuverlässige frühe Erkennung zu gewährleisten. Einschränkungen: fehlende zentralisierte MRT-Befundung vor der Biopsie, Variabilität der Biopsietechnik, retrospektive Subgruppenanalyse und kurze Nachbeobachtungszeit.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41219113/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Value of Additional Systematic Cores During Magnetic Resonance Imaging-guided Targeted Biopsy in Prostate Cancer Screening for Young Men: Results from the PROBASE Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse legen nahe, dass bei jüngeren Männern zusätzlich zur gezielten Biopsie systematische Stanzen oder mehr Proben aus dem Umfeld verdächtiger Areale sinnvoll sein könnten.",
    "kurzTyp": "fazit"
   },
   {
