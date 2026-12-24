@@ -1,29 +1,48 @@
 {
  "version": 1,
- "generated": "2026-12-23T10:11:16.803Z",
+ "generated": "2026-12-24T10:29:39.781Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-23T10:10:25.365Z",
+  "lauf": "2026-12-24T10:28:58.241Z",
   "ki": "Claude",
-  "versucht": 6,
-  "kurzOk": 5,
+  "versucht": 4,
+  "kurzOk": 4,
   "irrelevant": 0,
-  "nachgeholt": 0,
+  "nachgeholt": 1,
   "gruende": {
-   "zu lang": 2,
-   "Gegenprüfung: nicht belegt": 18,
-   "Einordnung verworfen": 1,
-   "Gegenprüfung nicht möglich": 1
+   "Zahl nicht in der Quelle": 2,
+   "Gegenprüfung: nicht belegt": 17,
+   "Empfehlung, die nicht in der Quelle steht": 1
   },
   "beispiele": [],
-  "zweiterVersuch": 5,
-  "nurFazit": 3,
-  "aenderungOk": 1
+  "zweiterVersuch": 4,
+  "nurFazit": 2,
+  "aenderungOk": 4
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43229786",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Int J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "kinder"
+   ],
+   "titel": "Leitlinien zum medizinischen Management von Maldescensus testis (Hodenhochstand)",
+   "quelle": "Satoh et al., Int J Urol 2026 · PMID 43229786",
+   "kurz": "Fazit der Autoren: Die Leitlinie soll die therapeutische Begründung und den optimalen Zeitpunkt für die Intervention verdeutlichen und in verschiedenen aktuellen klinischen Situationen anwendbar sein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229786/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Guidelines for the Medical Management of Undescended Testes.",
+   "pruefung": 2,
+   "aenderung": "Laut Abstract wird der Zeitpunkt der Intervention, typischerweise etwa im Alter von 2 Jahren, durch die Leitlinien verdeutlicht; das Abstract macht jedoch keine Aussage darüber, ob sich die bisherige Praxis konkret ändert.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43227243",
    "typ": "studie",
@@ -934,16 +953,20 @@
    "status": "RCT · Langenbecks Arch Surg",
    "datum": "2026-10",
    "bereich": [
-    "blase"
+    "blase",
+    "funktion"
    ],
-   "titel": "The efficacy of regular lidocaine gel delivery via drug-injectable catheter set for postoperative catheter-related urethral pain in male patients undergoing transurethral resection of the bladder tumor.",
+   "titel": "Die Wirksamkeit der regelmäßigen Lidocain-Gel-Gabe über einen medikamenten-injizierbaren Katheter-Satz bei katheterbedingten Harnröhrenschmerzen nach postoperativem Verlauf bei männlichen Patienten, die eine transurethrale Resektion eines Blasentumors erhalten",
    "quelle": "Park et al., Langenbecks Arch Surg 2026 · PMID 43222134",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Ziel war die Entwicklung einer sicheren und praktikablen neuartigen Behandlungsstrategie zur Reduktion von Harnröhrenschmerzen mit einem medikamenten-injizierbaren Katheter-Satz und regelmäßigen Lidocain-Gel-Injektionen. Die Studie umfasste 87 Patienten mit Verdacht auf Blasenkrebs, die randomisiert in zwei Gruppen eingeteilt wurden. Die Behandlungsgruppe hatte signifikant niedrigere VAS-Schmerzwerte nach 6 Stunden (2,6 vs. 3,6; p = 0,001) und nach 24 Stunden (2,1 vs. 2,9; p = 0,001). Nach 12 Stunden zeigte sich ein Trend zu niedrigeren Werten (2,6 vs. 3,2; p = 0,067). Die Zufriedenheit mit der Schmerzbehandlung war in der Behandlungsgruppe signifikant höher (3,7 vs. 3,2; p = 0,015). Der Analgetikaverbrauch unterschied sich zwischen den Gruppen nicht signifikant, und es wurden keine unerwarteten Nebenwirkungen berichtet.",
+   "praxis": "Die Autoren schließen, dass ein neuartiger medikamenten-injizierbarer Harnröhrenkatheter-Satz mit regelmäßigen Injektionen von 4 cc Lidocain-Gel katheterbedingte Harnröhrenschmerzen im Vergleich zum Standardvorgehen bis zu 24 Stunden nach der Operation sicher reduzierte, obwohl der Analgetikabedarf ähnlich blieb. Diese Strategie könnte besonders für männliche Patienten mit kurzfristiger Foley-Katheterisierung von Nutzen sein.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43222134/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "The efficacy of regular lidocaine gel delivery via drug-injectable catheter set for postoperative catheter-related urethral pain in male patients undergoing transurethral resection of the bladder tumor.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit könnte der Lidocain-Gel-Katheter-Satz bei Männern mit kurzfristiger Foley-Katheterisierung nach TURB eine Option zur Reduktion von Harnröhrenschmerzen sein, wobei der Analgetikabedarf unverändert blieb."
   },
   {
    "id": "pm42963292",
@@ -1751,6 +1774,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42530288",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Adv Nurs",
+   "datum": "2026-07",
+   "bereich": [
+    "funktion"
+   ],
+   "titel": "Globale Prävalenz und Inzidenz von inkontinenzassoziierter Dermatitis bei Erwachsenen: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Ohde et al., J Adv Nurs 2027 · PMID 42530288",
+   "kurz": "Fazit der Autoren: Inkontinenzassoziierte Dermatitis ist bei inkontinenten Erwachsenen in allen Versorgungssettings häufig. Die hohe Prävalenz und Inzidenz unterstreichen den Bedarf an wirksamen Präventions- und Managementstrategien.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42530288/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Global Prevalence and Incidence of Incontinence-Associated Dermatitis in Adults: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "aenderung": "Die hohen Auftretensraten unterstreichen laut dieser Arbeit die Notwendigkeit einer systematischen Risikoeinschätzung, präventiver Hautpflegestrategien und eines frühen Managements in der pflegerischen Praxis.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42531564",
    "typ": "studie",
    "status": "RCT · Urogynecology (Phila)",
@@ -1865,6 +1908,26 @@
    "originaltitel": "Goal Achievement in Women With Urinary Incontinence After Midurethral Sling.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42201338",
+   "typ": "studie",
+   "status": "RCT · Nephrol Dial Transplant",
+   "datum": "2026-05",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Wirksamkeit und Sicherheit des CFTR-Inhibitors GLPG2737 bei autosomal dominanter polyzystischer Nierenerkrankung: Phase-2a-Studie MANGROVE",
+   "quelle": "Gansevoort et al., Nephrol Dial Transplant 2026 · PMID 42201338",
+   "kurz": "Untersucht wurden Wirksamkeit und Sicherheit von GLPG2737, einem CFTR-Inhibitor, bei autosomal dominanter polyzystischer Nierenerkrankung (ADPKD). Es handelt sich um eine randomisierte, doppelblinde, explorative Phase-2a-Studie mit Placebokontrolle über 52 Wochen. Die Veränderung des höhenbezogenen Gesamtnierenvolumens (htTKV) unterschied sich zwischen GLPG2737 und Placebo nicht (Differenz -0,91 %; 95%-KI -4,34 % bis 2,64 %; P = ,61). Treatment-bedingte unerwünschte Ereignisse traten bei 30 % (GLPG2737, 13/44) bzw. 27 % (Placebo, 6/22) auf; lebensbedrohliche Ereignisse oder Todesfälle gab es nicht. Die Veränderung der eGFR zeigte keinen signifikanten Unterschied (-2,31 ml/min/1,73 m²; 95%-KI -5,64 bis 1,02; P = ,17).",
+   "praxis": "GLPG2737 war insgesamt gut verträglich. Die Dosis von 150 mg einmal täglich war im Vergleich zu Placebo jedoch nicht wirksam, weder bei der Reduktion des htTKV noch bei der Verlangsamung des eGFR-Rückgangs über 52 Wochen. Die Studie wurde daher nach der doppelblinden Phase vorzeitig beendet; die Ergebnisse der offenen Verlängerungsphase werden nur kurz berichtet.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42201338/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of the cystic fibrosis transmembrane conductance regulator inhibitor GLPG2737 for autosomal dominant polycystic kidney disease: phase 2a MANGROVE study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit wird GLPG2737 in der untersuchten Dosierung bei ADPKD nicht als wirksam bestätigt."
   },
   {
    "id": "pm42120219",
