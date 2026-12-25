@@ -1,25 +1,23 @@
 {
  "version": 1,
- "generated": "2026-12-24T10:29:39.781Z",
+ "generated": "2026-12-25T10:40:26.921Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-24T10:28:58.241Z",
+  "lauf": "2026-12-25T10:40:17.000Z",
   "ki": "Claude",
-  "versucht": 4,
-  "kurzOk": 4,
+  "versucht": 1,
+  "kurzOk": 1,
   "irrelevant": 0,
-  "nachgeholt": 1,
+  "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 2,
-   "Gegenprüfung: nicht belegt": 17,
-   "Empfehlung, die nicht in der Quelle steht": 1
+   "Gegenprüfung: nicht belegt": 4,
+   "Einordnung verworfen": 1
   },
   "beispiele": [],
-  "zweiterVersuch": 4,
-  "nurFazit": 2,
-  "aenderungOk": 4
+  "zweiterVersuch": 1,
+  "nurFazit": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
@@ -1889,6 +1887,25 @@
    "originaltitel": "Prognostic role of the Glasgow prognostic score and modified Glasgow prognostic score in patients with renal cell carcinoma undergoing immunotherapy: a meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42468186",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Genitourin Cancer",
+   "datum": "2026-06",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Vorhersage von Lymphknotenmetastasen im kleinen Becken bei Peniskarzinom: Eine Metaanalyse retrospektiver Studien",
+   "quelle": "Mehra et al., Clin Genitourin Cancer 2026 · PMID 42468186",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass Befall von mehr als 2 inguinalen Lymphknoten und ENE des Tumors signifikante Prädiktoren für PLNM sind. Sie folgern, dass die pelvine Lymphknotendissektion anhand dieser Risikofaktoren gesteuert werden sollte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42468186/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Predicting Pelvic Lymph-Node Metastasis in Carcinoma Penis: A Meta-Analysis of Retrospective Studies.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42319982",
