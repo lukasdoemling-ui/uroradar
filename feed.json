@@ -1,21 +1,239 @@
 {
  "version": 1,
- "generated": "2026-12-26T10:07:14.952Z",
+ "generated": "2026-12-27T10:29:24.284Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-26T10:07:14.947Z",
+  "lauf": "2026-12-27T10:23:25.591Z",
   "ki": "Claude",
-  "versucht": 0,
-  "kurzOk": 0,
-  "irrelevant": 0,
+  "versucht": 37,
+  "kurzOk": 31,
+  "irrelevant": 2,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
+  "gruende": {
+   "Zahl nicht in der Quelle": 7,
+   "Einordnung verworfen": 10,
+   "zu lang": 30,
+   "Gegenprüfung: nicht belegt": 144,
+   "nichts eindeutig belegt – nur Titel": 4,
+   "Empfehlung, die nicht in der Quelle steht": 1
+  },
+  "beispiele": [
+   {
+    "pmid": "43120994",
+    "nichtBelegt": [
+     "Es wurde untersucht, ob eine 20-wöchige Testosteronersatztherapie (TRT) bei Hodenkrebs-Überlebenden nach Chemotherapie mit Übergewicht und niedrigem Testosteron den Körperfettanteil senkt und kardiometabolische Werte verbessert.",
+     "Die Studie war doppelblind, randomisiert und placebokontrolliert; die genaue Fallzahl wird im Abstract nur für die Ergebnisgruppen angegeben (TRT n = 16, Placebo n = 15).",
+     "Nach 20 Wochen unterschied sich die mediane prozentuale Veränderung des Fettanteils zwischen TRT-Gruppe (-1,5 %) und Placebogruppe (0,3 %) nicht signifikant (p = 0,653)."
+    ]
+   },
+   {
+    "pmid": "43051713",
+    "nichtBelegt": [
+     "Aktualisierung der französischen Leitlinien der Krebskommission der Französischen Gesellschaft für Urologie (AFU) zu Epidemiologie, Prävention, Diagnostik, Therapie und Nachsorge von Penistumoren für den Zeitraum 2026–2028.",
+     "Grundlage ist eine umfassende Literaturübersicht der seit der letzten Aktualisierung bis 2026 publizierten Arbeiten, unter Einbeziehung aktueller internationaler Klassifikationen und Leitlinien; die Literatur wurde nach ihrem Evidenzgrad bewertet.",
+     "Eine Fallzahl wird im Abstract nicht genannt."
+    ]
+   },
+   {
+    "pmid": "43145265",
+    "nichtBelegt": [
+     "Es wird untersucht, wie gut Modelle des maschinellen Lernens die Erholung der Urinkontinenz nach roboterassistierter radikaler Prostatektomie vorhersagen, und wie es um Trennschärfe, Kalibrierung, klinischen Nutzen, Verzerrungsrisiko und Transparenz der Berichterstattung steht.",
+     "Die gepoolte AUC betrug 0,81 (95%-KI 0,66 bis 0,90) bei erheblicher Heterogenität (I² = 86,1%) und einem 95%-Prädiktionsintervall von 0,32 bis 0,97.",
+     "Modelle mit externer oder zeitlicher Validierung ergaben eine niedrigere gepoolte AUC (0,68; 95%-KI 0,32 bis 0,90) als rein intern getestete Modelle (0,85; 95%-KI 0,65 bis 0,95), wobei sich die Intervalle überlappten."
+    ]
+   },
+   {
+    "pmid": "43120466",
+    "nichtBelegt": [
+     "Qualitative Befunde zeigten eine verbesserte Selbstwirksamkeit, bessere Adhärenz und Akzeptanz; 77 Teilnehmerinnen beendeten die Studie (Attrition 6,1 %). (Zahl nicht in der Quelle: 77)",
+     "Ob sie skalierbar ist, muss in multizentrischen Studien mit längerer Nachbeobachtung bestätigt werden. (Empfehlung, die nicht in der Quelle steht)"
+    ]
+   }
+  ],
+  "aenderungOk": 15,
+  "zweiterVersuch": 32,
+  "nurFazit": 20
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43138171",
+   "typ": "studie",
+   "status": "Meta-Analyse · Urol Int",
+   "datum": "2026-12",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Ein Vergleich von Ablationstherapie und partieller Nephrektomie zur Behandlung des Nierenzellkarzinoms: Systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Deng et al., Urol Int 2026 · PMID 43138171",
+   "kurz": "Verglichen werden Wirksamkeit und Sicherheit von Ablationstherapie (AT) und partieller Nephrektomie (PN) bei Nierenzellkarzinom. Grundlage ist eine systematische Übersichtsarbeit und Meta-Analyse nach PRISMA-Richtlinien mit Literatursuche bis Februar 2025, eingeschlossen wurden 32 Studien mit 6.030 Patienten. Die AT war mit signifikant kürzerer Operationszeit, geringerem geschätztem Blutverlust, kürzerer Krankenhausverweildauer und einer insgesamt niedrigeren Komplikationsrate verbunden als die PN. Im Vergleich zur AT hatte die PN Vorteile beim Gesamtüberleben und beim rezidivfreien Überleben. Beim tumorspezifischen Überleben gab es keine statistisch signifikanten Unterschiede.",
+   "praxis": "Für ausgewählte Patienten mit Nierenzellkarzinom stellt die AT laut den Autoren eine minimalinvasive Alternative dar, die perioperative Vorteile bietet, bei Erhalt der Nierenfunktion. Bei den langfristigen onkologischen Überlebensergebnissen wurden jedoch keine signifikanten Unterschiede festgestellt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43138171/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Comparison of Ablation Therapy and Partial Nephrectomy for the Treatment of Renal Cell Carcinoma: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43136130",
+   "typ": "studie",
+   "status": "Meta-Analyse · Carcinogenesis",
+   "datum": "2026-12",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Untersuchung der ätiologischen Heterogenität zwischen transkriptomischen Subtypen des klarzelligen Nierenzellkarzinoms in zwei Fall-Kontroll-Studien",
+   "quelle": "Jung et al., Carcinogenesis 2026 · PMID 43136130",
+   "kurz": "Fazit der Autoren: Die Ergebnisse sind mit dem Vorliegen einer ätiologischen Heterogenität zwischen den ClearCode34-Subtypen vereinbar. Bestätigende Befunde aus weiteren epidemiologischen Untersuchungen, die molekulare Tumormerkmale einbeziehen, sind jedoch erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43136130/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "An investigation of etiologic heterogeneity across transcriptomic subtypes of clear cell renal cell carcinoma in two case-control studies.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43120994",
+   "typ": "studie",
+   "status": "RCT · Andrology",
+   "datum": "2026-12",
+   "bereich": [
+    "niere",
+    "andro"
+   ],
+   "titel": "Kurzzeit-Testosterontherapie bei Hodenkrebs-Überlebenden zur Senkung von Körperfett und kardiometabolischem Risiko: Eine doppelblinde, randomisierte, placebokontrollierte Studie",
+   "quelle": "Volders et al., Andrology 2027 · PMID 43120994",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120994/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Short-Term Testosterone Therapy in Testicular Cancer Survivors to Lower Fat and Cardiometabolic Risk: A Double-Blind, Randomized, Placebo-Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43242112",
+   "typ": "studie",
+   "status": "RCT · Acad Emerg Med",
+   "datum": "2026-12",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Eine Pilotstudie zu einem Entscheidungshilfe-Tool zur Förderung der partizipativen Entscheidungsfindung bei CT-Untersuchungen bei Verdacht auf Nierenkolik",
+   "quelle": "Schoenfeld et al., Acad Emerg Med 2026 · PMID 43242112",
+   "kurz": "Fazit der Autoren: In dieser Pilotstudie verbesserte KSC das Wissen der Patienten nur geringfügig, und die Strahlenexposition war in beiden Armen ähnlich. Die Ergebnisse deuten darauf hin, dass Kliniker in der Kontrollgruppe partizipative Entscheidungsfindung praktizierten; dies spricht für die Akzeptanz der partizipativen Entscheidungsfindung, widerspricht aber der Machbarkeit einer ähnlich gestalteten, voll powerten Studie.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242112/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Pilot Trial of A Decision Aid to Facilitate Shared Decision-Making for CT Scan in Suspected Renal Colic.",
+   "pruefung": 2,
+   "aenderung": "Die Pilotdaten stützen die Akzeptanz der Entscheidungshilfe, lassen aber aufgrund der geringen Rekrutierung und des nur geringen Wissenszuwachses keine belastbare Aussage zu einer praktischen Änderung zu.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43131046",
+   "typ": "studie",
+   "status": "RCT · JAMA Netw Open",
+   "datum": "2026-12",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Harnvolumen, Osmolalität und Risiko wiederkehrender Steine: Sekundäranalyse einer randomisierten klinischen Studie",
+   "quelle": "Harper et al., JAMA Netw Open 2026 · PMID 43131046",
+   "kurz": "Untersucht wurde, wie Harnvolumen, dessen Veränderung gegenüber dem Ausgangswert und die Urinosmolalität mit dem Wiederauftreten von Harnsteinen zusammenhängen. Es handelt sich um eine Sekundäranalyse der PUSH-Studie mit 1461 erwachsenen Teilnehmenden aus 6 US-Zentren. Eine stärkere Zunahme des Harnvolumens gegenüber dem Ausgangswert war mit einem geringeren Rezidivrisiko assoziiert (Odds Ratio 0,76 [95%-KI 0,59–0,98]; P = ,04). Teilnehmende mit durchgehend höherem Harnvolumen hatten seltener Rezidive (adjustierte Odds Ratio 0,67 [95%-KI 0,51–0,87]; P = ,003). Eine niedrigere erreichte Urinosmolalität war ebenfalls mit weniger symptomatischen Steinereignissen assoziiert (17,8 % in der niedrigsten bis 25,5 % in der höchsten Quintile; P = ,04), ein Zusammenhang mit dem erreichten Harnvolumen zeigte sich dagegen nicht (P = ,12).",
+   "praxis": "Eine größere Zunahme des Harnvolumens gegenüber dem Ausgangswert war mit einem geringeren Steinrezidivrisiko verbunden, auch wenn die Endvolumina unter der leitliniengerechten Empfehlung von 2,5 L/d lagen. Daher könnten moderatere Zunahmen des Harnvolumens einen klinischen Effekt haben. Eine niedrigere erreichte Urinosmolalität war ebenfalls mit weniger Rezidiven assoziiert, sodass die Osmolalität zusätzlichen Kontext zu 24-Stunden-Urinmessungen liefern könnte.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43131046/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Urinary Volume, Osmolality, and Risk of Recurrent Stones: A Secondary Analysis of a Randomized Clinical Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass bereits moderate Steigerungen des Harnvolumens das Steinrezidivrisiko senken können, wobei dies eine Beobachtung aus einer Sekundäranalyse ist."
+  },
+  {
+   "id": "pm43117505",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "stein",
+    "niere"
+   ],
+   "titel": "Vergleichende Behandlungserfolge bei Nierensteinen im unteren Nierenpol ≤ 20 mm: eine Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Abushamma et al., World J Urol 2026 · PMID 43117505",
+   "kurz": "Fazit der Autoren: Die Standard-PCNL zeigte günstige Schätzwerte für den Behandlungserfolg, während die Mini-PCNL ein günstiges Verhältnis von Wirksamkeit zu Morbidität bieten könnte, besonders bei Steinen von 1-2 cm. Dieser Kompromiss wurde jedoch nicht formal quantifiziert. Weitere gut konzipierte randomisierte Studien mit standardisierten Endpunkt-Definitionen, Bildgebungsprotokollen und Nachbeobachtungsintervallen sind erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43117505/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative treatment success of interventions for lower-pole renal stones ≤ 20 mm: a network meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43116751",
+   "typ": "studie",
+   "status": "Meta-Analyse · Cochrane Database Syst Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Ureteroskopische Fragmentierung von Nieren- und Ureterssteinen bei Erwachsenen mit dem Thulium- versus Holmium-Laser: eine Meta-Analyse",
+   "quelle": "Ratanawong et al., Cochrane Database Syst Rev 2026 · PMID 43116751",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Thulium-Faserlaser-Lithotripsie wahrscheinlich zu einer geringen, aber nicht klinisch bedeutsamen Verbesserung der Steinfreiheit führt, bei kaum oder keinem Unterschied bei schweren und leichten Komplikationen, Sekundärinterventionen, Operationsdauer und ungeplanten Arztbesuchen. Auch das Risiko für Ureterstrikturen unterscheidet sich möglicherweise kaum. Studienlimitationen, Inkonsistenz und Ungenauigkeit verminderten die Sicherheit der Evidenz, und die Möglichkeiten für Sekundäranalysen waren durch die Zahl geeigneter Studien und die statistische Power begrenzt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43116751/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ureteroscopic thulium versus holmium laser fragmentation for renal and ureteral stones in adults.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43145265",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "funktion",
+    "prostata"
+   ],
+   "titel": "Vorhersage der Erholung der Urinkontinenz nach roboterassistierter radikaler Prostatektomie mittels maschinellem Lernen: eine systematische Übersichtsarbeit und Metaanalyse zu Modellleistung, Kalibrierung und klinischem Nutzen",
+   "quelle": "Jarrah et al., J Robot Surg 2026 · PMID 43145265",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145265/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Machine learning-based prediction of urinary continence recovery after robot-assisted radical prostatectomy: a systematic review and meta-analysis of model performance, calibration, and clinical utility.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43125532",
+   "typ": "studie",
+   "status": "RCT · South Med J",
+   "datum": "2026-12",
+   "bereich": [
+    "blase",
+    "funktion"
+   ],
+   "titel": "Eine randomisierte, kontrollierte Pilotstudie zu Lactobacillus-Probiotika bei Frauen, die mit einer Medikation gegen eine überaktive Blase beginnen",
+   "quelle": "Dieter et al., South Med J 2026 · PMID 43125532",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die begleitende Lactobacillus-Probiotika-Therapie gut verträglich war, ein Trend zu einer geringeren Rate an Dosissteigerungen der OAB-Medikation zeigte und die Lactobacillus-Last zu Studienbeginn mit dem PGI-I-Score nach 4 Wochen korrelierte. Dies ist eine Pilotstudie mit kleiner Fallzahl.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125532/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Pilot Randomized Controlled Trial of Lactobacillus Probiotics in Women Starting OAB Medication.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Pilotstudie ist eine begleitende Probiotika-Gabe bei Frauen mit Beginn einer OAB-Medikation gut verträglich; ein Nutzen ist daraus noch nicht belegt.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43229786",
    "typ": "leitlinie",
@@ -502,6 +720,141 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43051713",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Französische AFU-Leitlinien des Krebskomitees – Aktualisierung 2026–2028: Peniskarzinom",
+   "quelle": "Neuville et al., Fr J Urol 2026 · PMID 43051713",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051713/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Penile cancer.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43051711",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Leitlinien des französischen AFU-Krebskomitees – Aktualisierung 2026–2028: Keimzelltumoren des Hodens",
+   "quelle": "Murez et al., Fr J Urol 2026 · PMID 43051711",
+   "kurz": "Fazit der Autoren: Die Einhaltung der Leitlinien zur Behandlung von Keimzelltumoren des Hodens führt laut Autoren zu sehr guten krebsspezifischen Überlebensraten von 99 % im Stadium I und mehr als 85 % bei metastasierter Erkrankung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051711/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Testicular germ cell cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43051705",
+   "typ": "leitlinie",
+   "status": "Syst. Review · Fr J Urol",
+   "datum": "2026-11",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Leitlinien des französischen AFU-Krebsausschusses – Aktualisierung 2026–2028: Nierenkrebs",
+   "quelle": "Bigot et al., Fr J Urol 2026 · PMID 43051705",
+   "kurz": "Fazit der Autoren: Die Autoren fassen zusammen, dass die aktualisierten Empfehlungen aktuelle Fortschritte bei Diagnostik, Chirurgie, systemischer Therapie und Krankheitsüberwachung einbeziehen und einen zeitgemäßen, evidenzbasierten Rahmen für das Management von Nierenkrebs in allen Krankheitsstadien bieten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051705/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "French AFU Cancer Committee Guidelines - Update 2026-2028: Kidney cancer.",
+   "pruefung": 2,
+   "aenderung": "Laut Abstract werden die Empfehlungen aktualisiert, u. a. mit aktiver Überwachung für kleine Tumoren (≤2 cm) und adjuvantem Pembrolizumab bei hohem Rezidivrisiko.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43047712",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Immunol",
+   "datum": "2026-11",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "PD-1/PD-L1-Inhibitor-basierte Therapieschemata beim sarkomatoiden Nierenzellkarzinom: eine Metaanalyse randomisierter kontrollierter Studien und einarmiger Studien",
+   "quelle": "Zheng et al., Front Immunol 2026 · PMID 43047712",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass PD-1/PD-L1-basierte Erstlinienkombinationen beim sarkomatoiden Nierenzellkarzinom Tumoransprechen und progressionsfreies Überleben im Vergleich zu Sunitinib verbessern. Der gepoolte Gesamtüberlebensvorteil sei vielversprechend, aber weniger robust. Die Ergebnisse unterstützen den Einsatz der untersuchten Kombinationen, zugleich bestehe Bedarf an präziseren langfristigen Überlebensschätzungen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43047712/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "PD-1/PD-L1 inhibitor-based regimens in sarcomatoid renal cell carcinoma: a meta-analysis of randomized controlled trials and single-arm studies.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse stützen den Einsatz der untersuchten PD-1/PD-L1-Kombinationen in der Erstlinie beim sarkomatoiden Nierenzellkarzinom, wobei der Überlebensvorteil nach Angabe der Autoren weniger robust ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43096031",
+   "typ": "studie",
+   "status": "Meta-Analyse · Minerva Urol Nephrol",
+   "datum": "2026-11",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Wirksamkeit und Sicherheit der nephrostomiefreien (tubeless) versus der standardmäßigen perkutanen Nephrolithotomie: ein Umbrella-Review und eine aktualisierte Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Zhang et al., Minerva Urol Nephrol 2026 · PMID 43096031",
+   "kurz": "Fazit der Autoren: Die tubeless-PCNL ist laut den Autoren ein sicheres und wirksames Verfahren bei Nierensteinen, mit Vorteilen bei länger anhaltender Urinleckage, postoperativen Schmerzen, Gesamtoperationszeit und Dauer des Krankenhausaufenthalts.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43096031/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of nephrostomy tubeless versus standard percutaneous nephrolithotomy: an umbrella review and an updated meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43058387",
+   "typ": "studie",
+   "status": "Meta-Analyse · Curr Urol Rep",
+   "datum": "2026-11",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Wenn sich der Staub legt: Superpulsed-Thulium-Faser-Laser versus MOSES-Ho:YAG bei der retrograden intrarenalen Chirurgie – systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Qasem et al., Curr Urol Rep 2026 · PMID 43058387",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass der Thulium-Faser-Laser zwar die absolute Steinfreiheit (0 mm) verbessert, beide Laser unter standardisierten Operationsbedingungen aber gleichwertige CIRF-Raten, Operationseffizienz und Sicherheit zeigen. Die Mehrzahl der Studien hatte ein hohes oder ernstes Verzerrungsrisiko, vor allem durch Confounding und Probleme bei der Ergebnismessung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43058387/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "When the Dust Settles: Superpulsed Thulium Fiber Laser Versus MOSES Ho: YAG in Retrograde Intrarenal Surgery-A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann die Verfügbarkeit am Institut sowie ein striktes Management des intrarenalen Drucks eine hilfreiche Strategie für die Wahl des Lasers sein; die Autoren betonen dabei das hohe Verzerrungsrisiko der Studien.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43030280",
+   "typ": "studie",
+   "status": "Meta-Analyse · Nutrients",
+   "datum": "2026-11",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Assoziation diätetischer Faktoren mit Nephrolithiasis: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Suphatheerawatr et al., Nutrients 2026 · PMID 43030280",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Ernährung eine bedeutende Rolle bei der Entstehung von Nierensteinen spielt. Präventionsstrategien sollten daher über die Restriktion einzelner Nährstoffe hinausgehen und auf ganzheitliche Ernährungsmuster ausgerichtet sein. Ein Regime mit ausreichender Flüssigkeitszufuhr, pflanzlichen Lebensmitteln und Milchprodukten bei strikter Begrenzung von tierischem Fleisch, raffiniertem Zucker und Säurelasten biete laut den Autoren robusten Schutz vor Steinbildung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43030280/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of Dietary Factors with Nephrolithiasis: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43014569",
    "typ": "studie",
    "status": "RCT · Radiother Oncol",
@@ -919,6 +1272,122 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42918420",
+   "typ": "studie",
+   "status": "RCT · Ann Oncol",
+   "datum": "2026-10",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Neoadjuvantes Nivolumab plus Gemcitabin-Cisplatin mit anschließendem postoperativem adjuvantem Nivolumab versus neoadjuvantes Gemcitabin-Cisplatin bei Patienten mit muskelinvasivem Blasenkarzinom: Endergebnisse der Phase-III-Studie CA017-078",
+   "quelle": "Sonpavde et al., Ann Oncol 2026 · PMID 42918420",
+   "kurz": "Untersucht wurde, ob eine perioperative Nivolumab-Gabe zusätzlich zur neoadjuvanten Gemcitabin-Cisplatin-Therapie bei bisher unbehandelten, resezierbaren muskelinvasiven Blasenkarzinomen die Ergebnisse verbessert, verglichen mit neoadjuvantem Gemcitabin-Cisplatin allein. Die Studie war randomisiert und die Endergebnisse wurden nach 54,5 Monaten medianer Nachbeobachtung ausgewertet. Die pathologische Komplettremission lag bei 39,1 % im Nivolumab-plus-GC-Arm und bei 29,6 % im GC-Arm (adjustierte Differenz 9,5 %, 99,91 %-KI -2,6 bis 21,6). Das ereignisfreie Überleben verbesserte sich durch Nivolumab nicht (Hazard Ratio 0,94, 95,74 %-KI 0,71 bis 1,25; P = 0,6697). Schwere behandlungsbedingte unerwünschte Ereignisse (Grad 3-4) traten in 50,0 % bzw. 49,5 % der Fälle auf; im Nivolumab-plus-GC-Arm gab es einen behandlungsbedingten Todesfall.",
+   "praxis": "Die Hinzunahme von perioperativem Nivolumab zu neoadjuvantem Gemcitabin-Cisplatin verbesserte die Ergebnisse nicht und war mit vorhersagbarer Toxizität verbunden. In einer explorativen Analyse erwies sich zirkulierende Tumor-DNA (ctDNA) als stark prognostisch.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42918420/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neoadjuvant nivolumab plus gemcitabine-cisplatin followed by postsurgical adjuvant nivolumab versus neoadjuvant gemcitabine-cisplatin in patients with muscle-invasive bladder cancer: final results from the phase III CA017-078 trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42863770",
+   "typ": "studie",
+   "status": "Meta-Analyse · Crit Rev Oncol Hematol",
+   "datum": "2026-10",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Perioperative immunbasierte Behandlung des cisplatin-geeigneten muskelinvasiven Blasenkarzinoms: eine Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Mollica et al., Crit Rev Oncol Hematol 2026 · PMID 42863770",
+   "kurz": "Fazit der Autoren: Die verfügbare randomisierte Evidenz unterstützt die klinische Integration der in NIAGARA und KEYNOTE-B15 geprüften perioperativen immunbasierten Regime beim cisplatin-geeigneten muskelinvasiven Blasenkarzinom. Die beiden Regime sollten jedoch nicht als austauschbar betrachtet werden, und das optimale Regime sowie die Patienten mit dem größten Nutzen bleiben unklar.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42863770/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative immune-based treatment for cisplatin-eligible muscle-invasive bladder cancer: a meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42892667",
+   "typ": "studie",
+   "status": "Meta-Analyse · Target Oncol",
+   "datum": "2026-10",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Adjuvante systemische Therapien nach Nephrektomie bei Nierenzellkarzinom: Eine Bayes'sche Netzwerk-Metaanalyse und multikriterielle Nutzen-Risiko-Bewertung",
+   "quelle": "Yajima et al., Target Oncol 2026 · PMID 42892667",
+   "kurz": "Fazit der Autoren: Die Zugabe von Belzutifan zu Pembrolizumab verbesserte das krankheitsfreie Überleben, erhöhte aber Toxizität und Therapieabbrüche. Die Entscheidungsanalyse zeigt einen modellabhängigen Kompromiss und benennt kein bevorzugtes Regime. Da Daten zum Gesamtüberleben unreif sind, bleibt die Entscheidung zur Therapieintensivierung risiko- und präferenzabhängig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42892667/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Adjuvant Systemic Therapies After Nephrectomy for Renal Cell Carcinoma: A Bayesian Network Meta-Analysis and Multi-Criteria Benefit-Risk Assessment.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42892578",
+   "typ": "studie",
+   "status": "Meta-Analyse · Urol Oncol",
+   "datum": "2026-10",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Auf der restringierten mittleren Überlebenszeit basierende Netzwerk-Metaanalyse von First-Line-Therapien beim metastasierten klarzelligen Nierenzellkarzinom",
+   "quelle": "McGrath et al., Urol Oncol 2027 · PMID 42892578",
+   "kurz": "Fazit der Autoren: Die RMST-basierte Netzwerk-Metaanalyse lieferte Rangfolgen, die weitgehend mit der HR-basierten Analyse übereinstimmen, und unterschied die Regime klarer. Die Autoren sehen darin einen klinischen Nutzen der RMST, um Wirksamkeit mit Toxizität, Kortikosteroidbelastung und Kosten in Therapieentscheidungen zu integrieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42892578/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Restricted mean survival time-based network meta-analysis of first-line therapies for metastatic clear cell renal cell carcinoma.",
+   "pruefung": 2,
+   "aenderung": "Die RMST könnte laut dieser Arbeit als ergänzende Kennzahl dienen, um Wirksamkeit zusammen mit Toxizität, Kortikosteroidbelastung und Kosten zu bewerten.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43091350",
+   "typ": "studie",
+   "status": "RCT · Med Sci (Basel)",
+   "datum": "2026-10",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Vergleich der Wirkung eines ultraschallgesteuerten Erector-spinae-Plane-Blocks und der intramuskulären Gabe eines nichtsteroidalen Antirheumatikums auf die intraoperative Analgesie und die Patientenzufriedenheit während der extrakorporalen Stoßwellenlithotripsie",
+   "quelle": "Şengül et al., Med Sci (Basel) 2026 · PMID 43091350",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass der ESPB während der ESWL eine bessere Schmerzkontrolle bot als keine Analgesie und bei der ersten Stoßwelle und in der 25. Minute dem intramuskulären NSAR-Schema überlegen war. Außerdem senkte er den frühen Analgetikabedarf und verbesserte die Zufriedenheit, weshalb er eine praktikable Analgesieoption für die ESWL darstellt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43091350/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of the Effects of Ultrasound-Guided Erector Spinae Plane Block and Intramuscular Nonsteroidal Anti-Inflammatory Drug Administration on Intraoperative Analgesia and Patient Satisfaction During Extracorporeal Shock Wave Lithotripsy.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42829128",
+   "typ": "studie",
+   "status": "RCT · Fr J Urol",
+   "datum": "2026-10",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Einfluss des Kalibers semirigider Ureterorenoskope auf perioperative Ergebnisse und den Stress des Chirurgen: Eine prospektive randomisierte Studie.",
+   "quelle": "Şahin et al., Fr J Urol 2026 · PMID 42829128",
+   "kurz": "Verglichen werden Wirksamkeit und Sicherheit von dünnkalibrigen und standardkalibrigen semirigiden Ureterorenoskopen bei Ureterssteinen. Außerdem wird untersucht, ob das Kaliber mit dem intraoperativen Stress des Chirurgen zusammenhängt. An der prospektiven randomisierten Studie nahmen 130 Patienten teil. Die Steinfreiraten unterschieden sich nicht signifikant zwischen den Gruppen (92,3 % vs. 86,2 %, P=0,25). Ballondilatation, Ureterverletzung und JJ-Stent-Einlage traten in der Gruppe mit dem Standardkaliber häufiger auf. Auch erhöhter Stress des Chirurgen kam mit Standardkaliber häufiger vor (27,7 % vs. 9,2 %, P=0,007); in der multivariablen Analyse blieb dieser Zusammenhang bestehen (adjustierte OR 3,11; 95 %-KI 1,09-8,84; P=0,033).",
+   "praxis": "Dünne und standardkalibrige Ureterorenoskope zeigten keinen signifikanten Unterschied bei den Steinfreiraten. Standardkalibrige Instrumente waren jedoch mit häufigerer Ballondilatation, Ureterverletzung und JJ-Stent-Einlage sowie mit einem vom Chirurgen berichteten höheren Stress assoziiert. Das Kaliber des Ureterorenoskops kann sowohl die technischen Ergebnisse als auch das intraoperative Erleben des Chirurgen beeinflussen, wobei die Stressbefunde nach Angabe der Autoren explorativ bleiben.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42829128/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of semirigid ureteroscope caliber on perioperative outcomes and surgeon stress: A prospective randomized study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, bei der Wahl des Ureterorenoskops neben der Steinfreirate auch Ureterverletzungen und Stentbedarf zu berücksichtigen, wobei die Befunde zum Chirurgenstress nur explorativ sind."
   },
   {
    "id": "pm42864969",
@@ -1381,6 +1850,163 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42881094",
+   "typ": "studie",
+   "status": "Meta-Analyse · Urol Oncol",
+   "datum": "2026-09",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Perioperatives Enfortumab Vedotin-Pembrolizumab, Gemcitabin-Cisplatin-Durvalumab und dosisdichtes MVAC bei cisplatin-geeignetem muskelinvasivem Blasenkarzinom: Eine Bayes'sche Netzwerk-Metaanalyse zu Nutzen und Risiko",
+   "quelle": "Subiela et al., Urol Oncol 2027 · PMID 42881094",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass EV + P die höchste Wahrscheinlichkeit hat, EFS, OS und pCR zu verbessern, GC + Durva liegt an zweiter Stelle. Die Richtung stimmt mit den einzelnen Studien überein, Ausmaß, Rangfolge und Subgruppenheterogenität ließen sich ohne indirekte Synthese jedoch nicht quantifizieren. GC + Durva bot laut den Autoren das günstigste Nutzen-Risiko-Profil; prospektive direkte Vergleichsstudien bleiben ein ungedeckter Bedarf.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42881094/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative enfortumab vedotin-pembrolizumab, gemcitabine-cisplatin-durvalumab, and dose-dense MVAC in cisplatin-eligible muscle-invasive bladder cancer: A benefit-risk Bayesian network meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass perioperatives EV + P und GC + Durva gegenüber GC Vorteile zeigen, ein direkter Vergleich zwischen diesen Regimen fehlt jedoch noch.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42850160",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Genitourin Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Log-Odds positiver Lymphknoten als neuer prognostischer Prädiktor für Blasenkrebs: ein systematischer Review und eine Metaanalyse",
+   "quelle": "Vaezi et al., Clin Genitourin Cancer 2026 · PMID 42850160",
+   "kurz": "Untersucht wurde, ob die Log-Odds positiver Lymphknoten (LODDS) die Überlebensprognose von Blasenkrebspatienten nach radikaler Zystektomie vorhersagen. Es handelt sich um eine Metaanalyse von Beobachtungsstudien, die 5 retrospektive Studien mit 24.978 Patienten einschloss. Kontinuierliche LODDS waren signifikant mit einem besseren Gesamtüberleben assoziiert (univariabel HR = 2,11 [95%-KI 2,02-2,21]; multivariabel HR = 1,65 [95%-KI 1,57-1,73]). Kategorische LODDS zeigten in der univariablen Analyse ein zunehmend schlechteres Gesamtüberleben (HR = 3,49 [95%-KI 1,11-10,92]), in der multivariablen Analyse jedoch keine statistische Signifikanz (HR = 2,07 [95%-KI 0,88-4,92]), bei hoher Heterogenität (I² > 93 %).",
+   "praxis": "Kontinuierliche LODDS sind laut den Autoren ein robuster prognostischer Faktor für das Überleben bei Blasenkrebs nach radikaler Zystektomie und übertreffen traditionelle Kennzahlen. Kategorische LODDS sollten wegen fehlender standardisierter Schwellenwerte und hoher Heterogenität nur mit Vorsicht verwendet werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42850160/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Log Odds of Positive Lymph Nodes as a Novel Prognostic Predictor for Bladder Cancer: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Kliniker können erwägen, kontinuierliche LODDS in die Risikostratifizierung einzubeziehen, um Hochrisikopatienten für intensivere Nachsorge oder adjuvante Therapie zu identifizieren."
+  },
+  {
+   "id": "pm42692976",
+   "typ": "studie",
+   "status": "Meta-Analyse · Urol Oncol",
+   "datum": "2026-09",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Intraoperative Indocyaningrün-Fluoreszenzdarstellung zur Reduktion ureteroenteraler Anastomosenstenosen bei der roboterassistierten radikalen Zystektomie: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Nominato et al., Urol Oncol 2026 · PMID 42692976",
+   "kurz": "Es wurde untersucht, ob die intraoperative Indocyaningrün-Fluoreszenz (ICG) die Häufigkeit ureteroenteraler Anastomosenstenosen bei der roboterassistierten radikalen Zystektomie im Vergleich zu keiner ICG-Anwendung senkt. Eingeschlossen wurden vier Beobachtungsstudien mit 886 Patienten und 1.739 Ureteren. Die gepoolte Analyse zeigte keine statistisch signifikante Reduktion der Anastomosenstenosen pro Ureter (RR 0,31; 95%-KI 0,08 bis 1,16; P = 0,08; I² = 76,4%). In der Sensitivitätsanalyse ohne die Studie mit dem höchsten Bias verschwand die Heterogenität (RR 0,20; 95%-KI 0,09 bis 0,46; I² = 0%). Zu Ureterresektionslänge, Lymphknotenbefall und Operationsdauer wurden keine signifikanten Unterschiede beobachtet.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42692976/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Intraoperative indocyanine green fluorescence guidance to reduce ureteroenteric anastomotic strictures during robot-assisted radical cystectomy. A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit ist der Nutzen von ICG zur Vermeidung von Anastomosenstenosen derzeit nicht belegt, sodass daraus allein keine Änderung der Praxis abzuleiten ist."
+  },
+  {
+   "id": "pm43114224",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Assoziation von Rituximab mit den Überlebensergebnissen beim primären testikulären diffusen großzelligen B-Zell-Lymphom: eine systematische Übersichtsarbeit und Metaanalyse retrospektiver Studien.",
+   "quelle": "Liu et al., BMC Cancer 2026 · PMID 43114224",
+   "kurz": "Die Arbeit untersucht, ob eine rituximabhaltige Erstlinientherapie mit dem Gesamtüberleben (OS) und dem progressionsfreien Überleben (PFS) bei Patienten mit primärem testikulärem diffusem großzelligem B-Zell-Lymphom (PT-DLBCL) zusammenhängt. Eingeschlossen wurden 11 retrospektive vergleichende Studien mit insgesamt 663 Patienten, davon konnten nur drei Studien mit 454 Patienten quantitativ ausgewertet werden. Aus den drei auswertbaren Studien ergab sich für das Gesamtüberleben eine gepoolte HR von 0,74 (95% KI 0,45-1,21; P = 0,23) und für das progressionsfreie Überleben eine gepoolte HR von 0,78 (95% KI 0,44-1,37; P = 0,38). Die Schätzungen beruhen auf begrenzter retrospektiver Evidenz und weitgehend auf unadjustierten HRs und sind laut Autoren als beschreibende Zusammenfassung zu verstehen.",
+   "praxis": "Die Autoren fanden nicht genügend Evidenz, um einen unabhängigen Zusammenhang zwischen rituximabhaltiger Erstlinientherapie und OS oder PFS beim PT-DLBCL zu bestimmen. Die beobachteten Assoziationen könnten die allgemeine Weiterentwicklung multimodaler Behandlungsstrategien widerspiegeln statt eines rituximabspezifischen Beitrags. Ein potenziell klinisch bedeutsamer Zusammenhang ist damit nicht ausgeschlossen; weitere gut konzipierte Studien, etwa multizentrische Register und einheitliche Berichtsstandards, sind nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43114224/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of rituximab with survival outcomes in primary testicular diffuse large B-cell lymphoma: a systematic review and meta-analysis of retrospective studies.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42896503",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Genitourin Cancer",
+   "datum": "2026-09",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Neoadjuvante chirurgische Ermöglichung beim Nierenzellkarzinom: systematische Übersicht und Metaanalyse",
+   "quelle": "Chai et al., Clin Genitourin Cancer 2026 · PMID 42896503",
+   "kurz": "Fazit der Autoren: Die neoadjuvante systemische Therapie kann bei ausgewählten Patienten mit Nierenzellkarzinom eine individualisierte chirurgische Ermöglichung unterstützen. Die aktuelle Evidenz rechtfertigt jedoch keine routinemäßige Anwendung außerhalb sorgfältig definierter multidisziplinärer Entscheidungsfindung oder prospektiver Studien.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42896503/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Neoadjuvant Surgical Enablement in Renal Cell Carcinoma: Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt den Einsatz einer neoadjuvanten systemischen Therapie beim Nierenzellkarzinom nur als individuelle Option bei ausgewählten Patienten im Rahmen multidisziplinärer Entscheidungen oder prospektiver Studien.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42826451",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ann Diagn Pathol",
+   "datum": "2026-09",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Jenseits des epithelioiden Anteils: Belastung durch ungünstige Merkmale zur prognostischen Stratifizierung des renalen epithelioiden Angiomyolipoms – Eine Kohortenstudie und Metaanalyse von Individualdaten",
+   "quelle": "Wang et al., Ann Diagn Pathol 2027 · PMID 42826451",
+   "kurz": "Fazit der Autoren: Die Autoren fanden keinen Hinweis darauf, dass der epithelioide Anteil beim renalen EAML prognostische Information trägt. Eine einfache Zählung ungünstiger Merkmale war in beiden Datenquellen gestuft mit dem Progressionsrisiko assoziiert. Angesichts einer kleinen Einzentrum-Serie und einer von Fallberichten dominierten Literatur sind die Ergebnisse hypothesengenerierend, und eine prospektive Validierung des Scores ist vor einem klinischen Einsatz erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42826451/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Beyond the epithelioid percentage: Adverse-feature burden for prognostic stratification of renal epithelioid angiomyolipoma - A cohort study and individual patient data meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Der epithelioide Anteil sollte laut dieser Arbeit nicht als prognostischer Parameter allein herangezogen werden, ein Score aus ungünstigen Merkmalen wird als Kandidat vorgeschlagen, dessen klinischer Nutzen aber noch prospektiv zu prüfen ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43127454",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Urol",
+   "datum": "2026-09",
+   "bereich": [
+    "prostata",
+    "funktion"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Beckenbodentrainingsstrategien bei Harninkontinenz nach radikaler Prostatektomie: systematische Übersichtsarbeit und Netzwerk-Metaanalyse",
+   "quelle": "He et al., BMC Urol 2026 · PMID 43127454",
+   "kurz": "Fazit der Autoren: Auf PFMT basierende Rehabilitation kann die Kontinenzerholung nach radikaler Prostatektomie verbessern. Die Evidenz belegt jedoch nicht die klinische Überlegenheit einer bestimmten Strategie und stützt keinen endgültigen, stadienspezifischen Behandlungspfad. Die Ergebnisse und Rangfolgen sind wegen klinischer Heterogenität, unterschiedlicher Kontinenzdefinitionen, Unpräzision, spärlicher Netzwerke und indirekter Evidenz mit Vorsicht zu interpretieren. Zur patientenberichteten Schwere der Harnsymptome bleibt die Evidenz nicht eindeutig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127454/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effectiveness of pelvic floor muscle training strategies for urinary incontinence after radical prostatectomy: a systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass Beckenbodentraining nach radikaler Prostatektomie die Kontinenzerholung voraussichtlich fördern kann, ohne eine bestimmte Strategie als klar überlegen zu belegen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43120466",
+   "typ": "studie",
+   "status": "RCT · BMC Womens Health",
+   "datum": "2026-09",
+   "bereich": [
+    "funktion"
+   ],
+   "titel": "5E-Rehabilitationsmodell zur Selbstmanagement-Förderung bei Frauen mit Belastungsinkontinenz: eine randomisierte Studie mit gemischten Methoden",
+   "quelle": "Guo et al., BMC Womens Health 2026 · PMID 43120466",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43120466/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "5E rehabilitation model for self-management in women with stress urinary incontinence: a randomised mixed methods study.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42815945",
    "typ": "studie",
    "status": "Meta-Analyse · Phytother Res",
@@ -1652,6 +2278,47 @@
    "pruefung": 2
   },
   {
+   "id": "pm43021107",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Med Imaging",
+   "datum": "2026-08",
+   "bereich": [
+    "niere",
+    "blase",
+    "funktion"
+   ],
+   "titel": "Diagnostische Genauigkeit der Ein-, Drei- und Vierphasen-CT-Urographie sowie Abschätzung der Strahlendosis: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Shanbhag et al., BMC Med Imaging 2026 · PMID 43021107",
+   "kurz": "Die Studie untersuchte, wie genau die Ein-, Drei- und Vierphasen-CT-Urographie diagnostiziert, und fasste Daten zu Strahlendosis und Dosisreduktionsstrategien zusammen. Eingeschlossen wurden 38 Studien (26 zur diagnostischen Genauigkeit, 12 zur Strahlendosis), aus 2.247 identifizierten Treffern. Für das Urothelkarzinom lagen Sensitivität und Spezifität bei 0,88 bzw. 0,93. Die Spezifität stieg von 0,87 bei der Einphasen-CTU auf 0,95 bei Drei- und Vierphasen-CTU, bei hoher Sensitivität in allen Protokollen. Für das Nierenzellkarzinom betrugen Sensitivität und Spezifität 0,90 bzw. 0,97; ein Phasenvergleich war wegen der geringen Studienzahl nicht möglich. Dosisreduktionsstrategien erreichten 20–72 % Dosisersparnis bei erhaltener diagnostischer Leistung.",
+   "praxis": "Die CT-Urographie liefert laut den Autoren eine hohe diagnostische Genauigkeit über verschiedene Pathologien des Harntrakts hinweg. Für das Urothelkarzinom bietet die Dreiphasen-CTU das günstigste Verhältnis von diagnostischer Leistung zu Strahlenexposition. Die Einphasen-CTU kann bei mikroskopischer Hämaturie und niedriger Vortestwahrscheinlichkeit geeignet sein, die Vierphasen-CTU ist für hohe Vortestwahrscheinlichkeit oder unklare Befunde vorgesehen. Indikationsbezogene Protokollwahl und Dosisoptimierung sollten angewendet werden, um die Strahlenexposition bei guter diagnostischer Qualität zu minimieren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43021107/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Diagnostic accuracy of single-, tri-, and four-phasic CT urography and radiation dose assessment: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit spricht die Datenlage dafür, das CT-Urographie-Protokoll indikationsbezogen zu wählen, bei Urothelkarzinomverdacht die Dreiphasen-CTU zu bevorzugen und Dosisoptimierungsstrategien zu nutzen."
+  },
+  {
+   "id": "pm43035721",
+   "typ": "studie",
+   "status": "RCT · BMC Urol",
+   "datum": "2026-08",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Vergleichende Wirksamkeit und Sicherheit von Silodosin (Silorap®) versus Tamsulosin (Tamsolin®) zur medikamentösen Steinabgangstherapie bei distalen Harnleitersteinen.",
+   "quelle": "Khalid et al., BMC Urol 2026 · PMID 43035721",
+   "kurz": "Verglichen wurden Silodosin und Tamsulosin zur Förderung des Abgangs akut obstruierender distaler Harnleitersteine. In die multizentrische, randomisierte Studie wurden 336 erwachsene Patienten mit einem einzelnen distalen Harnleiterstein (5-10 mm) eingeschlossen, die über 30 Tage nachbeobachtet wurden. Die Steinabgangsrate war unter Silodosin signifikant höher als unter Tamsulosin (112/166; 67,47 %; p = 0,012 gegenüber 92/170; 54,12 %). Die Zeit bis zum Steinabgang war zwischen den Gruppen ähnlich.",
+   "praxis": "Die Autoren schlussfolgern, dass Silodosin und Tamsulosin zur medikamentösen Steinabgangstherapie bei distalen Harnleitersteinen wirksam und gut verträglich sind. Silodosin erzielte eine höhere Steinabgangsrate, die Zeit bis zum Abgang war jedoch in beiden Gruppen ähnlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43035721/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy and safety of silodosin (Silorap®) versus tamsulosin (Tamsolin®) for medical expulsive therapy of distal ureteral stones.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43073834",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Cancer",
@@ -1763,6 +2430,46 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Pharmacokinetic and bioequivalence evaluation of two abiraterone acetate tablets under fasting conditions in healthy Chinese volunteers.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42520414",
+   "typ": "studie",
+   "status": "RCT · J Pediatr Urol",
+   "datum": "2026-07",
+   "bereich": [
+    "stein",
+    "kinder",
+    "infekt"
+   ],
+   "titel": "Empirische antibiotische Prophylaxe versus kulturgesteuerte, verstärkte Prophylaxe zur Prävention von Harnwegsinfektionen nach flexibler Ureteroskopie bei Kindern: Eine randomisiert-kontrollierte Studie.",
+   "quelle": "Arafa et al., J Pediatr Urol 2026 · PMID 42520414",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die empirische antibiotische Prophylaxe einen grundlegenden Schutz vor Harnwegsinfektionen nach flexibler Ureteroskopie bietet, verstärkte prophylaktische Maßnahmen mit gezielter Antibiotikatherapie und optimaler Dosierung jedoch eine deutlichere Reduktion von Harnwegsinfektionen und Komplikationsraten zeigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42520414/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Empirical antibiotic prophylaxis versus culture-directed enhanced prophylaxis for prevention of urinary tract infection after flexible ureteroscopy in children: A randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42481774",
+   "typ": "studie",
+   "status": "Meta-Analyse · Int Urol Nephrol",
+   "datum": "2026-07",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Musik als nicht-pharmakologische Intervention bei Angst während der extrakorporalen Stoßwellenlithotripsie: systematische Übersichtsarbeit, Metaanalyse und Trial Sequential Analysis randomisierter kontrollierter Studien",
+   "quelle": "Shiomi da Cruz et al., Int Urol Nephrol 2026 · PMID 42481774",
+   "kurz": "Die Autoren untersuchten den Zusammenhang zwischen Musik und Angst während der extrakorporalen Stoßwellenlithotripsie (ESWL). Eingeschlossen wurden randomisierte kontrollierte Studien, die Musik mit Standardversorgung oder ohne Musik bei Erwachsenen verglichen; Fallzahl: 12 randomisierte kontrollierte Studien. Musik war mit niedrigeren Angstwerten assoziiert, gemessen mit der Visuellen Analogskala (VAS; MD -1,01; 95%-KI -1,63 bis -0,39; I² = 80,1 %) und dem State-Trait-Angstinventar (STAI; MD -4,46; 95%-KI -7,10 bis -1,81; I² = 91,2 %). Die Heterogenität war erheblich, die Sicherheit der Evidenz wurde für beide Endpunkte als sehr niedrig eingestuft.",
+   "praxis": "Musik war mit moderaten Angstreduktionen während der ESWL assoziiert. Substanzielle Heterogenität, methodische Limitationen, unterschiedliche Musik- und Analgesieprotokolle sowie die sehr niedrige Sicherheit der Evidenz begrenzen das Vertrauen in Ausmaß und klinische Relevanz der gepoolten Effekte. Weitere gut konzipierte Studien mit standardisierten Interventionen und klinisch bedeutsamen Angstendpunkten sind erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42481774/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Music as a non-pharmacological intervention for anxiety during extracorporeal shock wave lithotripsy: a systematic review, meta-analysis, and trial sequential analysis of randomized controlled trials.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -1880,6 +2587,26 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Prognostic role of the Glasgow prognostic score and modified Glasgow prognostic score in patients with renal cell carcinoma undergoing immunotherapy: a meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42262580",
+   "typ": "studie",
+   "status": "Meta-Analyse · Pediatr Nephrol",
+   "datum": "2026-06",
+   "bereich": [
+    "kinder",
+    "stein"
+   ],
+   "titel": "Gepoolte Häufigkeit ceftriaxoninduzierter Urolithiasis bei pädiatrischen Patienten: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Yaseen et al., Pediatr Nephrol 2027 · PMID 42262580",
+   "kurz": "Die Arbeit untersucht erstmals die gepoolte Häufigkeit einer ceftriaxoninduzierten Urolithiasis bei Kindern. Eingeschlossen wurden Studien, die Fälle von Urolithiasis bei pädiatrischen Patienten unter Ceftriaxon berichten; die Anzahl der eingeschlossenen Patienten wird im Abstract nicht genannt. Acht Studien wurden eingeschlossen. Die gepoolte Häufigkeit lag bei 7% (95%-KI: 2-12%). Die Heterogenität war erheblich (I² = 89,8%).",
+   "praxis": "Die Autoren schließen, dass eine ceftriaxonassoziierte Harnwegslithiasis bei etwa 7% der pädiatrischen Patienten auftritt, wobei die Variabilität stark von Studiendesign und Diagnostik abhängt. Für die Bestimmung der tatsächlichen Inzidenz und modifizierbarer Risikofaktoren sind gut gepowerte, prospektive Studien mit standardisierten Bildgebungsprotokollen erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42262580/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Pooled frequency of ceftriaxone-induced urolithiasis in pediatric patients: a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
