@@ -1,63 +1,47 @@
 {
  "version": 1,
- "generated": "2026-12-27T10:29:24.284Z",
+ "generated": "2026-12-28T11:39:06.532Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-27T10:23:25.591Z",
+  "lauf": "2026-12-28T11:38:49.198Z",
   "ki": "Claude",
-  "versucht": 37,
-  "kurzOk": 31,
-  "irrelevant": 2,
+  "versucht": 2,
+  "kurzOk": 2,
+  "irrelevant": 0,
   "nachgeholt": 0,
   "gruende": {
-   "Zahl nicht in der Quelle": 7,
-   "Einordnung verworfen": 10,
-   "zu lang": 30,
-   "Gegenprüfung: nicht belegt": 144,
-   "nichts eindeutig belegt – nur Titel": 4,
-   "Empfehlung, die nicht in der Quelle steht": 1
+   "Empfehlung, die nicht in der Quelle steht": 1,
+   "zu lang": 1,
+   "Gegenprüfung: nicht belegt": 6
   },
-  "beispiele": [
-   {
-    "pmid": "43120994",
-    "nichtBelegt": [
-     "Es wurde untersucht, ob eine 20-wöchige Testosteronersatztherapie (TRT) bei Hodenkrebs-Überlebenden nach Chemotherapie mit Übergewicht und niedrigem Testosteron den Körperfettanteil senkt und kardiometabolische Werte verbessert.",
-     "Die Studie war doppelblind, randomisiert und placebokontrolliert; die genaue Fallzahl wird im Abstract nur für die Ergebnisgruppen angegeben (TRT n = 16, Placebo n = 15).",
-     "Nach 20 Wochen unterschied sich die mediane prozentuale Veränderung des Fettanteils zwischen TRT-Gruppe (-1,5 %) und Placebogruppe (0,3 %) nicht signifikant (p = 0,653)."
-    ]
-   },
-   {
-    "pmid": "43051713",
-    "nichtBelegt": [
-     "Aktualisierung der französischen Leitlinien der Krebskommission der Französischen Gesellschaft für Urologie (AFU) zu Epidemiologie, Prävention, Diagnostik, Therapie und Nachsorge von Penistumoren für den Zeitraum 2026–2028.",
-     "Grundlage ist eine umfassende Literaturübersicht der seit der letzten Aktualisierung bis 2026 publizierten Arbeiten, unter Einbeziehung aktueller internationaler Klassifikationen und Leitlinien; die Literatur wurde nach ihrem Evidenzgrad bewertet.",
-     "Eine Fallzahl wird im Abstract nicht genannt."
-    ]
-   },
-   {
-    "pmid": "43145265",
-    "nichtBelegt": [
-     "Es wird untersucht, wie gut Modelle des maschinellen Lernens die Erholung der Urinkontinenz nach roboterassistierter radikaler Prostatektomie vorhersagen, und wie es um Trennschärfe, Kalibrierung, klinischen Nutzen, Verzerrungsrisiko und Transparenz der Berichterstattung steht.",
-     "Die gepoolte AUC betrug 0,81 (95%-KI 0,66 bis 0,90) bei erheblicher Heterogenität (I² = 86,1%) und einem 95%-Prädiktionsintervall von 0,32 bis 0,97.",
-     "Modelle mit externer oder zeitlicher Validierung ergaben eine niedrigere gepoolte AUC (0,68; 95%-KI 0,32 bis 0,90) als rein intern getestete Modelle (0,85; 95%-KI 0,65 bis 0,95), wobei sich die Intervalle überlappten."
-    ]
-   },
-   {
-    "pmid": "43120466",
-    "nichtBelegt": [
-     "Qualitative Befunde zeigten eine verbesserte Selbstwirksamkeit, bessere Adhärenz und Akzeptanz; 77 Teilnehmerinnen beendeten die Studie (Attrition 6,1 %). (Zahl nicht in der Quelle: 77)",
-     "Ob sie skalierbar ist, muss in multizentrischen Studien mit längerer Nachbeobachtung bestätigt werden. (Empfehlung, die nicht in der Quelle steht)"
-    ]
-   }
-  ],
-  "aenderungOk": 15,
-  "zweiterVersuch": 32,
-  "nurFazit": 20
+  "beispiele": [],
+  "zweiterVersuch": 2,
+  "nurFazit": 1,
+  "aenderungOk": 1
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43244144",
+   "typ": "studie",
+   "status": "RCT · Int J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Objektiv gemessene Zunahme des Unterschenkelvolumens nach roboterassistierter radikaler Prostatektomie mit erweiterter Lymphadenektomie im Becken: Häufigkeit und früher Verlauf in einer prospektiven Kohorte",
+   "quelle": "Pettenuzzo et al., Int J Urol 2026 · PMID 43244144",
+   "kurz": "Untersucht werden Häufigkeit, früher Verlauf und Zusammenhang mit genitalen Beschwerden einer objektiv gemessenen Zunahme des Unterschenkelvolumens nach roboterassistierter radikaler Prostatektomie mit erweiterter Lymphadenektomie im Becken. Es handelt sich um eine Sekundäranalyse von 98 Patienten aus einer prospektiven, randomisierten Studie mit einem Nahrungsergänzungsmittel (49 pro Arm). Im Kontrollarm nahm das Unterschenkelvolumen bei 16,7 % (95 %-KI 7,5 bis 30,2) nach 1 Monat und bei 27,3 % (95 %-KI 15,0 bis 42,8) nach 3 Monaten um mindestens 10 % zu. Die Konfidenzintervalle zwischen den Armen waren weit. Zwischen Lymphödem-Messung und genitaler Schwellung bestand nur eine vernachlässigbare Übereinstimmung (κ -0,07); ein Zusammenhang mit der Zahl entfernter Lymphknoten oder dem BMI zeigte sich nicht, bei ebenfalls weiten Konfidenzintervallen.",
+   "praxis": "Etwa jeder vierte unbehandelte Patient zeigte drei Monate nach roboterassistierter radikaler Prostatektomie mit erweiterter Lymphadenektomie eine Zunahme des Unterschenkelvolumens um mindestens 10 %. Ob es sich dabei um klinisch relevantes, anhaltendes Lymphödem handelt, lässt sich laut den Autoren erst mit längerer Nachbeobachtung, patientenberichteten Ergebnissen und dem Ausschluss nicht-lymphatischer Ursachen klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244144/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Objectively Measured Lower-Limb Volume Increase After Robot-Assisted Radical Prostatectomy With Extended Pelvic Lymph Node Dissection: Frequency and Early Trajectory in a Prospective Cohort.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43138171",
    "typ": "studie",
@@ -1272,6 +1256,27 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42962350",
+   "typ": "studie",
+   "status": "RCT · J Pediatr Nurs",
+   "datum": "2026-10",
+   "bereich": [
+    "kinder",
+    "funktion"
+   ],
+   "titel": "Wirkung der Stärkung von Müttern von Kindern mit nächtlicher Enuresis auf Wissen, Praktiken und Lebensqualität",
+   "quelle": "Elsawy et al., J Pediatr Nurs 2027 · PMID 42962350",
+   "kurz": "Fazit der Autoren: Das Programm verbesserte Wissen, selbstberichtete Praktiken und Lebensqualität der Mütter, und die Effekte blieben nach drei Monaten erhalten. Diese von den Müttern berichteten Ergebnisse zeigen jedoch keine Verbesserung der Enuresis bei den Kindern. Vor einer routinemäßigen Einführung seien multizentrische Studien mit längerer Nachbeobachtung und objektiven Kindergesundheitsergebnissen nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42962350/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of empowering mothers of children with nocturnal enuresis on knowledge, practices and quality of life.",
+   "pruefung": 2,
+   "aenderung": "Das Programm kann laut den Autoren als Ergänzung zur Standardversorgung in ambulanten Settings erwogen werden, da es die Mütter in Wissen, Praxis und Lebensqualität stärkt, ohne dass eine Besserung der Kinder belegt ist.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42918420",
