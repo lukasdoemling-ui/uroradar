@@ -1,25 +1,18 @@
 {
  "version": 1,
- "generated": "2026-12-28T11:39:06.532Z",
+ "generated": "2026-12-29T11:06:48.711Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-28T11:38:49.198Z",
+  "lauf": "2026-12-29T11:06:48.704Z",
   "ki": "Claude",
-  "versucht": 2,
-  "kurzOk": 2,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {
-   "Empfehlung, die nicht in der Quelle steht": 1,
-   "zu lang": 1,
-   "Gegenprüfung: nicht belegt": 6
-  },
-  "beispiele": [],
-  "zweiterVersuch": 2,
-  "nurFazit": 1,
-  "aenderungOk": 1
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
