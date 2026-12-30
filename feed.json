@@ -1,21 +1,153 @@
 {
  "version": 1,
- "generated": "2026-12-29T11:06:48.711Z",
+ "generated": "2026-12-30T10:55:00.809Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-29T11:06:48.704Z",
+  "lauf": "2026-12-30T10:51:31.055Z",
   "ki": "Claude",
-  "versucht": 0,
-  "kurzOk": 0,
+  "versucht": 21,
+  "kurzOk": 17,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {},
-  "beispiele": []
+  "gruende": {
+   "zu lang": 18,
+   "Gegenprüfung: nicht belegt": 87,
+   "Einordnung verworfen": 4,
+   "nichts eindeutig belegt – nur Titel": 3,
+   "Gegenprüfung nicht möglich": 2,
+   "Zahl nicht in der Quelle": 1
+  },
+  "beispiele": [
+   {
+    "pmid": "42728112",
+    "nichtBelegt": [
+     "Untersucht wird die prognostische Bedeutung der Verlaufsmuster des kastrationsresistenten Prostatakarzinoms (CRPC) unter früher Therapie mit Androgenrezeptor-Signalweg-Inhibitoren beim metastasierten kastrationssensitiven Prostatakarzinom sowie Prädiktoren bei Studienbeginn, basierend auf Daten der TITAN-Studie (NCT02489318).",
+     "Unter Apalutamid war die kumulative 24-Monats-Inzidenz des PSA-CRPC signifikant niedriger als unter Placebo (19 % vs.",
+     "52 %; p < 0,001)."
+    ]
+   },
+   {
+    "pmid": "42392953",
+    "nichtBelegt": [
+     "Besonders ausgeprägt war der Zusammenhang beim Vertex-Haarausfallmuster (pRR = 1,19; 95%-KI: 1,06-1,33; p = 0,004), bei aggressiveren PCa-Formen (pRR = 1,15; 95%-KI: 1,01-1,30; p = 0,034) und bei frühem Haarausfall (≤30 Jahre) (pRR = 1,26; 95%-KI: 1,00-1,60; p = 0,052).",
+     "Die Autoren schließen, dass die Metaanalyse einen signifikanten Zusammenhang zwischen jedem Haarausfallmuster und PCa insgesamt sowie zwischen frühem Haarausfall und PCa identifiziert."
+    ]
+   },
+   {
+    "pmid": "43251631",
+    "nichtBelegt": [
+     "Untersucht wird, ob sich die erektile und urinäre Funktion bei Männern nach robotischer und laparoskopischer totaler mesorektaler Exzision (TME) unterscheidet, da Verletzungen autonomer Nerven während der TME zu erektiler und urinärer Dysfunktion führen können.",
+     "Der IIEF-5-Score war nach robotischer Operation nach 3 Monaten (MD 1,91; 95%-KI 0,68 bis 3,14), 6 Monaten (MD 1,58; 95%-KI 0,34 bis 2,82) und 12 Monaten (MD 1,00; 95%-KI 0,41 bis 1,60) höher.",
+     "Der IPSS lag nach 3, 6 und 12 Monaten etwa 1 Punkt niedriger, jeweils innerhalb der minimal klinisch relevanten Differenz."
+    ]
+   }
+  ],
+  "zweiterVersuch": 19,
+  "nurFazit": 11,
+  "aenderungOk": 12
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43251809",
+   "typ": "studie",
+   "status": "RCT · CPT Pharmacometrics Syst Pharmacol",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Expositions-Wirksamkeits-Analysen von Talazoparib in Kombination mit Enzalutamid bei Patienten mit metastasiertem kastrationsresistentem Prostatakarzinom",
+   "quelle": "Hadigol et al., CPT Pharmacometrics Syst Pharmacol 2027 · PMID 43251809",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass eine höhere beobachtete Talazoparib-Exposition mit einem verbesserten OS und rPFS bei Patienten mit mCRPC unter der Kombinationstherapie aus Talazoparib und Enzalutamid assoziiert ist, unabhängig vom HRR-Defizienzstatus.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43251809/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Exposure-Efficacy Analyses of Talazoparib in Combination With Enzalutamide in Patients With Metastatic Castration-Resistant Prostate Cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43184670",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Ital Urol Androl",
+   "datum": "2026-12",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Immuntherapie plus zielgerichtete Therapie versus Monotherapie mit VEGF-Tyrosinkinase-Inhibitor bei fortgeschrittenem oder metastasiertem Nierenzellkarzinom: systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Rozidi et al., Arch Ital Urol Androl 2026 · PMID 43184670",
+   "kurz": "Es wurde untersucht, ob Erstlinien-Kombinationen mit Immun-Checkpoint-Inhibitoren im Vergleich zur VEGF-Tyrosinkinase-Inhibitor-Monotherapie die Ergebnisse bei fortgeschrittenem oder metastasiertem Nierenzellkarzinom verbessern. Eingeschlossen wurden acht randomisierte kontrollierte Studien mit 6.644 Patienten. Die Kombinationstherapie senkte das Sterberisiko gegenüber Sunitinib (Gesamtüberleben: Hazard Ratio 0,71; 95%-Konfidenzintervall 0,64-0,79). Das progressionsfreie Überleben (Hazard Ratio 0,65; 95%-Konfidenzintervall 0,60-0,69) und die objektive Ansprechrate (Odds Ratio 2,70; 95%-Konfidenzintervall 2,40-3,03) waren unter der Kombination ebenfalls besser. In Subgruppen zeigte PD-1 plus VEGF den konsistentesten Gesamtüberlebensvorteil (Hazard Ratio 0,66), während PD-L1 plus VEGF keinen signifikanten Gesamtüberlebensvorteil zeigte (Hazard Ratio 0,93; 95%-Konfidenzintervall 0,76-1,14).",
+   "praxis": "Die Autoren schließen, dass Erstlinien-Kombinationen mit Immun-Checkpoint-Inhibitoren Überleben und Ansprechen gegenüber einer VEGF-Tyrosinkinase-Inhibitor-Monotherapie verbessern. Der Gesamtüberlebensvorteil scheint am konsistentesten bei PD-1 plus VEGF-Regimen zu sein, während PD-L1 plus VEGF-Regime nur einen begrenzten Gesamtüberlebensvorteil zeigen. Regimespezifische Heterogenität, Toxizität und Zugangsfragen bleiben nach Angaben der Autoren wichtig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43184670/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Immunotherapy plus targeted therapy versus vascular endothelial growth factor tyrosine kinase inhibitor monotherapy in advanced or metastatic renal cell carcinoma: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt Immun-Checkpoint-Inhibitor-Kombinationen als Erstlinientherapie beim fortgeschrittenen Nierenzellkarzinom, wobei der Überlebensvorteil vor allem bei PD-1 plus VEGF-Regimen gesehen wird."
+  },
+  {
+   "id": "pm43251631",
+   "typ": "studie",
+   "status": "Meta-Analyse · Colorectal Dis",
+   "datum": "2026-12",
+   "bereich": [
+    "andro",
+    "funktion"
+   ],
+   "titel": "Erektile und Harnfunktion bei Männern nach robotischer versus laparoskopischer totaler mesorektaler Exzision bei Rektumkarzinom: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Averbach et al., Colorectal Dis 2027 · PMID 43251631",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43251631/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Erectile and Urinary Function in Men After Robotic Versus Laparoscopic Total Mesorectal Excision for Rectal Cancer: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43253082",
+   "typ": "studie",
+   "status": "RCT · J Med Internet Res",
+   "datum": "2026-12",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Machbarkeit eines internetbasierten Unterstützungs- und Schulungsprogramms für Patienten, die auf eine Nierentransplantation warten: randomisierte kontrollierte Pilotstudie",
+   "quelle": "Nilsson et al., J Med Internet Res 2026 · PMID 43253082",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass angeleitete internetbasierte Schulung und psychosoziale Unterstützung für Patienten, die auf eine Transplantation warten, machbar und akzeptabel erscheinen. Die Rekrutierung war die wichtigste Herausforderung der Machbarkeit; daher sind optimierte Strategien in künftigen Studien nötig, die klinische Ergebnisse und die Machbarkeit der Umsetzung untersuchen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253082/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Feasibility of an Internet-Based Support and Education Program for Patients Awaiting Kidney Transplantation: Randomized Controlled Pilot Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass internetbasierte, angeleitete Schulungs- und Unterstützungsangebote für Patienten auf der Warteliste machbar und akzeptiert sind, die Wirksamkeit bleibt aber aufgrund der kleinen Pilotstichprobe vorläufig.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43234637",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Nefrologia (Engl Ed)",
+   "datum": "2026-12",
+   "bereich": [
+    "niere",
+    "rekon"
+   ],
+   "titel": "Update zum atypischen hämolytisch-urämischen Syndrom und zur Nierentransplantation: Konsensusdokument der Katalanischen Transplantationsgesellschaft",
+   "quelle": "Revuela et al., Nefrologia (Engl Ed) 2026 · PMID 43234637",
+   "kurz": "Fazit der Autoren: Das Konsensusdokument bietet einen praxisnahen, integrativen Rahmen, um das Management von aHUS bei Nierentransplantation zu standardisieren, die frühe Diagnose zu fördern, personalisierte Komplementhemmung zu ermöglichen und Behandlungsergebnisse bei verantwortungsvollem Ressourceneinsatz zu optimieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43234637/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Update on atypical hemolytic uremic syndrome and kidney transplantation: Consensus document of the Catalan Society of Transplantation.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43244144",
    "typ": "studie",
@@ -697,6 +829,128 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43035127",
+   "typ": "studie",
+   "status": "Meta-Analyse · Crit Rev Oncol Hematol",
+   "datum": "2026-11",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Ergänzung von Immuncheckpoint-Inhibitoren zur blasenerhaltenden Therapie beim muskelinvasiven Blasenkarzinom: Systematische Übersicht und Metaanalyse",
+   "quelle": "Ghalehtaki et al., Crit Rev Oncol Hematol 2027 · PMID 43035127",
+   "kurz": "Es wird untersucht, ob die Zugabe von Immuncheckpoint-Inhibitoren zur nicht-operativen, kurativ ausgerichteten Behandlung des muskelinvasiven Blasenkarzinoms (MIBC) Wirksamkeit und Sicherheit verbessert. Die Autoren werteten zwölf Studien mit insgesamt 335 Patienten aus. Die gepoolte Gesamtüberlebensrate betrug 95 % nach 6 Monaten, 91 % nach 12 Monaten, 80 % nach 24 Monaten und 73 % nach 36 Monaten. Das blasenerhaltende krankheitsfreie Überleben lag bei 85 % nach 6 Monaten und 66 % nach 24 Monaten. Die gepoolte klinische Komplettremissionsrate betrug 81 %, in chemotherapiehaltigen Studien 85 %. Behandlungsassoziierte Nebenwirkungen aller Grade traten bei 94 % der Patienten auf, Grad ≥ 3 bei 36 %; immunassoziierte Nebenwirkungen aller Grade bei 70 %, Grad ≥ 3 bei 17 %. Die Evidenz war durch kleine Fallzahlen, Heterogenität und überwiegend nicht-vergleichende Designs eingeschränkt.",
+   "praxis": "Die Autoren schließen, dass die strahlentherapiebasierte blasenerhaltende Behandlung mit Immuncheckpoint-Inhibitoren vielversprechende Aktivität zeigt, der zusätzliche Nutzen gegenüber der Standardtherapie jedoch noch nicht belegt ist. Dafür seien randomisierte Studien erforderlich, darunter SWOG/NRG S1806 und KEYNOTE-992.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43035127/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Adding immune checkpoint inhibitors to bladder-preservation therapy in muscle-invasive bladder cancer: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit bestätigt, dass die Zugabe von Immuncheckpoint-Inhibitoren zur blasenerhaltenden Therapie derzeit noch nicht als Standard gelten kann, da ein Zusatznutzen bislang nicht belegt ist."
+  },
+  {
+   "id": "pm43009388",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Focus",
+   "datum": "2026-11",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Lebensqualität-Ergebnisse und patientenberichtete Outcome-Messungen nach penuserhaltender Chirurgie bei Peniskarzinom: Systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Chall et al., Eur Urol Focus 2026 · PMID 43009388",
+   "kurz": "Fazit der Autoren: PPS war mit günstigeren gesundheitsbezogenen Lebensqualitätsergebnissen assoziiert, wobei Ausmaß und Sicherheit dieser Zusammenhänge laut Autoren unklar bleiben. Künftige Arbeiten sollten ein validiertes, PPS-spezifisches PROM entwickeln, um die Ergebnisberichterstattung zu standardisieren und die Patientenversorgung zu leiten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43009388/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Quality-of-life Outcomes and Patient-reported Outcome Measures After Penile-preserving Surgery to Treat Penile Cancer: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass penuserhaltende Verfahren mit günstigeren Lebensqualitätsergebnissen einhergehen, wobei die Autoren deren Aussagekraft aufgrund der Studienlage als unsicher einstufen; ein validiertes PPS-spezifisches Messinstrument fehlt bislang.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43102164",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Ital Urol Androl",
+   "datum": "2026-11",
+   "bereich": [
+    "funktion",
+    "bph"
+   ],
+   "titel": "Präoperative Prädiktoren für Harninkontinenz nach holmium-laserenukleation der Prostata: eine systematische Übersicht und Metaanalyse",
+   "quelle": "Pramono et al., Arch Ital Urol Androl 2026 · PMID 43102164",
+   "kurz": "Fazit der Autoren: Das Alter erwies sich als der konsistenteste präoperative Prädiktor für Harninkontinenz nach HoLEP. Ein erhöhter BMI und ein vergrößertes Prostatavolumen könnten ebenfalls auf Patienten hinweisen, die eine sorgfältigere Beratung und eine frühere Nachsorge benötigen; die klinische Bedeutung des Prostatavolumens war jedoch minimal, und die Befunde zum BMI hingen von der Art der BMI-Analyse ab.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43102164/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Preoperative predictors of urinary incontinence after holmium laser enucleation of the prostate: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit legt nahe, dass bei älteren Patienten sowie bei erhöhtem BMI und großem Prostatavolumen vor HoLEP eine sorgfältigere Beratung und frühere Nachsorge erwogen werden kann, wobei die Autoren die Einschränkungen zu BMI und Prostatavolumen betonen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43001834",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Ital Urol Androl",
+   "datum": "2026-11",
+   "bereich": [
+    "andro"
+   ],
+   "titel": "Vergleichende Wirksamkeit der farbstoffgestützten lymphatischen Kartierung bei der Varikozelen-Operation zur Vermeidung einer postoperativen Hydrozele: eine nach Studiendesign stratifizierte systematische Übersichtsarbeit und Netzwerk-Metaanalyse",
+   "quelle": "Setiawan et al., Arch Ital Urol Androl 2026 · PMID 43001834",
+   "kurz": "Fazit der Autoren: Randomisierte Evidenz deutet darauf hin, dass Isosulfanblau den konsistentesten Hinweis auf eine Verringerung der postoperativen Hydrozele nach Varikozelektomie liefert. Auch die Beobachtungsevidenz spricht für Isosulfanblau, wobei mögliche Kohortenüberlappungen, Confounding, seltene Ereignisse und sternförmige Netzwerke die Sicherheit einschränken. Für Rezidive und hydrozelebedingte Interventionen konnte weder ein verlässlicher Nutzen noch ein Schaden für einen Tracer etabliert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43001834/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effectiveness of dye-assisted lymphatic mapping during varicocelectomy for preventing postoperative hydrocele: a design-stratified systematic review and network meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass Isosulfanblau bei der Varikozelen-Operation zur Vorbeugung einer postoperativen Hydrozele einen Vorteil haben könnte, wobei die Autoren die Evidenz wegen der genannten Einschränkungen als unsicher einstufen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43102183",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Ital Urol Androl",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata",
+    "funktion"
+   ],
+   "titel": "Routinemäßige versus nicht routinemäßige postoperative Zystographie vor der Katheterentfernung nach radikaler Prostatektomie: eine systematische Übersicht und Metaanalyse",
+   "quelle": "Salsabila et al., Arch Ital Urol Androl 2026 · PMID 43102183",
+   "kurz": "Fazit der Autoren: Eine nicht routinemäßige Zystographie kann bei sorgfältig ausgewählten Patienten ohne klinische oder operative Hinweise auf eine Anastomoseninsuffizienz eine vertretbare Alternative zur routinemäßigen Bildgebung sein. Die niedrigere berichtete Leckagerate sollte vorsichtig interpretiert werden, da sie eher Unterschiede in der Detektion als einen tatsächlichen klinischen Nutzen widerspiegeln kann.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43102183/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Routine versus non-routine postoperative cystography before catheter removal after radical prostatectomy: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Eine nicht routinemäßige Zystographie vor der Katheterentfernung kann bei ausgewählten Patienten ohne Anhalt für eine Anastomoseninsuffizienz eine Alternative sein, wobei die niedrigere Leckagerate wegen möglicher Unterschiede in der Detektion vorsichtig zu interpretieren ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43064309",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Am J Transplant",
+   "datum": "2026-11",
+   "bereich": [
+    "infekt",
+    "rekon"
+   ],
+   "titel": "Aktualisierungen zum Management präoperativer und perioperativer Infektionen bei Transplantation: Leitlinie der Infectious Diseases Community of Practice der American Society of Transplantation",
+   "quelle": "Danziger-Isakov et al., Am J Transplant 2027 · PMID 43064309",
+   "kurz": "Ein Expertengremium der American Society of Transplantation Infectious Diseases Community of Practice hat die Leitlinie zu Infektionen bei Transplantation aktualisiert, die 2019 zuletzt erschien. Dieser Abschnitt behandelt das Screening von Spender und Empfänger, Spender-assoziierte Infektionen, Infektionen bei Kammerunterstützungssystemen (Ventricular Assist Devices) vor der Transplantation und die perioperative Prophylaxe; zudem werden posttransplantäre Infektionssyndrome wie intraabdominelle Infektionen, Pneumonie, Harnwegsinfektionen und Diarrhö dargestellt. Fallzahl: nicht angegeben. Das Abstract nennt keine einzelnen Studienergebnisse, sondern beschreibt Empfehlungen, die nach dem modifizierten GRADE-Ansatz (Grading of Recommendations Assessment, Development, and Evaluation) formuliert wurden.",
+   "praxis": "Das Abstract enthält keine über die genannten Empfehlungen hinausgehende ausdrückliche Schlussfolgerung der Autoren.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43064309/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Updates on management of pretransplant and peritransplant infections: Guidance from the American Society of Transplantation Infectious Diseases Community of Practice.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43051713",
    "typ": "leitlinie",
    "status": "Leitlinie · Fr J Urol",
@@ -1249,6 +1503,42 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42823258",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Focus",
+   "datum": "2026-10",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "First-in-clinical Evaluation of Dual Contrast-enhanced Ultrasound-guided PCNL: A Multicenter Randomized Trial Versus Fluoroscopy.",
+   "quelle": "Shen et al., Eur Urol Focus 2026 · PMID 42823258",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42823258/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm42919758",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Focus",
+   "datum": "2026-10",
+   "bereich": [
+    "bph"
+   ],
+   "titel": "Bipolare Enukleation der Prostata versus transurethrale Resektion der Prostata: Eine prospektive randomisierte kontrollierte Nicht-Unterlegenheitsstudie",
+   "quelle": "Pallauf et al., Eur Urol Focus 2026 · PMID 42919758",
+   "kurz": "Es wird untersucht, ob die bipolare Enukleation der Prostata (BipolEP) bei Männern mit gutartiger Prostatavergrößerung (Volumen 40-150 ml) über 12 Monate hinsichtlich der Symptomlinderung nicht schlechter ist als die transurethrale Resektion der Prostata (TURP). Die Studie ist eine randomisierte Nicht-Unterlegenheitsstudie an zwei Zentren. Der mediane IPSS-Wert nach 12 Monaten betrug in beiden Gruppen fünf. Die geschätzte Differenz (TURP minus BipolEP) lag bei 0 Punkten (90%-Konfidenzintervall -2 bis 1), was die Nicht-Unterlegenheit bestätigt. BipolEP entfernte mehr Gewebe (38,4 g gegenüber 25,0 g) bei längerer Operationszeit (86 min gegenüber 67 min), und Komplikationen Clavien-Dindo 1-2 traten innerhalb von 30 Tagen häufiger nach BipolEP auf (54 % gegenüber 28 %), Clavien-Dindo ≥3 dagegen nur nach TURP (10 %).",
+   "praxis": "Die Autoren schlussfolgern, dass BipolEP für die Symptomlinderung nach 12 Monaten nicht schlechter ist als TURP, bei größerer Gewebeentfernung trotz längerer Operationszeit und vergleichbarer Sicherheit. Die Befunde unterstützen BipolEP als Alternative zur TURP bei mittelgroßen Prostatae, wobei längere Nachbeobachtung erforderlich ist. Als wichtigste Einschränkung nennen die Autoren die Dauer der Nachbeobachtung.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42919758/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Bipolar Enucleation of the Prostate Versus Transurethral Resection of the Prostate: A Prospective Randomized Controlled Noninferiority Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "BipolEP kann laut dieser Arbeit als Alternative zur TURP bei mittelgroßen Prostatae in Betracht gezogen werden, wobei die Autoren auf die noch erforderliche längere Nachbeobachtung hinweisen."
   },
   {
    "id": "pm42962350",
@@ -1848,6 +2138,43 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42728112",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Focus",
+   "datum": "2026-09",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Zusammenhang zwischen Verlaufsmustern des kastrationsresistenten Prostatakarzinoms und Überlebensergebnissen beim metastasierten kastrationssensitiven Prostatakarzinom: Eine Post-hoc-Analyse der TITAN-Studie",
+   "quelle": "Hori et al., Eur Urol Focus 2026 · PMID 42728112",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42728112/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association Between Castration-resistant Prostate Cancer Progression Patterns and Survival Outcomes in Metastatic Castration-sensitive Prostate Cancer: A Post Hoc Analysis of the TITAN Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42711230",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Focus",
+   "datum": "2026-09",
+   "bereich": [
+    "blase",
+    "infekt"
+   ],
+   "titel": "Screening auf asymptomatische Bakteriurie vor Zystoskopie: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Rice et al., Eur Urol Focus 2026 · PMID 42711230",
+   "kurz": "Es wurde untersucht, ob ein Screening auf asymptomatische Bakteriurie mit Behandlung positiver Befunde vor einer Zystoskopie infektiöse Komplikationen im Vergleich zu keinem Screening reduziert. Die Autoren führten eine präregistrierte systematische Übersichtsarbeit und Metaanalyse durch, in die sechs Studien mit insgesamt 6323 Patienten eingingen. Eine präprozedurale Urinkultur senkte die UTI-Rate nach Zystoskopie nicht signifikant (gepoolte OR = 0,40; 95%-KI 0,11 bis 1,42; p = 0,12). Zwischen den Studien bestand eine erhebliche Heterogenität (I² = 75%). Die Evidenzsicherheit (GRADE) war für UTI und Urosepsis niedrig und für Hospitalisierung sehr niedrig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42711230/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Screening for Asymptomatic Bacteriuria Before Cystoscopy: A Systematic Review and Meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42881094",
    "typ": "studie",
    "status": "Meta-Analyse · Urol Oncol",
@@ -2276,6 +2603,45 @@
    "pruefung": 2
   },
   {
+   "id": "pm42542426",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Focus",
+   "datum": "2026-08",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "En-bloc-Resektion eines Blasentumors im Vergleich zur konventionellen transurethralen Resektion eines Blasentumors: Langzeit-Onkologieergebnisse aus einer prospektiven Einzentrumsstudie",
+   "quelle": "Di Bello et al., Eur Urol Focus 2026 · PMID 42542426",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass sich die Rezidivraten zwischen ERBT und cTURBT auch langfristig nicht unterscheiden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42542426/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "En-bloc Resection of Bladder Tumor Versus Conventional Transurethral Resection of Bladder Tumor: Long-term Oncological Outcomes from a Single-center Prospective Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42608232",
+   "typ": "studie",
+   "status": "RCT · Eur Urol Focus",
+   "datum": "2026-08",
+   "bereich": [
+    "bph"
+   ],
+   "titel": "Wasserdampf-Thermotherapie mit Rezūm versus Kombinationspharmakotherapie bei männlichen Miktionsbeschwerden infolge einer benignen Prostataobstruktion: 1-Jahres-Ergebnisse einer prospektiven, multizentrischen, pragmatischen randomisierten kontrollierten Studie (VAPEUR-RCT)",
+   "quelle": "Vincendeau et al., Eur Urol Focus 2026 · PMID 42608232",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass WVTT nach einem Jahr eine bessere Symptomlinderung und eine stärkere Verbesserung der Lebensqualität bietet als CP. Sie sehen die Befunde als Unterstützung für WVTT als wirksame Alternative zu CP.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42608232/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Water Vapor Thermal Therapy with Rezūm Versus Combination Pharmacotherapy for Male Lower Urinary Tract Symptoms due to Benign Prostatic Obstruction: 1-Yr Results From a Prospective, Multicenter, Pragmatic Randomized Controlled Trial (VAPEUR-RCT).",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt WVTT als eine wirksame Alternative zur Kombinationspharmakotherapie bei symptomatischer benigner Prostataobstruktion, wobei die Autoren den Nachweis auf ein Jahr beschränken.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43021107",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Med Imaging",
@@ -2430,6 +2796,64 @@
    "originaltitel": "Pharmacokinetic and bioequivalence evaluation of two abiraterone acetate tablets under fasting conditions in healthy Chinese volunteers.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42392953",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Focus",
+   "datum": "2026-07",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Sollte männlicher Haarausfall bei der Risikobewertung für Prostatakrebs berücksichtigt werden? Eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Larose et al., Eur Urol Focus 2026 · PMID 42392953",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42392953/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Should Male Pattern Baldness Be Considered in Prostate Cancer Risk Assessment? A Systematic Review and Meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42457481",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Focus",
+   "datum": "2026-07",
+   "bereich": [
+    "blase"
+   ],
+   "titel": "Neuartige BCG-Kombinationen oder modifizierte BCG-Schemata bei BCG-naiven Hochrisiko-Nicht-muskelinvasiven Blasenkarzinomen: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Pattou et al., Eur Urol Focus 2026 · PMID 42457481",
+   "kurz": "Fazit der Autoren: Der moderate, heterogenitätsanfällige Rezidivvorteil durch die Zugabe von systemischem ICI zu BCG (I + M) rechtfertigt laut den Autoren, angesichts deutlich erhöhter Toxizität und fehlendem nachgewiesenem Überlebensgewinn, keine routinemäßige systemische Intensivierung bei unselektierten BCG-naiven HR-NMIBC-Patienten. Der Einsatz sollte stattdessen auf Hochrisiko-Untergruppen individualisiert werden, bis biomarkergesteuerte Selektion und reife Überlebensdaten vorliegen. Die Autoren nennen als Einschränkung die Heterogenität der Behandlungsschemata, Diagnosedefinitionen und unvollständig berichteter prognostischer Faktoren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42457481/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Novel BCG Combination or Modified BCG Regimens in BCG-Naïve High-risk Non-muscle-invasive Bladder Cancer: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass eine routinemäßige Zugabe von systemischem ICI zu BCG bei unselektierten BCG-naiven HR-NMIBC-Patienten derzeit nicht begründet ist und ein Einsatz eher für ausgewählte Hochrisiko-Untergruppen erwogen werden sollte.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42538171",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Focus",
+   "datum": "2026-07",
+   "bereich": [
+    "stein"
+   ],
+   "titel": "Ureterorenoskopie bei Patienten unter systemischer Antikoagulation: Systematische Übersichtsarbeit und Metaanalyse zu Sicherheit, Wirksamkeit und perioperativem Management",
+   "quelle": "Hogan et al., Eur Urol Focus 2026 · PMID 42538171",
+   "kurz": "Fazit der Autoren: Die Autoren berichten, dass Blutungskomplikationen uneinheitlich dokumentiert wurden und mehrere Beobachtungskohorten bei antikoagulierten Patienten höhere absolute Blutungsraten als bei Kontrollen zeigten, wobei die Definitionen heterogen und die absoluten Ereignisraten gering waren. Thromboembolische Ereignisse waren selten. Eine Fortführung der Antikoagulation kann bei sorgfältig ausgewählten Patienten mit hohem thrombotischem Risiko gerechtfertigt sein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42538171/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Ureteroscopy in Patients Receiving Systemic Anticoagulants: A Systematic Review and Meta-analysis of Safety, Efficacy, and Perioperative Management.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann bei sorgfältig ausgewählten Hochrisikopatienten mit thrombotischem Risiko eine Fortführung der Antikoagulation während der URS erwogen werden, wobei die Autoren auf die heterogene Datenlage und das hohe Verzerrungsrisiko der Studien hinweisen.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42520414",
@@ -2587,6 +3011,26 @@
    "originaltitel": "Prognostic role of the Glasgow prognostic score and modified Glasgow prognostic score in patients with renal cell carcinoma undergoing immunotherapy: a meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42288434",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur Urol Focus",
+   "datum": "2026-06",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Erstlinientherapie beim metastasierten Nierenzellkarzinom: Eine aktualisierte Netzwerk-Metaanalyse mit finalen Nachbeobachtungsdaten",
+   "quelle": "Yanagisawa et al., Eur Urol Focus 2026 · PMID 42288434",
+   "kurz": "Verglichen werden ICI-basierte Kombinationstherapien in der Erstlinie beim metastasierten Nierenzellkarzinom anhand finaler Nachbeobachtungsdaten aus randomisierten kontrollierten Studien (RCTs). Eingeschlossen wurden 5 RCTs mit 4206 Patienten. In der Gesamtpopulation hatte Nivolumab/Ipilimumab die höchste Wahrscheinlichkeit für ein verbessertes Gesamtüberleben (87 %). Pembrolizumab/Lenvatinib rangierte bei progressionsfreiem Überleben (99 %), Ansprechrate (96 %) und kompletter Remission (87 %) am höchsten. Bei Patienten mit Knochenmetastasen rangierte Nivolumab/Cabozantinib bei Gesamtüberleben, progressionsfreiem Überleben und Ansprechrate am höchsten.",
+   "praxis": "Nivolumab/Ipilimumab bleibt eine überzeugende Option bei intermediärem/ungünstigem Risiko. Unter den ICI-TKI-Kombinationen boten Nivolumab/Cabozantinib und Pembrolizumab/Lenvatinib vergleichbare Gesamtüberlebensvorteile, Pembrolizumab/Lenvatinib erschien günstiger bei der Verzögerung der Progression. Die Autoren weisen auf Einschränkungen hin: Die Validität hängt von der Qualität der eingeschlossenen Studien ab, möglicher Bias ist nicht auszuschließen, und die Interpretation der Rangwahrscheinlichkeiten (SUCRA) ist schwierig und mit Vorsicht zu bewerten. Unterschiedliche Rangfolgen je nach IMDC-Risikoklassifikation und Metastasenlokalisation könnten die klinische Entscheidungsfindung verbessern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42288434/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "First-line Therapy for Metastatic Renal Cell Carcinoma: An Updated Network Meta-analysis using Final Follow-up Data.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, die Auswahl der Kombinationstherapie nach IMDC-Risiko und Metastasenlokalisation zu differenzieren, wobei die Autoren die Grenzen der Studienqualität und der Rangwahrscheinlichkeiten betonen."
   },
   {
    "id": "pm42262580",
