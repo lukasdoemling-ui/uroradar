@@ -1,55 +1,106 @@
 {
  "version": 1,
- "generated": "2026-12-30T10:55:00.809Z",
+ "generated": "2026-12-31T11:04:04.793Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-30T10:51:31.055Z",
+  "lauf": "2026-12-31T11:03:01.585Z",
   "ki": "Claude",
-  "versucht": 21,
-  "kurzOk": 17,
+  "versucht": 8,
+  "kurzOk": 6,
   "irrelevant": 0,
-  "nachgeholt": 0,
+  "nachgeholt": 1,
   "gruende": {
-   "zu lang": 18,
-   "Gegenprüfung: nicht belegt": 87,
-   "Einordnung verworfen": 4,
-   "nichts eindeutig belegt – nur Titel": 3,
-   "Gegenprüfung nicht möglich": 2,
-   "Zahl nicht in der Quelle": 1
+   "Gegenprüfung: nicht belegt": 51,
+   "Zahl nicht in der Quelle": 11,
+   "Einordnung verworfen": 1,
+   "zu lang": 4,
+   "nichts eindeutig belegt – nur Titel": 2
   },
   "beispiele": [
    {
-    "pmid": "42728112",
+    "pmid": "43063962",
     "nichtBelegt": [
-     "Untersucht wird die prognostische Bedeutung der Verlaufsmuster des kastrationsresistenten Prostatakarzinoms (CRPC) unter früher Therapie mit Androgenrezeptor-Signalweg-Inhibitoren beim metastasierten kastrationssensitiven Prostatakarzinom sowie Prädiktoren bei Studienbeginn, basierend auf Daten der TITAN-Studie (NCT02489318).",
-     "Unter Apalutamid war die kumulative 24-Monats-Inzidenz des PSA-CRPC signifikant niedriger als unter Placebo (19 % vs.",
-     "52 %; p < 0,001)."
+     "Grad-2-oder-schwerere gastrointestinale Ereignisse innerhalb von 12 Wochen traten bei 21,3 % (118 von 555) der P-SBRT-Patienten und bei 28,0 % (143 von 511) der PPN-SBRT-Patienten auf (p=0,011). (Zahl nicht in der Quelle: 21.3)",
+     "Genitourinäre Ereignisse unterschieden sich nicht signifikant (40,2 % vs. (Zahl nicht in der Quelle: 40.2)",
+     "35,8 %; p=0,14). (Zahl nicht in der Quelle: 35.8, 0.14)"
     ]
    },
    {
-    "pmid": "42392953",
+    "pmid": "43112885",
     "nichtBelegt": [
-     "Besonders ausgeprägt war der Zusammenhang beim Vertex-Haarausfallmuster (pRR = 1,19; 95%-KI: 1,06-1,33; p = 0,004), bei aggressiveren PCa-Formen (pRR = 1,15; 95%-KI: 1,01-1,30; p = 0,034) und bei frühem Haarausfall (≤30 Jahre) (pRR = 1,26; 95%-KI: 1,00-1,60; p = 0,052).",
-     "Die Autoren schließen, dass die Metaanalyse einen signifikanten Zusammenhang zwischen jedem Haarausfallmuster und PCa insgesamt sowie zwischen frühem Haarausfall und PCa identifiziert."
-    ]
-   },
-   {
-    "pmid": "43251631",
-    "nichtBelegt": [
-     "Untersucht wird, ob sich die erektile und urinäre Funktion bei Männern nach robotischer und laparoskopischer totaler mesorektaler Exzision (TME) unterscheidet, da Verletzungen autonomer Nerven während der TME zu erektiler und urinärer Dysfunktion führen können.",
-     "Der IIEF-5-Score war nach robotischer Operation nach 3 Monaten (MD 1,91; 95%-KI 0,68 bis 3,14), 6 Monaten (MD 1,58; 95%-KI 0,34 bis 2,82) und 12 Monaten (MD 1,00; 95%-KI 0,41 bis 1,60) höher.",
-     "Der IPSS lag nach 3, 6 und 12 Monaten etwa 1 Punkt niedriger, jeweils innerhalb der minimal klinisch relevanten Differenz."
+     "Das progressionsfreie Überleben (BIRC-bewertet) war unter Fruquintinib plus Sintilimab signifikant länger als unter Axitinib oder Everolimus: medianes PFS 22,2 Monate (95%-KI 16,6 bis nicht schätzbar) versus 6,9 Monate (95%-KI 5,6 bis 8,3), Hazard Ratio 0,37 (95%-KI 0,26 bis 0,54; p<0,0001). (Zahl nicht in der Quelle: 22.2, 16.6, 6.9)",
+     "Es handelt sich um eine offene, randomisierte Phase-3-Studie mit 234 eingeschlossenen Patienten, die im Verhältnis 1:1 entweder Fruquintinib plus Sintilimab oder Axitinib bzw.",
+     "Schwere unerwünschte Ereignisse (Grad 3 oder höher) traten am häufigsten als Hypertonie, Hypertriglyzeridämie und Proteinurie auf; schwerwiegende unerwünschte Ereignisse kamen in der Fruquintinib-plus-Sintilimab-Gruppe bei 58 von 119 Patienten (49%) und in der Vergleichsgruppe bei 34 von 114 Patienten (30%) vor."
     ]
    }
   ],
-  "zweiterVersuch": 19,
-  "nurFazit": 11,
-  "aenderungOk": 12
+  "zweiterVersuch": 8,
+  "nurFazit": 3,
+  "aenderungOk": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43256669",
+   "typ": "studie",
+   "status": "Meta-Analyse · Folia Biol (Praha)",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "ELAC2-Polymorphismen und Prostatakarzinom-Risiko: eine umfassende Meta-Analyse",
+   "quelle": "He et al., Folia Biol (Praha) 2026 · PMID 43256669",
+   "kurz": "Es wurde untersucht, ob Polymorphismen im ELAC2-Gen mit dem Risiko für ein Prostatakarzinom zusammenhängen, da bisherige Studien uneinheitliche Ergebnisse lieferten. Die Meta-Analyse schloss 21 Fall-Kontroll-Studien mit 11.479 Prostatakarzinom-Patienten und 15.050 altersgleichen gesunden Kontrollen ein. Die Varianten c.1560A>G (p.Thr520=) und c.1890A>G (p.Arg630=) waren mit einem erhöhten Prostatakarzinom-Risiko assoziiert. Die Variante c.1621G>A (p.Ala541Thr) war nach ethnischer Stratifizierung nur in asiatischen Populationen als Risikovariante aufgefallen. Der Polymorphismus c.650C>T (p.Ser217Leu) war in ethnisch stratifizierten und krankenhausbasierten Kontrollgruppen mit einem signifikant höheren Risiko verbunden.",
+   "praxis": "Die vier untersuchten ELAC2-Polymorphismen sind potenzielle Beiträge zur Anfälligkeit für ein Prostatakarzinom und könnten als Kandidaten-Biomarker für die Früherkennung dienen. Weitere groß angelegte Validierungsstudien über verschiedene Populationen hinweg sind jedoch erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256669/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "ELAC2 Polymorphisms and Prostate Cancer Risk from a Comprehensive Meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43139050",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-12",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Talazoparib plus Enzalutamid versus Placebo plus Enzalutamid bei Patienten mit metastasiertem kastrationssensitivem Prostatakarzinom und Veränderungen in Genen der homologen Rekombinationsreparatur: Patientenberichtete Endpunkte aus der randomisierten, doppelblinden, placebokontrollierten Phase-3-Studie TALAPRO-3",
+   "quelle": "Azad et al., Lancet Oncol 2027 · PMID 43139050",
+   "kurz": "Untersucht wurden patientenberichtete Endpunkte (Lebensqualität, Funktion, Symptome, Schmerzen) von Talazoparib plus Enzalutamid im Vergleich zu Placebo plus Enzalutamid bei Männern mit metastasiertem kastrationssensitivem Prostatakarzinom und Veränderungen in Genen der homologen Rekombinationsreparatur. Es handelt sich um eine randomisierte, doppelblinde, placebokontrollierte Phase-3-Studie. Zwischen den Gruppen gab es keine klinisch bedeutsamen Unterschiede in den Veränderungen von Lebensqualität, Funktion und Symptomen gegenüber Studienbeginn, mit Ausnahme von Appetitverlust, der unter Talazoparib höher war. Die Zeit bis zur definitiven Verschlechterung der globalen Gesundheit/Lebensqualität, der urinären Symptome und der stärksten Schmerzen war zwischen den Gruppen ähnlich.",
+   "praxis": "Talazoparib plus Enzalutamid führte außer bei Appetitverlust zu keinen klinisch bedeutsamen Unterschieden in der gesundheitsbezogenen Lebensqualität. Diese Ergebnisse könnten die Nutzen-Risiko-Bewertung von Talazoparib plus Enzalutamid bei Patienten mit metastasiertem kastrationssensitivem Prostatakarzinom und Veränderungen in Genen der homologen Rekombinationsreparatur unterstützen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139050/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in patients with metastatic castration-sensitive prostate cancer and homologous recombination repair gene alterations: patient-reported outcomes from the randomised, double-blind, placebo-controlled, phase 3 TALAPRO-3 trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43257622",
+   "typ": "studie",
+   "status": "RCT · JAMA Netw Open",
+   "datum": "2026-12",
+   "bereich": [
+    "stein",
+    "funktion"
+   ],
+   "titel": "Patientenerleben und Ergebnisse mit silikonbeschichteten versus nicht-silikonbeschichteten Harnleiterschienen nach Ureteroskopie: Eine randomisierte klinische Studie",
+   "quelle": "DiBianco et al., JAMA Netw Open 2026 · PMID 43257622",
+   "kurz": "Fazit der Autoren: Silikonschienen reduzierten die PROMIS-Schmerzintensitäts- und Schmerzinterferenz-T-Werte nach 1 Woche im Vergleich zu nicht-silikonbeschichteten Schienen nicht signifikant. Die sekundären Unterschiede zugunsten von Silikon bei frühen täglichen Schmerzen, Behandlungszufriedenheit und Arbeitsfähigkeit waren explorativ und bedürfen weiterer Untersuchung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257622/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Patient Experience and Outcomes With Silicone vs Nonsilicone Ureteral Stents After Ureteroscopy: A Randomized Clinical Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt nicht, dass silikonbeschichtete Schienen die Schmerzen nach einer Ureteroskopie insgesamt stärker senken als nicht-silikonbeschichtete Schienen; die Sekundärergebnisse sind explorativ.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43251809",
    "typ": "studie",
@@ -829,6 +880,81 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43085380",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Populationsmerkmale und Ergebnisse der Induktionsbehandlung bei Patienten mit metastasiertem klarzelligem Nierenzellkarzinom, behandelt mit Ipilimumab plus Nivolumab (A031704/PDIGREE): eine adaptive, randomisierte, offene Phase-3-Studie",
+   "quelle": "Zhang et al., Lancet Oncol 2027 · PMID 43085380",
+   "kurz": "Untersucht wurde eine auf Ipilimumab-Nivolumab basierende, am Ansprechen ausgerichtete Behandlungsstrategie bei metastasiertem klarzelligem Nierenzellkarzinom mit mittlerem oder ungünstigem IMDC-Risiko. In Schritt 1 erhielten 1111 eingeschlossene Patienten bis zu vier Zyklen Ipilimumab-Nivolumab; in Schritt 2 wurden 596 Patienten mit partiellem Ansprechen oder stabiler Erkrankung randomisiert Nivolumab allein oder Nivolumab plus Cabozantinib zugeteilt. Von 1093 Patienten, die mindestens eine Dosis Ipilimumab-Nivolumab erhielten, brachen 365 die Behandlung in Schritt 1 ab. In Schritt 1 traten 44 Todesfälle auf, von denen 15 möglicherweise mit der Behandlung zusammenhingen. Es wurden keine neuen Sicherheitssignale gegenüber früheren Studien festgestellt.",
+   "praxis": "Die Autoren schließen, dass die Ergebnisse die Anwendung von Ipilimumab-Nivolumab als Erstlinientherapie vor einer am Ansprechen ausgerichteten Behandlungsstrategie unterstützen. Dies gilt trotz des realen Versorgungssettings und einer vergleichsweise ungünstigen Risikopopulation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43085380/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43063962",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Prostata- und Beckenlymphknoten-Stereotaktische Körperbestrahlung (SBRT) versus reine Prostata-SBRT bei Hochrisiko-Prostatakarzinom mit lokalisierter Erkrankung (PACE-NODES): frühe Ergebnisse zu unerwünschten Ereignissen aus einer internationalen, offenen, randomisierten kontrollierten Phase-3-Studie",
+   "quelle": "Pathmanathan et al., Lancet Oncol 2027 · PMID 43063962",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43063962/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prostate and pelvic nodal stereotactic body radiotherapy (SBRT) versus prostate-only SBRT for high-risk, localised prostate cancer (PACE-NODES): early adverse event results from an international, open-label, phase 3, randomised controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43109172",
+   "typ": "studie",
+   "status": "Meta-Analyse · Biomark Med",
+   "datum": "2026-11",
+   "bereich": [
+    "blase",
+    "niere"
+   ],
+   "titel": "Dysregulierte Expression von Tropomyosinen als diagnostischer Marker bei Krebserkrankungen",
+   "quelle": "Ma et al., Biomark Med 2026 · PMID 43109172",
+   "kurz": "Fazit der Autoren: Die diagnostische Leistung von TPM unterscheidet sich je nach Krebsart und TPM-Protein. TPM sollte daher nicht als einzelner pan-Krebs-Diagnosemarker interpretiert werden. Wegen des hohen Risikos eines Selektionsbias durch Fall-Kontroll-Designs sollten die gepoolten Schätzungen nicht als Leistung in einer klinisch relevanten diagnostischen Population gelten. Diese Werte müssen in größeren prospektiven Studien weiter validiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109172/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dysregulated expression of tropomyosins serves as a diagnostic marker in cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43112885",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "niere"
+   ],
+   "titel": "Fruquintinib plus Sintilimab versus Axitinib oder Everolimus bei Patienten mit fortgeschrittenem Nierenzellkarzinom (FRUSICA-2): eine offene, randomisierte kontrollierte Phase-3-Studie",
+   "quelle": "Qu et al., Lancet Oncol 2027 · PMID 43112885",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112885/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Fruquintinib plus sintilimab versus axitinib or everolimus in patients with advanced renal cell carcinoma (FRUSICA-2): an open-label, phase 3, randomised controlled trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43035127",
    "typ": "studie",
    "status": "Meta-Analyse · Crit Rev Oncol Hematol",
@@ -1510,15 +1636,20 @@
    "status": "RCT · Eur Urol Focus",
    "datum": "2026-10",
    "bereich": [
-    "stein"
+    "stein",
+    "niere"
    ],
-   "titel": "First-in-clinical Evaluation of Dual Contrast-enhanced Ultrasound-guided PCNL: A Multicenter Randomized Trial Versus Fluoroscopy.",
+   "titel": "Erstmalige klinische Evaluation der dualen kontrastmittelverstärkten ultraschallgesteuerten PCNL: Eine multizentrische randomisierte Studie im Vergleich zur Fluoroskopie",
    "quelle": "Shen et al., Eur Urol Focus 2026 · PMID 42823258",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: D-CEUS ermöglicht laut den Autoren eine genaue und sichere Punktion, eine effiziente Zugangsbahn-Anlage und eine Echtzeit-Bestätigung des Kelchzugangs ohne Strahlenbelastung. Die Autoren sehen die Befunde als Grundlage für weitere Evaluationen von D-CEUS als strahlenfreie Alternative zur Fluoroskopie beim Nierenzugang während PCNL. Sie nennen als Einschränkung, dass das offene (nicht verblindete) Design die Robustheit der Ergebnisse beeinträchtigen kann.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42823258/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "First-in-clinical Evaluation of Dual Contrast-enhanced Ultrasound-guided PCNL: A Multicenter Randomized Trial Versus Fluoroscopy.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt die weitere Prüfung von D-CEUS als strahlenfreie Alternative zur Fluoroskopie beim Nierenzugang während PCNL, ist aber aufgrund des offenen Designs noch nicht abschließend belegt.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42919758",
