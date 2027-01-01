@@ -1,47 +1,58 @@
 {
  "version": 1,
- "generated": "2026-12-31T11:04:04.793Z",
+ "generated": "2027-01-01T11:12:21.470Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2026-12-31T11:03:01.585Z",
+  "lauf": "2027-01-01T11:11:47.071Z",
   "ki": "Claude",
-  "versucht": 8,
-  "kurzOk": 6,
+  "versucht": 4,
+  "kurzOk": 3,
   "irrelevant": 0,
-  "nachgeholt": 1,
+  "nachgeholt": 0,
   "gruende": {
-   "Gegenprüfung: nicht belegt": 51,
-   "Zahl nicht in der Quelle": 11,
-   "Einordnung verworfen": 1,
-   "zu lang": 4,
-   "nichts eindeutig belegt – nur Titel": 2
+   "Zahl nicht in der Quelle": 2,
+   "zu lang": 3,
+   "Gegenprüfung: nicht belegt": 18,
+   "nichts eindeutig belegt – nur Titel": 1
   },
   "beispiele": [
    {
-    "pmid": "43063962",
+    "pmid": "42578342",
     "nichtBelegt": [
-     "Grad-2-oder-schwerere gastrointestinale Ereignisse innerhalb von 12 Wochen traten bei 21,3 % (118 von 555) der P-SBRT-Patienten und bei 28,0 % (143 von 511) der PPN-SBRT-Patienten auf (p=0,011). (Zahl nicht in der Quelle: 21.3)",
-     "Genitourinäre Ereignisse unterschieden sich nicht signifikant (40,2 % vs. (Zahl nicht in der Quelle: 40.2)",
-     "35,8 %; p=0,14). (Zahl nicht in der Quelle: 35.8, 0.14)"
-    ]
-   },
-   {
-    "pmid": "43112885",
-    "nichtBelegt": [
-     "Das progressionsfreie Überleben (BIRC-bewertet) war unter Fruquintinib plus Sintilimab signifikant länger als unter Axitinib oder Everolimus: medianes PFS 22,2 Monate (95%-KI 16,6 bis nicht schätzbar) versus 6,9 Monate (95%-KI 5,6 bis 8,3), Hazard Ratio 0,37 (95%-KI 0,26 bis 0,54; p<0,0001). (Zahl nicht in der Quelle: 22.2, 16.6, 6.9)",
-     "Es handelt sich um eine offene, randomisierte Phase-3-Studie mit 234 eingeschlossenen Patienten, die im Verhältnis 1:1 entweder Fruquintinib plus Sintilimab oder Axitinib bzw.",
-     "Schwere unerwünschte Ereignisse (Grad 3 oder höher) traten am häufigsten als Hypertonie, Hypertriglyzeridämie und Proteinurie auf; schwerwiegende unerwünschte Ereignisse kamen in der Fruquintinib-plus-Sintilimab-Gruppe bei 58 von 119 Patienten (49%) und in der Vergleichsgruppe bei 34 von 114 Patienten (30%) vor."
+     "Es handelt sich um eine randomisierte, offene Studie mit 52 Frauen, die in zwei Gruppen zu je 26 Patientinnen eingeteilt wurden. (Zahl nicht in der Quelle: 52)",
+     "Verglichen werden Wirksamkeit, Sicherheit und von Patientinnen berichtete Ergebnisse der laparoskopischen Burch-Kolposuspension mit dem transobturatorischen Band (TOT) bei Belastungsinkontinenz.",
+     "Es handelt sich um eine randomisierte, offene Studie mit 52 Frauen, die in zwei Gruppen zu je 26 Patientinnen eingeteilt wurden."
     ]
    }
   ],
-  "zweiterVersuch": 8,
+  "zweiterVersuch": 4,
   "nurFazit": 3,
   "aenderungOk": 2
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
+  {
+   "id": "pm43181383",
+   "typ": "studie",
+   "status": "Meta-Analyse · Pediatrics",
+   "datum": "2026-12",
+   "bereich": [
+    "kinder",
+    "infekt"
+   ],
+   "titel": "Infektionen nach kürzlicher Impfung bei 42 bis 90 Tage alten Säuglingen: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Sabhaney et al., Pediatrics 2027 · PMID 43181383",
+   "kurz": "Fazit der Autoren: Invasive bakterielle Infektionen sind bei kürzlich geimpften, fiebernden Säuglingen selten. Die Harnwegsinfekt-Prävalenz ist innerhalb von 24 Stunden nach Impfung niedrig, bei Fieber 24 bis 72 Stunden nach Impfung jedoch erhöht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181383/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Infections After Recent Immunization in 42 to 90-Day-Old Infants: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43256669",
    "typ": "studie",
@@ -878,6 +889,26 @@
    "originaltitel": "Sacral-Abdominal Electroacupuncture for Female Stress Urinary Incontinence.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43098155",
+   "typ": "studie",
+   "status": "Meta-Analyse · Lancet",
+   "datum": "2026-11",
+   "bereich": [
+    "prostata"
+   ],
+   "titel": "Ermittlung, welche Patienten mit metastasiertem hormonsensitivem Prostatakarzinom am meisten von Androgenrezeptor-Signalweg-Inhibitoren profitieren (STOPCAP): systematische Übersichtsarbeit und Metaanalyse individueller Teilnehmerdaten",
+   "quelle": "Fisher et al., Lancet 2027 · PMID 43098155",
+   "kurz": "Fazit der Autoren: Die Zugabe eines ARPI zur Standardtherapie verbessert das Gesamtüberleben bei den meisten Patienten mit mHSPC deutlich. Abirateron verbessert das krebsspezifische Überleben in allen Altersgruppen, die Nicht-Krebs-Sterblichkeit ist jedoch bei älteren Patienten erhöht. Weitere individuelle Teilnehmerdaten sind nötig, um die Effekte der Androgenrezeptor-Inhibitoren nach Alter vollständig zu beurteilen. Die vorliegenden Daten unterstreichen, dass Alter und Begleiterkrankungen bei der Auswahl der ARPI-Therapie berücksichtigt werden sollten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098155/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.",
+   "pruefung": 2,
+   "aenderung": "Bei der Auswahl einer ARPI-Therapie sollten laut dieser Arbeit Alter und Begleiterkrankungen berücksichtigt werden, insbesondere bei Abirateron bei Patienten ab 75 Jahren.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43085380",
@@ -2734,6 +2765,24 @@
    "pruefung": 2
   },
   {
+   "id": "pm42578342",
+   "typ": "studie",
+   "status": "RCT · Neurourol Urodyn",
+   "datum": "2026-08",
+   "bereich": [
+    "funktion"
+   ],
+   "titel": "Laparoskopische Burch-Kolposuspension versus transobturatorisches Band bei der Behandlung der Belastungsinkontinenz bei ägyptischen Frauen: Eine randomisierte kontrollierte Studie über 12 Monate",
+   "quelle": "Abughanima et al., Neurourol Urodyn 2027 · PMID 42578342",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42578342/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Laparoscopic Burch Colposuspension Versus Transobturator Tape for the Treatment of Stress Urinary Incontinence in Egyptian Women: A 12-Month Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42542426",
    "typ": "studie",
    "status": "RCT · Eur Urol Focus",
@@ -2927,6 +2976,26 @@
    "originaltitel": "Pharmacokinetic and bioequivalence evaluation of two abiraterone acetate tablets under fasting conditions in healthy Chinese volunteers.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42485548",
+   "typ": "studie",
+   "status": "Meta-Analyse · Neurourol Urodyn",
+   "datum": "2026-07",
+   "bereich": [
+    "funktion"
+   ],
+   "titel": "Globale Prävalenz von Harninkontinenz bei Menschen mit Demenz: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Moradi Sarcheshmeh et al., Neurourol Urodyn 2027 · PMID 42485548",
+   "kurz": "Fazit der Autoren: Etwa 40 % der Demenzpatienten haben eine Harninkontinenz, wobei die Werte je nach Umgebung und Erfassungsmethode stark variieren. Die Autoren halten standardisierte Erfassungsprotokolle für nötig, um gezielte Interventionen zu ermöglichen und die Krankheitslast zu senken.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42485548/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Global Prevalence of Urinary Incontinence in Individuals With Dementia: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass Harninkontinenz bei Demenzpatienten sehr häufig ist und die Erfassungsmethode die ermittelte Prävalenz deutlich beeinflusst, was die Forderung nach standardisierter Erhebung stützt.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42392953",
