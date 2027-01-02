@@ -1,35 +1,18 @@
 {
  "version": 1,
- "generated": "2027-01-01T11:12:21.470Z",
+ "generated": "2027-01-02T10:29:14.740Z",
  "lastAwmfCheck": null,
  "awmfStand": null,
  "awmfBackfill5": false,
  "diagnose": {
-  "lauf": "2027-01-01T11:11:47.071Z",
+  "lauf": "2027-01-02T10:29:14.733Z",
   "ki": "Claude",
-  "versucht": 4,
-  "kurzOk": 3,
+  "versucht": 0,
+  "kurzOk": 0,
   "irrelevant": 0,
   "nachgeholt": 0,
-  "gruende": {
-   "Zahl nicht in der Quelle": 2,
-   "zu lang": 3,
-   "Gegenprüfung: nicht belegt": 18,
-   "nichts eindeutig belegt – nur Titel": 1
-  },
-  "beispiele": [
-   {
-    "pmid": "42578342",
-    "nichtBelegt": [
-     "Es handelt sich um eine randomisierte, offene Studie mit 52 Frauen, die in zwei Gruppen zu je 26 Patientinnen eingeteilt wurden. (Zahl nicht in der Quelle: 52)",
-     "Verglichen werden Wirksamkeit, Sicherheit und von Patientinnen berichtete Ergebnisse der laparoskopischen Burch-Kolposuspension mit dem transobturatorischen Band (TOT) bei Belastungsinkontinenz.",
-     "Es handelt sich um eine randomisierte, offene Studie mit 52 Frauen, die in zwei Gruppen zu je 26 Patientinnen eingeteilt wurden."
-    ]
-   }
-  ],
-  "zweiterVersuch": 4,
-  "nurFazit": 3,
-  "aenderungOk": 2
+  "gruende": {},
+  "beispiele": []
  },
  "hinweis": "KI-erstellte Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle. Publikationsdaten: PubMed®/NLM.",
  "items": [
